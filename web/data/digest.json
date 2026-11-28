@@ -1,14 +1,28 @@
 {
-  "generated_at": "2026-11-28T17:02:18",
+  "generated_at": "2026-11-28T22:53:50",
   "window_hours": 24,
-  "total": 74,
+  "total": 78,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が11件。GPT 6 Luna が Kiro Enterprise で Preview として提供開始されました。クレジット倍率は前バージョンの GPT-5.6 Luna の 3分の1です。100K トークンを超えるリクエストでは Haiku 5.…",
+      "summary": "生成AIの新着が12件。Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
       "articles": [
+        {
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "source": "TechCrunch（英語）",
+          "published": "2026-11-28T20:45:00",
+          "excerpt": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+        },
+        {
+          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "source": "TechCrunch（英語）",
+          "published": "2026-11-28T17:46:47",
+          "excerpt": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+        },
         {
           "title": "Kiro Enterprise で GPT 6 Luna が Preview として利用できるようになりました",
           "link": "https://dev.classmethod.jp/articles/kiro-enterprise-gpt-6-luna/",
@@ -22,28 +36,28 @@
           "source": "Qiita AWSタグ",
           "published": "2026-11-28T14:54:56",
           "excerpt": "Claude Code GitHub Actionsを今日、改めて導入したんですが、めっちゃ便利！ドキュメントはこちら。ざっと図にするとこんな感じ。…"
-        },
-        {
-          "title": "その使い方大丈夫？Amazon BedrockでClaude Codeをセキュアに利用するための環境を構築してみた",
-          "link": "https://qiita.com/orangist/items/3cdf5594e5bc363ac7bf",
-          "source": "Qiita AWSタグ",
-          "published": "2026-11-28T14:27:27",
-          "excerpt": "TL;DR ここ1年ほど、認証情報を狙う攻撃が続いています。悪性npmパッケージが端末上のClaude Codeなどを悪用して秘密情報を探したり、ワームがAWSキーを大量に抜き取ったり、盗んだAWSキーでBedrockを勝手に使われたり。…"
-        },
-        {
-          "title": "Amazon Bedrock AgentCore MemoryへJSONを直接渡して長期記憶を作ってみた | Fusic 技術ブログのフィード",
-          "link": "https://zenn.dev/fusic/articles/6521c133a08f6a",
-          "source": "企業テックブログまとめ",
-          "published": "2026-11-28T12:17:37",
-          "excerpt": "Fusicのレオナです。Amazon Bedrock AgentCore Memory(以下、AgentCore Memory)は、AIエージェントの記憶を保存するマネージドサービスです。…"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が13件。ELB for Envoy から別 VPC の ALB へ、通常の Transit Gateway 経由でも、CIDR が重複する VPC をつなぐ 1:1 NAT 経由でも、ホスト名を照合した HTTPS で転送できました。…",
+      "summary": "クラウドの新着が11件。なんで消せないんだ。とずっと思っていたが、ついに消せるように",
       "articles": [
+        {
+          "title": "[アップデート] Aurora の DB クラスターがインスタンスごと 1 回の操作で削除できるようになりました",
+          "link": "https://dev.classmethod.jp/articles/aurora-cluster-delete-with-instance/",
+          "source": "DevelopersIO",
+          "published": "2026-11-28T21:13:59",
+          "excerpt": "なんで消せないんだ。とずっと思っていたが、ついに消せるように"
+        },
+        {
+          "title": "Amazon VPC Latticeを会社の内線電話に例えてみた",
+          "link": "https://qiita.com/yama3133/items/23e09207b985e3c4d828",
+          "source": "Qiita AWSタグ",
+          "published": "2026-11-28T18:34:17",
+          "excerpt": "はじめに Amazon VPC Lattice は、AWS 上のアプリケーション同士をつなぐためのネットワークサービスです。2023年3月に一般提供が始まり、東京リージョンでも最初から使えます。…"
+        },
         {
           "title": "ELB for Envoy で Transit Gateway 越しの別 VPC の ALB へ HTTPS でリバースプロキシしてみた",
           "link": "https://dev.classmethod.jp/articles/elb-for-envoy-transit-gateway-1to1-nat/",
@@ -57,28 +71,21 @@
           "source": "DevelopersIO",
           "published": "2026-11-28T14:20:29",
           "excerpt": "Amazon Route 53 のアフィニティルーティング（affinity routing）を試しました。…"
-        },
-        {
-          "title": "無料提供が始まった Basic OpenTelemetry enrichment を有効にして Lambda のメトリクスを PromQL で取得してみた",
-          "link": "https://dev.classmethod.jp/articles/cloudwatch-basic-otel-enrichment-promql/",
-          "source": "DevelopersIO",
-          "published": "2026-11-28T07:10:47",
-          "excerpt": "start-otel-enrichment で、課金対象の resource tag enrichment（取り込みに1GB あたり $0.…"
-        },
-        {
-          "title": "ECS Managed Instancesを見送った判断を振り返る ── 見立ては外れたけど、Fargateで良かった",
-          "link": "https://zenn.dev/oimo555/articles/ecs-managed-instances-not-adopted",
-          "source": "Zenn AWSトピック",
-          "published": "2026-11-28T07:04:56",
-          "excerpt": "こんにちは。事業会社でSREをしている oimo です。この記事は、2025年9月に出たAWSサービス「ECS Managed Instances」を調べた結果、採用を見送ってECS on Fargateを選んだ話です。…"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が5件。Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "summary": "セキュリティの新着が7件。GitHubのセキュリティ対策について、リアルタイム中継フィッシングなどの実在する脅威に対抗するため、セキュリティキーの活用を含めた多層防御について解説します。",
       "articles": [
+        {
+          "title": "GitHubの2FAだけでは中継型フィッシングを防げない ― パスキーとFIDO2セキュリティキーで守る",
+          "link": "https://dev.classmethod.jp/articles/20261129-protect-github-from-aitm-phishing-with-passkeys-and-fido2-keys/",
+          "source": "DevelopersIO",
+          "published": "2026-11-28T22:11:13",
+          "excerpt": "GitHubのセキュリティ対策について、リアルタイム中継フィッシングなどの実在する脅威に対抗するため、セキュリティキーの活用を含めた多層防御について解説します。"
+        },
         {
           "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
           "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
@@ -87,25 +94,18 @@
           "excerpt": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
         },
         {
+          "title": "AWS × GitHub Actions OIDC連携の設計パターンとIAM権限設計",
+          "link": "https://zenn.dev/yutser/articles/aws-github-actions-oidc-design-patterns",
+          "source": "Zenn AWSトピック",
+          "published": "2026-11-28T13:53:26",
+          "excerpt": "GitHub ActionsからAWSへデプロイする際、OIDC（OpenID Connect）を利用した認証は現在のベストプラクティスです。…"
+        },
+        {
           "title": "AWSのセキュリティグループを可視化して設定確認を楽にする",
           "link": "https://zenn.dev/enchanter_one/articles/b57a5294f14257",
           "source": "Zenn AWSトピック",
           "published": "2026-11-28T05:20:51",
           "excerpt": "セキュリティグループの関係を、実際の AWS 環境から設定を取得して Mermaid 図として出力するツールを作成しました。コマンド名はsgzuで、お察しの通り、 sg = セキュリティグループ zu = 図 です。覚えやすいですね。…"
-        },
-        {
-          "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
-          "link": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
-          "source": "はてなブックマーク（テクノロジー）",
-          "published": "2026-11-27T23:24:49",
-          "excerpt": "「脆弱性対応をしてほしい」と頼まれたとき、古い PHP や Laravel のシステムでまずやるべきことは、個別のパッチ当てではありません。サポートが切れたバージョンには、もうセキュリティ修正が出ないからです。…"
-        },
-        {
-          "title": "boto3入門：PythonからAWS（S3）を操作する — clientとresourceの違いと、つまずきやすい認証・エラー対処",
-          "link": "https://qiita.com/IT-love-pug/items/dbf4b8353228c68b477f",
-          "source": "Qiita AWSタグ",
-          "published": "2026-11-27T23:18:20",
-          "excerpt": "boto3入門：PythonからAWS（S3）を操作する — clientとresourceの違いと、つまずきやすい認証・エラー対処 PythonからAWSを操作するときの標準的な方法が boto3（AWS SDK for Python）で…"
         }
       ]
     },
@@ -140,8 +140,15 @@
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が4件。Claude Code GitHub Actionsを今日、改めて導入したんですが、めっちゃ便利！ドキュメントはこちら。ざっと図にするとこんな感じ。…",
+      "summary": "開発ツールの新着が6件。GitHubのセキュリティ対策について、リアルタイム中継フィッシングなどの実在する脅威に対抗するため、セキュリティキーの活用を含めた多層防御について解説します。",
       "articles": [
+        {
+          "title": "GitHubの2FAだけでは中継型フィッシングを防げない ― パスキーとFIDO2セキュリティキーで守る",
+          "link": "https://dev.classmethod.jp/articles/20261129-protect-github-from-aitm-phishing-with-passkeys-and-fido2-keys/",
+          "source": "DevelopersIO",
+          "published": "2026-11-28T22:11:13",
+          "excerpt": "GitHubのセキュリティ対策について、リアルタイム中継フィッシングなどの実在する脅威に対抗するため、セキュリティキーの活用を含めた多層防御について解説します。"
+        },
         {
           "title": "Claude Code GitHub Actionsが便利だしBedrockでも使えるし",
           "link": "https://qiita.com/moritalous/items/acbd691de2c262dbbd08",
@@ -150,57 +157,50 @@
           "excerpt": "Claude Code GitHub Actionsを今日、改めて導入したんですが、めっちゃ便利！ドキュメントはこちら。ざっと図にするとこんな感じ。…"
         },
         {
+          "title": "AWS × GitHub Actions OIDC連携の設計パターンとIAM権限設計",
+          "link": "https://zenn.dev/yutser/articles/aws-github-actions-oidc-design-patterns",
+          "source": "Zenn AWSトピック",
+          "published": "2026-11-28T13:53:26",
+          "excerpt": "GitHub ActionsからAWSへデプロイする際、OIDC（OpenID Connect）を利用した認証は現在のベストプラクティスです。…"
+        },
+        {
           "title": "NSE7_CDS_AR-7.6 Technical Guide: FortiGate HA in AWS and Azure, Terraform Routes, SDN Connectors and Cloud Troubleshooting",
           "link": "https://qiita.com/AninditaKumar/items/786b4db394f49adea1e7",
           "source": "Qiita AWSタグ",
           "published": "2026-11-28T07:39:19",
           "excerpt": "The Fortinet NSE7_CDS_AR-7.6 exam (Fortinet NSE 7 - Public Cloud Security 7.6.…"
-        },
-        {
-          "title": "社内向けAmazon BedrockをPoCから本番水準に引き上げる5つのTerraform実務設計",
-          "link": "https://zenn.dev/cerezohack/articles/acad49303f793a",
-          "source": "Zenn AWSトピック",
-          "published": "2026-11-28T06:25:02",
-          "excerpt": "この記事の対象読者 社内でAmazon Bedrockを使ったチャット・業務自動化PoCを進めている情シス・インフラ担当の方 顧客向けに「閉域・監査ログ・ガードレール・予算制御」を満たすBedrock基盤を設計したいSIer・SREの方 A…"
-        },
-        {
-          "title": "boto3入門：PythonからAWS（S3）を操作する — clientとresourceの違いと、つまずきやすい認証・エラー対処",
-          "link": "https://qiita.com/IT-love-pug/items/dbf4b8353228c68b477f",
-          "source": "Qiita AWSタグ",
-          "published": "2026-11-27T23:18:20",
-          "excerpt": "boto3入門：PythonからAWS（S3）を操作する — clientとresourceの違いと、つまずきやすい認証・エラー対処 PythonからAWSを操作するときの標準的な方法が boto3（AWS SDK for Python）で…"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "This new sports app is designed specifically for women’s sports",
-      "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
       "source": "TechCrunch（英語）",
-      "published": "2026-11-28T16:43:39",
-      "excerpt": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling."
+      "published": "2026-11-28T22:28:01",
+      "excerpt": "Sounds like SpaceX CEO Elon Musk was not happy when he found out."
     },
     {
-      "title": "Physics Breakthrough Simulator",
-      "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "link": "https://trost.co/venndetta/",
       "source": "Hacker News（英語）",
-      "published": "2026-11-28T14:52:45",
-      "excerpt": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?…"
+      "published": "2026-11-28T21:47:13",
+      "excerpt": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match th…"
     },
     {
-      "title": "Google will soon share Android developers' addresses publicly",
-      "link": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+      "title": "Connect to a livestream and make a robot toss balls",
+      "link": "https://balltoss.comma.ai/",
       "source": "Hacker News（英語）",
-      "published": "2026-11-28T14:23:44",
-      "excerpt": "Article URL: https://www.engadget.…"
+      "published": "2026-11-28T21:07:14",
+      "excerpt": "Article URL: https://balltoss.comma.ai/ Comments URL: https://news.ycombinator.com/item?…"
     },
     {
-      "title": "AWS Certified AI Business Strategist（AIB-C01）ベータ試験　合格体験記",
-      "link": "https://qiita.com/hiratak/items/310b0889ae6987aaef7f",
-      "source": "Qiita AWSタグ",
-      "published": "2026-11-28T14:12:54",
-      "excerpt": "初めに 「AWS Certified AI Business Strategist」試験に無事合格することができましたので、合格までに取り組んだことや、実際に試験を受けて感じたことをお伝えしたいと思います。…"
+      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+      "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+      "source": "Hacker News（英語）",
+      "published": "2026-11-28T20:47:38",
+      "excerpt": "Article URL: https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.…"
     }
   ]
 }
