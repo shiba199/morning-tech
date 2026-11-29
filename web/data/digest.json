@@ -1,83 +1,83 @@
 {
-  "generated_at": "2026-11-29T03:22:52",
+  "generated_at": "2026-11-29T12:17:59",
   "window_hours": 24,
-  "total": 76,
+  "total": 74,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が14件。Fusicのレオナです。Amazon Bedrock AgentCore Memory(以下、AgentCore Memory)は、AIエージェントの記憶を保存するマネージドサービスです。…",
+      "summary": "生成AIの新着が11件。日本語クエリ2本では、country を指定しなくても日本語のソースが返りました。DevelopersIO の日本語記事 URL をクエリにした検索では、その URL が返る割合が8月時点の61%から87%に向上しました。…",
       "articles": [
+        {
+          "title": "Web Search on Amazon Bedrock の日本語サポートと country フィールドを試してみた",
+          "link": "https://dev.classmethod.jp/articles/agentcore-web-search-japanese-country/",
+          "source": "DevelopersIO",
+          "published": "2026-11-29T11:47:17",
+          "excerpt": "日本語クエリ2本では、country を指定しなくても日本語のソースが返りました。DevelopersIO の日本語記事 URL をクエリにした検索では、その URL が返る割合が8月時点の61%から87%に向上しました。…"
+        },
+        {
+          "title": "【コツコツAWS】SageMaker StudioでのClaude Code on Amazon Bedrock運用/制御",
+          "link": "https://qiita.com/guupys/items/e70d0facfccc54aa2b6f",
+          "source": "Qiita AWSタグ",
+          "published": "2026-11-29T11:43:02",
+          "excerpt": "SageMaker StudioでAmazon Bedrock経由のClaude Codeを利用する際、個人利用であれば気になりませんが、複数人で利用する場合は、リージョンやモデル、Claude Codeの設定を利用者任せにせず、管理側で制…"
+        },
+        {
+          "title": "「カスタム エージェント」を使用する Google Antigravity ACP はトークンあたり 4 倍の割り当てを消費します",
+          "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "source": "Hacker News（英語）",
+          "published": "2026-11-29T10:46:31",
+          "excerpt": "記事の URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 コメント URL: https://news.ycombinator.com/item?…"
+        },
         {
           "title": "Amazon Bedrock AgentCore Memoryの名前空間変数でテナントごとに記憶を分けてみた | Fusic 技術ブログのフィード",
           "link": "https://zenn.dev/fusic/articles/6a1bf8afbae498",
           "source": "企業テックブログまとめ",
           "published": "2026-11-29T00:00:05",
           "excerpt": "Fusicのレオナです。Amazon Bedrock AgentCore Memory(以下、AgentCore Memory)は、AIエージェントの記憶を保存するマネージドサービスです。…"
-        },
-        {
-          "title": "Claude Code の Code Mode を iOS アプリの実装タスクで検証する | every Tech Blog",
-          "link": "https://tech.every.tv/entry/2026/11/29/2",
-          "source": "企業テックブログまとめ",
-          "published": "2026-11-29T00:00:00",
-          "excerpt": "この記事は every Tech Blog Advent Calendar 2026 の 2 日目の記事です。はじめに こんにちは、株式会社エブリーでデリッシュキッチンの iOS アプリの開発をしている成田です。…"
-        },
-        {
-          "title": "Google Cloud、医療向け「Gemini for healthcare」をプレビュー提供",
-          "link": "https://codezine.jp/article/detail/30506",
-          "source": "CodeZine",
-          "published": "2026-11-29T00:00:00",
-          "excerpt": "Google Cloud、医療向け「Gemini for healthcare」をプレビュー提供"
-        },
-        {
-          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-          "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-          "source": "TechCrunch（英語）",
-          "published": "2026-11-28T20:45:00",
-          "excerpt": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が7件。Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?…",
+      "summary": "クラウドの新着が8件。セカンダリ ENI をインスタンス A からインスタンス B へ付け替え、AWS 側の属性と OS 上の表示を比較してみました。…",
       "articles": [
         {
-          "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+          "title": "EC2 のセカンダリ ENI の付け替えについて整理して、実際に試してみた",
+          "link": "https://dev.classmethod.jp/articles/ec2-secondary-eni-reattach-attributes/",
+          "source": "DevelopersIO",
+          "published": "2026-11-29T12:01:20",
+          "excerpt": "セカンダリ ENI をインスタンス A からインスタンス B へ付け替え、AWS 側の属性と OS 上の表示を比較してみました。…"
+        },
+        {
+          "title": "手元の Kiro CLI から Amazon EC2 上の MATLAB で計算して結果の取得までできるか確かめてみた",
+          "link": "https://dev.classmethod.jp/articles/kiro-cli-ec2-matlab-run-command/",
+          "source": "DevelopersIO",
+          "published": "2026-11-29T10:21:41",
+          "excerpt": "手元の Kiro CLI に日本語で指示して、Amazon EC2 上の MATLAB で計算できるか試してみました。"
+        },
+        {
+          "title": "Patch ManagerでEC2のパッチ適用を自動化してみた | Fusic 技術ブログのフィード",
+          "link": "https://zenn.dev/fusic/articles/efbda9f76763d1",
+          "source": "企業テックブログまとめ",
+          "published": "2026-11-29T06:48:01",
+          "excerpt": "こんにちは、Fusicの北野です。昨今、セキュリティ対策の一環として、脆弱性を修正するパッチの適用が重要になっています。…"
+        },
+        {
+          "title": "HN を表示: Postgres 18 および 19 上の Neon のサーバーレス Postgres のフォークである Peat",
           "link": "https://github.com/Zabaca/peat",
           "source": "Hacker News（英語）",
           "published": "2026-11-28T22:39:20",
-          "excerpt": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?…"
-        },
-        {
-          "title": "[アップデート] Aurora の DB クラスターがインスタンスごと 1 回の操作で削除できるようになりました",
-          "link": "https://dev.classmethod.jp/articles/aurora-cluster-delete-with-instance/",
-          "source": "DevelopersIO",
-          "published": "2026-11-28T21:13:59",
-          "excerpt": "なんで消せないんだ。とずっと思っていたが、ついに消せるように"
-        },
-        {
-          "title": "Amazon VPC Latticeを会社の内線電話に例えてみた",
-          "link": "https://qiita.com/yama3133/items/23e09207b985e3c4d828",
-          "source": "Qiita AWSタグ",
-          "published": "2026-11-28T18:34:17",
-          "excerpt": "はじめに Amazon VPC Lattice は、AWS 上のアプリケーション同士をつなぐためのネットワークサービスです。2023年3月に一般提供が始まり、東京リージョンでも最初から使えます。…"
-        },
-        {
-          "title": "ELB for Envoy で Transit Gateway 越しの別 VPC の ALB へ HTTPS でリバースプロキシしてみた",
-          "link": "https://dev.classmethod.jp/articles/elb-for-envoy-transit-gateway-1to1-nat/",
-          "source": "DevelopersIO",
-          "published": "2026-11-28T15:11:23",
-          "excerpt": "ELB for Envoy から別 VPC の ALB へ、通常の Transit Gateway 経由でも、CIDR が重複する VPC をつなぐ 1:1 NAT 経由でも、ホスト名を照合した HTTPS で転送できました。…"
+          "excerpt": "記事の URL: https://github.com/Zabaca/peat コメント URL: https://news.ycombinator.com/item?id=50682897 ポイント: 47 コメント数: 8"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が4件。GitHubのセキュリティ対策について、リアルタイム中継フィッシングなどの実在する脅威に対抗するため、セキュリティキーの活用を含めた多層防御について解説します。",
+      "summary": "セキュリティの新着が3件。GitHubのセキュリティ対策について、リアルタイム中継フィッシングなどの実在する脅威に対抗するため、セキュリティキーの活用を含めた多層防御について解説します。",
       "articles": [
         {
           "title": "GitHubの2FAだけでは中継型フィッシングを防げない ― パスキーとFIDO2セキュリティキーで守る",
@@ -87,11 +87,11 @@
           "excerpt": "GitHubのセキュリティ対策について、リアルタイム中継フィッシングなどの実在する脅威に対抗するため、セキュリティキーの活用を含めた多層防御について解説します。"
         },
         {
-          "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+          "title": "サカナAIのCEO、自社製モデルは日本の国家安全保障以上のものだと語る",
           "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
           "source": "TechCrunch（英語）",
           "published": "2026-11-28T14:00:00",
-          "excerpt": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
+          "excerpt": "さかなAIは、国産AIモデルで日本の産業競争力の強化を目指します。"
         },
         {
           "title": "AWS × GitHub Actions OIDC連携の設計パターンとIAM権限設計",
@@ -99,27 +99,20 @@
           "source": "Zenn AWSトピック",
           "published": "2026-11-28T13:53:26",
           "excerpt": "GitHub ActionsからAWSへデプロイする際、OIDC（OpenID Connect）を利用した認証は現在のベストプラクティスです。…"
-        },
-        {
-          "title": "AWSのセキュリティグループを可視化して設定確認を楽にする",
-          "link": "https://zenn.dev/enchanter_one/articles/b57a5294f14257",
-          "source": "Zenn AWSトピック",
-          "published": "2026-11-28T05:20:51",
-          "excerpt": "セキュリティグループの関係を、実際の AWS 環境から設定を取得して Mermaid 図として出力するツールを作成しました。コマンド名はsgzuで、お察しの通り、 sg = セキュリティグループ zu = 図 です。覚えやすいですね。…"
         }
       ]
     },
     {
       "id": "data",
       "label": "データ分析",
-      "summary": "データ分析の新着が3件。Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.…",
+      "summary": "データ分析の新着が2件。記事の URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 コメント URL: https://news.ycombinator.com/item?…",
       "articles": [
         {
-          "title": "Silently degrading the model's capabilities IS sabotage",
+          "title": "モデルの機能を黙って低下させることは妨害行為です",
           "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
           "source": "Hacker News（英語）",
           "published": "2026-11-28T15:55:54",
-          "excerpt": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.…"
+          "excerpt": "記事の URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 コメント URL: https://news.ycombinator.com/item?…"
         },
         {
           "title": "Amazon Kinesis Data Streams がサポートしたキューを試してみた",
@@ -127,21 +120,28 @@
           "source": "DevelopersIO",
           "published": "2026-11-28T12:40:04",
           "excerpt": "Amazon Kinesis Data Streams で、オンデマンドモードのデータストリームから、シャードを意識せずにデータを受信できるようになりました。AWS CLI でキューからレコードを受信して ack してみました。"
-        },
-        {
-          "title": "AWS Continuum for Code Vulnerabilities を本番PHPリポジトリで検証してみた",
-          "link": "https://zenn.dev/mafukuda/articles/aws-continuum-code-vuln-review",
-          "source": "Zenn AWSトピック",
-          "published": "2026-11-28T08:38:45",
-          "excerpt": "GA した AWS Continuum for Code Vulnerabilities を、実在の本番 PHP リポジトリ（自前コード約4.5万行）に S3 連携で実際にかけて、公称どおりの精度・挙動なのかを確かめました。…"
         }
       ]
     },
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が7件。TL;DR 4 つのリポジトリで、毎週火曜にまとめて出す release ブランチの運用をやめ、GitHub Flow ＋ 環境ブランチ（develop・staging） に移りました。…",
+      "summary": "開発ツールの新着が7件。手元の Kiro CLI に日本語で指示して、Amazon EC2 上の MATLAB で計算できるか試してみました。",
       "articles": [
+        {
+          "title": "手元の Kiro CLI から Amazon EC2 上の MATLAB で計算して結果の取得までできるか確かめてみた",
+          "link": "https://dev.classmethod.jp/articles/kiro-cli-ec2-matlab-run-command/",
+          "source": "DevelopersIO",
+          "published": "2026-11-29T10:21:41",
+          "excerpt": "手元の Kiro CLI に日本語で指示して、Amazon EC2 上の MATLAB で計算できるか試してみました。"
+        },
+        {
+          "title": "そのCopilotのカスタマイズ、本当に機能していますか？GitHub Copilot Evalsで品質を検証する【入門編】 | Alternative Architecture DOJO",
+          "link": "https://aadojo.alterbooth.com/entry/2026/11/29/173441",
+          "source": "企業テックブログまとめ",
+          "published": "2026-11-29T08:34:41",
+          "excerpt": "GitHub Copilot Evalsとは？Agent SkillsなどでカスタマイズしたCopilotが期待どおりに機能するかを自動評価する仕組みです。…"
+        },
         {
           "title": "毎週火曜のリリースをやめてGitHub Flowへ - リードタイムの中央値6.8日から1.8日、必須チェックとジョブを飛ばすの両立",
           "link": "https://qiita.com/zucky-quest/items/5e7feeab2ac68cb75f27",
@@ -150,57 +150,43 @@
           "excerpt": "TL;DR 4 つのリポジトリで、毎週火曜にまとめて出す release ブランチの運用をやめ、GitHub Flow ＋ 環境ブランチ（develop・staging） に移りました。…"
         },
         {
-          "title": "PocketBase has moved off GitHub",
+          "title": "PocketBase は GitHub から移動しました",
           "link": "https://github.com/pocketbase/pocketbase/issues/7872",
           "source": "Hacker News（英語）",
           "published": "2026-11-28T22:12:15",
-          "excerpt": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?…"
-        },
-        {
-          "title": "GitHubの2FAだけでは中継型フィッシングを防げない ― パスキーとFIDO2セキュリティキーで守る",
-          "link": "https://dev.classmethod.jp/articles/20261129-protect-github-from-aitm-phishing-with-passkeys-and-fido2-keys/",
-          "source": "DevelopersIO",
-          "published": "2026-11-28T22:11:13",
-          "excerpt": "GitHubのセキュリティ対策について、リアルタイム中継フィッシングなどの実在する脅威に対抗するため、セキュリティキーの活用を含めた多層防御について解説します。"
-        },
-        {
-          "title": "Claude Code GitHub Actionsが便利だしBedrockでも使えるし",
-          "link": "https://qiita.com/moritalous/items/acbd691de2c262dbbd08",
-          "source": "Qiita AWSタグ",
-          "published": "2026-11-28T14:54:56",
-          "excerpt": "Claude Code GitHub Actionsを今日、改めて導入したんですが、めっちゃ便利！ドキュメントはこちら。ざっと図にするとこんな感じ。…"
+          "excerpt": "記事の URL: https://github.com/pocketbase/pocketbase/issues/7872 コメント URL: https://news.ycombinator.com/item?…"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "VPSとAWSはどこで差が出るか 料金・自動復旧・ロックインで見る",
-      "link": "https://qiita.com/techdbblog/items/56cdef3d481c12c77d44",
+      "title": "署名付きURLを24時間にすると漏れた分だけ見られる――CDN配信の守り方",
+      "link": "https://qiita.com/maees/items/4ac693823ae2b48c6637",
       "source": "Qiita AWSタグ",
-      "published": "2026-11-29T03:18:05",
-      "excerpt": "同じ構成のつもりでVPSからAWSへ移すと、見積りと運用が合わなくなる VPS 1台でWebアプリを動かしていた人が、実務の構成に寄せてAWSへ移そうとすると、最初に見積りでつまずきます。…"
+      "published": "2026-11-29T12:08:46",
+      "excerpt": "CDNはベンダーの名前では守れない。守るのは3点である。署名付きURLの期限と範囲、オリジンへの直通を塞ぐこと、URLがログに残る前提で期限を短くすること。24時間の署名付きURLが1時間後に漏れると、残り23時間は誰でも開ける。…"
     },
     {
-      "title": "集約したCloudWatch Alarmの通知にNameタグを出すならAWS Configから取ろう",
-      "link": "https://dev.classmethod.jp/articles/centralized-cloudwatch-alarm-notification-name-tag/",
+      "title": "「Backlog をチームの情報源とする AI チームアシスタントの権限設計と実践」というタイトルで Backlog World 2026 に登壇しました",
+      "link": "https://dev.classmethod.jp/articles/reona-backlogworld2026-ai-permissions-talk/",
       "source": "DevelopersIO",
-      "published": "2026-11-29T02:39:43",
-      "excerpt": "CloudWatch AlarmのMetrics Insightsのクエリで、GROUP BYにNameタグを足すと通知にNameタグを出せます。ただ、タグが1つもないリソースは発火しませんでした。…"
+      "published": "2026-11-29T11:28:26",
+      "excerpt": "2026 年 11 月 28 日に開催された「Backlog World 2026」で、「Backlog をチームの情報源とする AI チームアシスタントの権限設計と実践」というタイトルで登壇しました。"
     },
     {
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "link": "https://www.attentionshoppers.net/",
-      "source": "Hacker News（英語）",
-      "published": "2026-11-29T02:24:23",
-      "excerpt": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?…"
+      "title": "【Qiitaアドカレ】 アマコネ芸人のアマコネ芸人によるアマコネ芸人のためのアドベントカレンダーを完走したい！(宣言)",
+      "link": "https://qiita.com/yosuke-suzuki/items/d54e279e1aded6162008",
+      "source": "Qiita AWSタグ",
+      "published": "2026-11-29T10:29:48",
+      "excerpt": "お空の上からこんにちは！(現在ロスまで移動中) アマコネ芸人です。いまはre:Inventに向けて飛行機で移動中なのですが、去年同様全く寝付けないのでこの記事は機内で書いています(苦笑)。…"
     },
     {
-      "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
-      "link": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+      "title": "ドーム",
+      "link": "https://www.shelterpub.com/domes",
       "source": "Hacker News（英語）",
-      "published": "2026-11-29T00:57:07",
-      "excerpt": "Article URL: https://www.wsj.…"
+      "published": "2026-11-29T10:27:46",
+      "excerpt": "記事の URL: https://www.shelterpub.com/domes コメント URL: https://news.ycombinator.com/item?id=50686603 ポイント: 4 コメント数: 0"
     }
   ]
 }
