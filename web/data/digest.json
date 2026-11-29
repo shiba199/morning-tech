@@ -1,14 +1,21 @@
 {
-  "generated_at": "2026-11-29T12:17:59",
+  "generated_at": "2026-11-29T20:45:01",
   "window_hours": 24,
-  "total": 74,
+  "total": 78,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が11件。日本語クエリ2本では、country を指定しなくても日本語のソースが返りました。DevelopersIO の日本語記事 URL をクエリにした検索では、その URL が返る割合が8月時点の61%から87%に向上しました。…",
+      "summary": "生成AIの新着が8件。記事の URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 コメント URL: https://news.ycombinator.com/item?…",
       "articles": [
+        {
+          "title": "Anthropic は理論的な暗号解析で大きな進歩を遂げました",
+          "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+          "source": "Hacker News（英語）",
+          "published": "2026-11-29T19:54:02",
+          "excerpt": "記事の URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 コメント URL: https://news.ycombinator.com/item?…"
+        },
         {
           "title": "Web Search on Amazon Bedrock の日本語サポートと country フィールドを試してみた",
           "link": "https://dev.classmethod.jp/articles/agentcore-web-search-japanese-country/",
@@ -29,105 +36,119 @@
           "source": "Hacker News（英語）",
           "published": "2026-11-29T10:46:31",
           "excerpt": "記事の URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 コメント URL: https://news.ycombinator.com/item?…"
-        },
-        {
-          "title": "Amazon Bedrock AgentCore Memoryの名前空間変数でテナントごとに記憶を分けてみた | Fusic 技術ブログのフィード",
-          "link": "https://zenn.dev/fusic/articles/6a1bf8afbae498",
-          "source": "企業テックブログまとめ",
-          "published": "2026-11-29T00:00:05",
-          "excerpt": "Fusicのレオナです。Amazon Bedrock AgentCore Memory(以下、AgentCore Memory)は、AIエージェントの記憶を保存するマネージドサービスです。…"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が8件。セカンダリ ENI をインスタンス A からインスタンス B へ付け替え、AWS 側の属性と OS 上の表示を比較してみました。…",
+      "summary": "クラウドの新着が9件。Amazon CloudWatch Observability EKS アドオンがより業界標準に近づきました",
       "articles": [
+        {
+          "title": "[アップデート] Amazon CloudWatch Observability EKS アドオンがカスタム OpenTelemetry テレメトリとカスタム Prometheus テレメトリをサポートするようになりました",
+          "link": "https://dev.classmethod.jp/articles/cloudwatch-observability-eks-addon-custom-otel-and-prometheus-telemetry/",
+          "source": "DevelopersIO",
+          "published": "2026-11-29T16:44:43",
+          "excerpt": "Amazon CloudWatch Observability EKS アドオンがより業界標準に近づきました"
+        },
+        {
+          "title": "AWSのRoute 53を使ったドメイン設計について整理してみた",
+          "link": "https://qiita.com/iokubotera7/items/fb553b872a29b597169a",
+          "source": "Qiita AWSタグ",
+          "published": "2026-11-29T16:34:30",
+          "excerpt": "はじめに 最近、AWSを使ったWebアプリケーションのインフラ設計について勉強しています。これまでRoute 53については、ドメインとAWSのリソースを紐づけるためのサービス、という程度の理解でした。…"
+        },
+        {
+          "title": "NLB なしで PrivateLink！ VPC Lattice の Resource Gateway で RDS をクロスアカウント公開してみた",
+          "link": "https://dev.classmethod.jp/articles/shoma-privatelink-without-nlb-tried-publishing-rds-cross-account-with-vpc-lattice-resource-gateway/",
+          "source": "DevelopersIO",
+          "published": "2026-11-29T12:51:11",
+          "excerpt": "AWS VPC Latticeの新機能を使ったNLB不要のPrivateLinkについて、RDS Proxyを経由した接続でクロスアカウント検証を実施しましたので、構築手順と接続確認の結果をご紹介します。"
+        },
         {
           "title": "EC2 のセカンダリ ENI の付け替えについて整理して、実際に試してみた",
           "link": "https://dev.classmethod.jp/articles/ec2-secondary-eni-reattach-attributes/",
           "source": "DevelopersIO",
           "published": "2026-11-29T12:01:20",
           "excerpt": "セカンダリ ENI をインスタンス A からインスタンス B へ付け替え、AWS 側の属性と OS 上の表示を比較してみました。…"
-        },
-        {
-          "title": "手元の Kiro CLI から Amazon EC2 上の MATLAB で計算して結果の取得までできるか確かめてみた",
-          "link": "https://dev.classmethod.jp/articles/kiro-cli-ec2-matlab-run-command/",
-          "source": "DevelopersIO",
-          "published": "2026-11-29T10:21:41",
-          "excerpt": "手元の Kiro CLI に日本語で指示して、Amazon EC2 上の MATLAB で計算できるか試してみました。"
-        },
-        {
-          "title": "Patch ManagerでEC2のパッチ適用を自動化してみた | Fusic 技術ブログのフィード",
-          "link": "https://zenn.dev/fusic/articles/efbda9f76763d1",
-          "source": "企業テックブログまとめ",
-          "published": "2026-11-29T06:48:01",
-          "excerpt": "こんにちは、Fusicの北野です。昨今、セキュリティ対策の一環として、脆弱性を修正するパッチの適用が重要になっています。…"
-        },
-        {
-          "title": "HN を表示: Postgres 18 および 19 上の Neon のサーバーレス Postgres のフォークである Peat",
-          "link": "https://github.com/Zabaca/peat",
-          "source": "Hacker News（英語）",
-          "published": "2026-11-28T22:39:20",
-          "excerpt": "記事の URL: https://github.com/Zabaca/peat コメント URL: https://news.ycombinator.com/item?id=50682897 ポイント: 47 コメント数: 8"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が3件。GitHubのセキュリティ対策について、リアルタイム中継フィッシングなどの実在する脅威に対抗するため、セキュリティキーの活用を含めた多層防御について解説します。",
+      "summary": "セキュリティの新着が4件。記事の URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 コメント URL: https://news.ycombinator.com/item?…",
       "articles": [
+        {
+          "title": "Anthropic は理論的な暗号解析で大きな進歩を遂げました",
+          "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+          "source": "Hacker News（英語）",
+          "published": "2026-11-29T19:54:02",
+          "excerpt": "記事の URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 コメント URL: https://news.ycombinator.com/item?…"
+        },
+        {
+          "title": "トランプ大統領支援の暗号トークンが再び急落",
+          "link": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+          "source": "TechCrunch（英語）",
+          "published": "2026-11-29T18:38:49",
+          "excerpt": "WLFIトークンは史上最高値から90％以上下落した。"
+        },
+        {
+          "title": "AWSでWebアプリケーションの認証アーキテクチャを設計する",
+          "link": "https://qiita.com/iokubotera7/items/16e253e4d6cccdab4acd",
+          "source": "Qiita AWSタグ",
+          "published": "2026-11-29T16:20:17",
+          "excerpt": "はじめに これまでJWT、Cookie、XSS、CSRF、SPA、SSR、BFFについて整理してきました。今回は、これらを組み合わせてAWS上でどのような構成を実現できるか考えます。…"
+        },
         {
           "title": "GitHubの2FAだけでは中継型フィッシングを防げない ― パスキーとFIDO2セキュリティキーで守る",
           "link": "https://dev.classmethod.jp/articles/20261129-protect-github-from-aitm-phishing-with-passkeys-and-fido2-keys/",
           "source": "DevelopersIO",
           "published": "2026-11-28T22:11:13",
           "excerpt": "GitHubのセキュリティ対策について、リアルタイム中継フィッシングなどの実在する脅威に対抗するため、セキュリティキーの活用を含めた多層防御について解説します。"
-        },
-        {
-          "title": "サカナAIのCEO、自社製モデルは日本の国家安全保障以上のものだと語る",
-          "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-          "source": "TechCrunch（英語）",
-          "published": "2026-11-28T14:00:00",
-          "excerpt": "さかなAIは、国産AIモデルで日本の産業競争力の強化を目指します。"
-        },
-        {
-          "title": "AWS × GitHub Actions OIDC連携の設計パターンとIAM権限設計",
-          "link": "https://zenn.dev/yutser/articles/aws-github-actions-oidc-design-patterns",
-          "source": "Zenn AWSトピック",
-          "published": "2026-11-28T13:53:26",
-          "excerpt": "GitHub ActionsからAWSへデプロイする際、OIDC（OpenID Connect）を利用した認証は現在のベストプラクティスです。…"
         }
       ]
     },
     {
       "id": "data",
       "label": "データ分析",
-      "summary": "データ分析の新着が2件。記事の URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 コメント URL: https://news.ycombinator.com/item?…",
+      "summary": "データ分析の新着が3件。Amazon CloudWatch Observability EKS アドオンがより業界標準に近づきました",
       "articles": [
         {
-          "title": "モデルの機能を黙って低下させることは妨害行為です",
-          "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-          "source": "Hacker News（英語）",
-          "published": "2026-11-28T15:55:54",
-          "excerpt": "記事の URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 コメント URL: https://news.ycombinator.com/item?…"
+          "title": "[アップデート] Amazon CloudWatch Observability EKS アドオンがカスタム OpenTelemetry テレメトリとカスタム Prometheus テレメトリをサポートするようになりました",
+          "link": "https://dev.classmethod.jp/articles/cloudwatch-observability-eks-addon-custom-otel-and-prometheus-telemetry/",
+          "source": "DevelopersIO",
+          "published": "2026-11-29T16:44:43",
+          "excerpt": "Amazon CloudWatch Observability EKS アドオンがより業界標準に近づきました"
         },
         {
-          "title": "Amazon Kinesis Data Streams がサポートしたキューを試してみた",
-          "link": "https://dev.classmethod.jp/articles/kinesis-data-streams-queues-getting-started/",
-          "source": "DevelopersIO",
-          "published": "2026-11-28T12:40:04",
-          "excerpt": "Amazon Kinesis Data Streams で、オンデマンドモードのデータストリームから、シャードを意識せずにデータを受信できるようになりました。AWS CLI でキューからレコードを受信して ack してみました。"
+          "title": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に",
+          "link": "https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html",
+          "source": "Publickey",
+          "published": "2026-11-29T15:06:36",
+          "excerpt": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発しWebブラウザとして実装する「Ladybird」の開発を進めている非営利の独立団体「Ladybird Browser Initiative」は、Ladybirdがアルフ…"
+        },
+        {
+          "title": "[AWS]【検証】API Gateway + Lambda + DynamoDB",
+          "link": "https://zenn.dev/77nnaapp/articles/ea3e8371bab4b1",
+          "source": "Zenn AWSトピック",
+          "published": "2026-11-29T04:16:25",
+          "excerpt": "HTTPメソッド URL 処理 GET /customers 顧客一覧 GET /customers/{id} 顧客1件取得 POST /customers 顧客登録 PUT /customers/{id} 顧客更新 DELETE /cus…"
         }
       ]
     },
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が7件。手元の Kiro CLI に日本語で指示して、Amazon EC2 上の MATLAB で計算できるか試してみました。",
+      "summary": "開発ツールの新着が6件。組織やアカウント構成、セキュリティサービスの役割が分かっても、実際に組み立てるとなると「どこから手を付けるか」「どこまで作り込むか」で迷います。…",
       "articles": [
+        {
+          "title": "【Terraform×AWS】マルチアカウント環境の組み立て方：Control Towerと規模に応じた判断",
+          "link": "https://qiita.com/ham-nao/items/c3b1a0e7941ab0d4849d",
+          "source": "Qiita AWSタグ",
+          "published": "2026-11-29T15:23:25",
+          "excerpt": "組織やアカウント構成、セキュリティサービスの役割が分かっても、実際に組み立てるとなると「どこから手を付けるか」「どこまで作り込むか」で迷います。…"
+        },
         {
           "title": "手元の Kiro CLI から Amazon EC2 上の MATLAB で計算して結果の取得までできるか確かめてみた",
           "link": "https://dev.classmethod.jp/articles/kiro-cli-ec2-matlab-run-command/",
@@ -148,45 +169,38 @@
           "source": "Qiita AWSタグ",
           "published": "2026-11-29T00:05:56",
           "excerpt": "TL;DR 4 つのリポジトリで、毎週火曜にまとめて出す release ブランチの運用をやめ、GitHub Flow ＋ 環境ブランチ（develop・staging） に移りました。…"
-        },
-        {
-          "title": "PocketBase は GitHub から移動しました",
-          "link": "https://github.com/pocketbase/pocketbase/issues/7872",
-          "source": "Hacker News（英語）",
-          "published": "2026-11-28T22:12:15",
-          "excerpt": "記事の URL: https://github.com/pocketbase/pocketbase/issues/7872 コメント URL: https://news.ycombinator.com/item?…"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "署名付きURLを24時間にすると漏れた分だけ見られる――CDN配信の守り方",
-      "link": "https://qiita.com/maees/items/4ac693823ae2b48c6637",
-      "source": "Qiita AWSタグ",
-      "published": "2026-11-29T12:08:46",
-      "excerpt": "CDNはベンダーの名前では守れない。守るのは3点である。署名付きURLの期限と範囲、オリジンへの直通を塞ぐこと、URLがログに残る前提で期限を短くすること。24時間の署名付きURLが1時間後に漏れると、残り23時間は誰でも開ける。…"
+      "title": "ニュースレターのビジネスは減速していますか?",
+      "link": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "source": "TechCrunch（英語）",
+      "published": "2026-11-29T20:20:12",
+      "excerpt": "Substack や Beehiiv などのプラットフォームは、混雑した受信トレイ、成熟するビジネス、AI をナビゲートしています。"
     },
     {
-      "title": "「Backlog をチームの情報源とする AI チームアシスタントの権限設計と実践」というタイトルで Backlog World 2026 に登壇しました",
-      "link": "https://dev.classmethod.jp/articles/reona-backlogworld2026-ai-permissions-talk/",
-      "source": "DevelopersIO",
-      "published": "2026-11-29T11:28:26",
-      "excerpt": "2026 年 11 月 28 日に開催された「Backlog World 2026」で、「Backlog をチームの情報源とする AI チームアシスタントの権限設計と実践」というタイトルで登壇しました。"
-    },
-    {
-      "title": "【Qiitaアドカレ】 アマコネ芸人のアマコネ芸人によるアマコネ芸人のためのアドベントカレンダーを完走したい！(宣言)",
-      "link": "https://qiita.com/yosuke-suzuki/items/d54e279e1aded6162008",
-      "source": "Qiita AWSタグ",
-      "published": "2026-11-29T10:29:48",
-      "excerpt": "お空の上からこんにちは！(現在ロスまで移動中) アマコネ芸人です。いまはre:Inventに向けて飛行機で移動中なのですが、去年同様全く寝付けないのでこの記事は機内で書いています(苦笑)。…"
-    },
-    {
-      "title": "ドーム",
-      "link": "https://www.shelterpub.com/domes",
+      "title": "米国経済の仕組み - インタラクティブな地図",
+      "link": "https://economy.fogpier.com/",
       "source": "Hacker News（英語）",
-      "published": "2026-11-29T10:27:46",
-      "excerpt": "記事の URL: https://www.shelterpub.com/domes コメント URL: https://news.ycombinator.com/item?id=50686603 ポイント: 4 コメント数: 0"
+      "published": "2026-11-29T20:16:21",
+      "excerpt": "記事の URL: https://economy.fogpier.com/ コメント URL: https://news.ycombinator.com/item?id=50691676 ポイント: 10 コメント数: 3"
+    },
+    {
+      "title": "「スマホ200台＋PHS1010台」で病院DX　武蔵野赤十字病院が選んだ“ハイブリッド通信基盤”",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/30/news007.html",
+      "source": "@IT",
+      "published": "2026-11-29T20:00:00",
+      "excerpt": "武蔵野赤十字病院（東京都武蔵野市、病床数586床）は2025年12月の新一番館（病院の中心となる建物）の開院を機にスマートフォンとPHS（Personal Handy-phone System）からなるハイブリッドコミュニケーション基盤を構…"
+    },
+    {
+      "title": "エンジニアの生産性は「1年で4倍、トップは50倍」に差が開く――サブスク経済の提唱者が見るAI時代の働き方",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news003.html",
+      "source": "@IT",
+      "published": "2026-11-29T20:00:00",
+      "excerpt": "「AIが仕事を奪う？とんでもない。エンジニアの数はかつてないほど増えています」。SaaSの勃興を最前線で見てきたTien Tzuo氏はそう言い切る。…"
     }
   ]
 }
