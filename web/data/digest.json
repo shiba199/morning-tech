@@ -1,49 +1,56 @@
 {
-  "generated_at": "2026-11-28T22:53:50",
+  "generated_at": "2026-11-29T03:22:52",
   "window_hours": 24,
-  "total": 78,
+  "total": 76,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が12件。Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "summary": "生成AIの新着が14件。Fusicのレオナです。Amazon Bedrock AgentCore Memory(以下、AgentCore Memory)は、AIエージェントの記憶を保存するマネージドサービスです。…",
       "articles": [
+        {
+          "title": "Amazon Bedrock AgentCore Memoryの名前空間変数でテナントごとに記憶を分けてみた | Fusic 技術ブログのフィード",
+          "link": "https://zenn.dev/fusic/articles/6a1bf8afbae498",
+          "source": "企業テックブログまとめ",
+          "published": "2026-11-29T00:00:05",
+          "excerpt": "Fusicのレオナです。Amazon Bedrock AgentCore Memory(以下、AgentCore Memory)は、AIエージェントの記憶を保存するマネージドサービスです。…"
+        },
+        {
+          "title": "Claude Code の Code Mode を iOS アプリの実装タスクで検証する | every Tech Blog",
+          "link": "https://tech.every.tv/entry/2026/11/29/2",
+          "source": "企業テックブログまとめ",
+          "published": "2026-11-29T00:00:00",
+          "excerpt": "この記事は every Tech Blog Advent Calendar 2026 の 2 日目の記事です。はじめに こんにちは、株式会社エブリーでデリッシュキッチンの iOS アプリの開発をしている成田です。…"
+        },
+        {
+          "title": "Google Cloud、医療向け「Gemini for healthcare」をプレビュー提供",
+          "link": "https://codezine.jp/article/detail/30506",
+          "source": "CodeZine",
+          "published": "2026-11-29T00:00:00",
+          "excerpt": "Google Cloud、医療向け「Gemini for healthcare」をプレビュー提供"
+        },
         {
           "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
           "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
           "source": "TechCrunch（英語）",
           "published": "2026-11-28T20:45:00",
           "excerpt": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
-        },
-        {
-          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-          "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-          "source": "TechCrunch（英語）",
-          "published": "2026-11-28T17:46:47",
-          "excerpt": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
-        },
-        {
-          "title": "Kiro Enterprise で GPT 6 Luna が Preview として利用できるようになりました",
-          "link": "https://dev.classmethod.jp/articles/kiro-enterprise-gpt-6-luna/",
-          "source": "DevelopersIO",
-          "published": "2026-11-28T15:48:58",
-          "excerpt": "GPT 6 Luna が Kiro Enterprise で Preview として提供開始されました。クレジット倍率は前バージョンの GPT-5.6 Luna の 3分の1です。100K トークンを超えるリクエストでは Haiku 5.…"
-        },
-        {
-          "title": "Claude Code GitHub Actionsが便利だしBedrockでも使えるし",
-          "link": "https://qiita.com/moritalous/items/acbd691de2c262dbbd08",
-          "source": "Qiita AWSタグ",
-          "published": "2026-11-28T14:54:56",
-          "excerpt": "Claude Code GitHub Actionsを今日、改めて導入したんですが、めっちゃ便利！ドキュメントはこちら。ざっと図にするとこんな感じ。…"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が11件。なんで消せないんだ。とずっと思っていたが、ついに消せるように",
+      "summary": "クラウドの新着が7件。Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?…",
       "articles": [
+        {
+          "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+          "link": "https://github.com/Zabaca/peat",
+          "source": "Hacker News（英語）",
+          "published": "2026-11-28T22:39:20",
+          "excerpt": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?…"
+        },
         {
           "title": "[アップデート] Aurora の DB クラスターがインスタンスごと 1 回の操作で削除できるようになりました",
           "link": "https://dev.classmethod.jp/articles/aurora-cluster-delete-with-instance/",
@@ -64,20 +71,13 @@
           "source": "DevelopersIO",
           "published": "2026-11-28T15:11:23",
           "excerpt": "ELB for Envoy から別 VPC の ALB へ、通常の Transit Gateway 経由でも、CIDR が重複する VPC をつなぐ 1:1 NAT 経由でも、ホスト名を照合した HTTPS で転送できました。…"
-        },
-        {
-          "title": "Amazon Route 53 のアフィニティルーティングを試してみた",
-          "link": "https://dev.classmethod.jp/articles/amazon-route53-az-affinity-routing/",
-          "source": "DevelopersIO",
-          "published": "2026-11-28T14:20:29",
-          "excerpt": "Amazon Route 53 のアフィニティルーティング（affinity routing）を試しました。…"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が7件。GitHubのセキュリティ対策について、リアルタイム中継フィッシングなどの実在する脅威に対抗するため、セキュリティキーの活用を含めた多層防御について解説します。",
+      "summary": "セキュリティの新着が4件。GitHubのセキュリティ対策について、リアルタイム中継フィッシングなどの実在する脅威に対抗するため、セキュリティキーの活用を含めた多層防御について解説します。",
       "articles": [
         {
           "title": "GitHubの2FAだけでは中継型フィッシングを防げない ― パスキーとFIDO2セキュリティキーで守る",
@@ -140,8 +140,22 @@
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が6件。GitHubのセキュリティ対策について、リアルタイム中継フィッシングなどの実在する脅威に対抗するため、セキュリティキーの活用を含めた多層防御について解説します。",
+      "summary": "開発ツールの新着が7件。TL;DR 4 つのリポジトリで、毎週火曜にまとめて出す release ブランチの運用をやめ、GitHub Flow ＋ 環境ブランチ（develop・staging） に移りました。…",
       "articles": [
+        {
+          "title": "毎週火曜のリリースをやめてGitHub Flowへ - リードタイムの中央値6.8日から1.8日、必須チェックとジョブを飛ばすの両立",
+          "link": "https://qiita.com/zucky-quest/items/5e7feeab2ac68cb75f27",
+          "source": "Qiita AWSタグ",
+          "published": "2026-11-29T00:05:56",
+          "excerpt": "TL;DR 4 つのリポジトリで、毎週火曜にまとめて出す release ブランチの運用をやめ、GitHub Flow ＋ 環境ブランチ（develop・staging） に移りました。…"
+        },
+        {
+          "title": "PocketBase has moved off GitHub",
+          "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+          "source": "Hacker News（英語）",
+          "published": "2026-11-28T22:12:15",
+          "excerpt": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?…"
+        },
         {
           "title": "GitHubの2FAだけでは中継型フィッシングを防げない ― パスキーとFIDO2セキュリティキーで守る",
           "link": "https://dev.classmethod.jp/articles/20261129-protect-github-from-aitm-phishing-with-passkeys-and-fido2-keys/",
@@ -155,52 +169,38 @@
           "source": "Qiita AWSタグ",
           "published": "2026-11-28T14:54:56",
           "excerpt": "Claude Code GitHub Actionsを今日、改めて導入したんですが、めっちゃ便利！ドキュメントはこちら。ざっと図にするとこんな感じ。…"
-        },
-        {
-          "title": "AWS × GitHub Actions OIDC連携の設計パターンとIAM権限設計",
-          "link": "https://zenn.dev/yutser/articles/aws-github-actions-oidc-design-patterns",
-          "source": "Zenn AWSトピック",
-          "published": "2026-11-28T13:53:26",
-          "excerpt": "GitHub ActionsからAWSへデプロイする際、OIDC（OpenID Connect）を利用した認証は現在のベストプラクティスです。…"
-        },
-        {
-          "title": "NSE7_CDS_AR-7.6 Technical Guide: FortiGate HA in AWS and Azure, Terraform Routes, SDN Connectors and Cloud Troubleshooting",
-          "link": "https://qiita.com/AninditaKumar/items/786b4db394f49adea1e7",
-          "source": "Qiita AWSタグ",
-          "published": "2026-11-28T07:39:19",
-          "excerpt": "The Fortinet NSE7_CDS_AR-7.6 exam (Fortinet NSE 7 - Public Cloud Security 7.6.…"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "source": "TechCrunch（英語）",
-      "published": "2026-11-28T22:28:01",
-      "excerpt": "Sounds like SpaceX CEO Elon Musk was not happy when he found out."
+      "title": "VPSとAWSはどこで差が出るか 料金・自動復旧・ロックインで見る",
+      "link": "https://qiita.com/techdbblog/items/56cdef3d481c12c77d44",
+      "source": "Qiita AWSタグ",
+      "published": "2026-11-29T03:18:05",
+      "excerpt": "同じ構成のつもりでVPSからAWSへ移すと、見積りと運用が合わなくなる VPS 1台でWebアプリを動かしていた人が、実務の構成に寄せてAWSへ移そうとすると、最初に見積りでつまずきます。…"
     },
     {
-      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-      "link": "https://trost.co/venndetta/",
-      "source": "Hacker News（英語）",
-      "published": "2026-11-28T21:47:13",
-      "excerpt": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match th…"
+      "title": "集約したCloudWatch Alarmの通知にNameタグを出すならAWS Configから取ろう",
+      "link": "https://dev.classmethod.jp/articles/centralized-cloudwatch-alarm-notification-name-tag/",
+      "source": "DevelopersIO",
+      "published": "2026-11-29T02:39:43",
+      "excerpt": "CloudWatch AlarmのMetrics Insightsのクエリで、GROUP BYにNameタグを足すと通知にNameタグを出せます。ただ、タグが1つもないリソースは発火しませんでした。…"
     },
     {
-      "title": "Connect to a livestream and make a robot toss balls",
-      "link": "https://balltoss.comma.ai/",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "link": "https://www.attentionshoppers.net/",
       "source": "Hacker News（英語）",
-      "published": "2026-11-28T21:07:14",
-      "excerpt": "Article URL: https://balltoss.comma.ai/ Comments URL: https://news.ycombinator.com/item?…"
+      "published": "2026-11-29T02:24:23",
+      "excerpt": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?…"
     },
     {
-      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
-      "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+      "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
+      "link": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
       "source": "Hacker News（英語）",
-      "published": "2026-11-28T20:47:38",
-      "excerpt": "Article URL: https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.…"
+      "published": "2026-11-29T00:57:07",
+      "excerpt": "Article URL: https://www.wsj.…"
     }
   ]
 }
