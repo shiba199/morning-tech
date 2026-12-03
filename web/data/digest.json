@@ -1,199 +1,185 @@
 {
-  "generated_at": "2026-12-01T16:48:17",
+  "generated_at": "2026-12-03T16:43:45",
   "window_hours": 24,
-  "total": 122,
+  "total": 73,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が24件。チームで 1 つのクルーを共有し、同じメモリ、スキル、スケジュールを使えるようになりました。1 人の開発者が加えた修正は、クルーが全員のために使うスキルになるので、チームメンバーは白紙の状態から始めずに済みます。",
+      "summary": "生成AIの新着が18件。はじめに AWS re:Invent 2026 で「Claude Keeps Building: How Coding Agents Change Software Development (sponsored by Anthropic)」…",
       "articles": [
         {
-          "title": "共有 Kiro Crew：チーム全体で使う 1 つの AI エージェントのワークスペース",
-          "link": "https://aws.amazon.com/jp/blogs/news/crew-for-teams/",
-          "source": "AWS 公式ブログ（日本語）",
-          "published": "2026-12-01T16:40:34",
-          "excerpt": "チームで 1 つのクルーを共有し、同じメモリ、スキル、スケジュールを使えるようになりました。1 人の開発者が加えた修正は、クルーが全員のために使うスキルになるので、チームメンバーは白紙の状態から始めずに済みます。"
-        },
-        {
-          "title": "AWS presents a new way to rein in rogue agents",
-          "link": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
-          "source": "The Register（英語）",
-          "published": "2026-12-01T16:30:00",
-          "excerpt": "'Greenlight' uses automated reasoning and other techniques to define more precisely what agents can and cannot do, and t…"
-        },
-        {
-          "title": "HPE gives private AI agents tighter reins and a spending limit",
-          "link": "https://www.theregister.com/on-prem/2026/12/01/hpe-gives-private-ai-agents-tighter-reins-and-a-spending-limit/5313652",
-          "source": "The Register（英語）",
-          "published": "2026-12-01T15:45:00",
-          "excerpt": "Model routing arrives in early 2027, followed by larger GPU configurations and dedicated CPU execution"
-        },
-        {
-          "title": "AgentCore の lifecycle hooks・Policy・Interceptor どれで守る？ 実際に試して比べてみた！",
-          "link": "https://qiita.com/zzzzico/items/0181f378e5eb223cfb86",
+          "title": "【AWS re:Invent 2026】PR に人の承認を何人求めるかを、Anthropic は変更のリスクで決めている",
+          "link": "https://qiita.com/Nori_99/items/47f5e44d88f319537a65",
           "source": "Qiita AWSタグ",
-          "published": "2026-12-01T15:28:55",
-          "excerpt": "はじめに こんにちは！2026 AWS Community Builders（AI Engineer）に選出いただいた @zzzzico です！…"
+          "published": "2026-12-03T16:32:20",
+          "excerpt": "はじめに AWS re:Invent 2026 で「Claude Keeps Building: How Coding Agents Change Software Development (sponsored by Anthropic)」…"
+        },
+        {
+          "title": "Amazon は AI エージェントが 94 アクションの侵入試行を 12.7 分で完了するのを監視しました",
+          "link": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
+          "source": "The Register（英語）",
+          "published": "2026-12-03T16:30:00",
+          "excerpt": "幸いなことに、それは本物の MCP サーバーではなく、ハニーポット センサーでした。しかし、脅威が非常に、非常に、現実的であることを示しています。"
+        },
+        {
+          "title": "新しい調査データがそれを裏付ける: エージェント型 AI の時代において、VM はこれまで以上に不可欠です",
+          "link": "https://www.theregister.com/ai-and-ml/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5312528",
+          "source": "The Register（英語）",
+          "published": "2026-12-03T16:00:00",
+          "excerpt": "パートナー コンテンツ: 境界線は依然として重要であることが判明"
+        },
+        {
+          "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
+          "link": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
+          "source": "Publickey",
+          "published": "2026-12-03T15:29:28",
+          "excerpt": "Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました（OpenAIに関する発表…"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が8件。この記事は BABY JOB Advent Calendar 2026 の 2 日目の記事です。踏み台 EC2 であっても、OS のセキュリティアップデートは欠かせません。…",
+      "summary": "クラウドの新着が5件。スタンダードからマルチテナントディストリビューションに、利用中のドメインを無停止で移動できました。約1秒間隔で送ったリクエスト47件は全件 200 で、応答元の切り替わりは1回だけでした。所有権の確認には TXT レコードを使いました。…",
       "articles": [
         {
-          "title": "踏み台 EC2 を使い捨てにしてメンテナンスを減らす | BABY JOB  テックブログのフィード",
-          "link": "https://zenn.dev/babyjob/articles/ephemeral-bastion-ec2",
-          "source": "企業テックブログまとめ",
-          "published": "2026-12-01T15:00:06",
-          "excerpt": "この記事は BABY JOB Advent Calendar 2026 の 2 日目の記事です。踏み台 EC2 であっても、OS のセキュリティアップデートは欠かせません。…"
+          "title": "CloudFront SaaS Manager の OnDomainTakeover で マルチテナントディストリビューションにドメインを移してみた",
+          "link": "https://dev.classmethod.jp/articles/cloudfront-domain-takeover-distribution-tenants/",
+          "source": "DevelopersIO",
+          "published": "2026-12-03T14:20:20",
+          "excerpt": "スタンダードからマルチテナントディストリビューションに、利用中のドメインを無停止で移動できました。約1秒間隔で送ったリクエスト47件は全件 200 で、応答元の切り替わりは1回だけでした。所有権の確認には TXT レコードを使いました。…"
         },
         {
-          "title": "【AWSハンズオン #4】AWS初心者の僕が、EC2でインスタンスを起動してみた",
-          "link": "https://zenn.dev/sho_aws_article/articles/8d72dced4cd502",
+          "title": "「Excel台帳をシステム化して」の丸投げにどう答える？　情シス向け“移行先”判断ガイド",
+          "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/03/news026.html",
+          "source": "@IT",
+          "published": "2026-12-03T09:00:00",
+          "excerpt": "ゴムマリは、現業部門からExcel台帳のシステム化を求められた際に、今後の管理方法を判断するためのPDFのガイドを無料公開した。その中身を見ていこう。"
+        },
+        {
+          "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」　CloudflareのCEO「軽く見ないで」",
+          "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
+          "source": "ITmedia NEWS",
+          "published": "2026-12-03T08:34:37",
+          "excerpt": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社は、耐量子暗号（PQC）への移行を急ぐよう求める米政府の勧告を「強く支持する」との共同声明を発表した。"
+        },
+        {
+          "title": "VPC Flow LogsとDuckDBで障害調査ツールを作ってみた",
+          "link": "https://zenn.dev/kurojica/articles/512cb50d060a9e",
           "source": "Zenn AWSトピック",
-          "published": "2026-12-01T09:48:05",
-          "excerpt": "クラウドエンジニアを目指して、AWSのコンソール画面を触り始めた翔平です。前回は、DynamoDBでテーブルを作りました。今回は、Amazon EC2 で、仮想サーバー（インスタンス）を起動してみた記録です。やったことは次の2つです。…"
-        },
-        {
-          "title": "Amazon S3 Vectors で権限の境界をまたいで検索する SaaS 向け RAG（個人・テナント・共有スペース）",
-          "link": "https://zenn.dev/aws_japan/articles/s3-vectors-cross-scope-rag-search",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-01T09:39:47",
-          "excerpt": "本記事は「Amazon S3 Vectors で作るマルチテナント RAG ― IAM で分離できる範囲と共有インデックスの注意点」の続編です。…"
-        },
-        {
-          "title": "Introducing High-Frequency Graviton5-based Amazon EC2 X9gdz instances",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/high-frequency-graviton5-ec2-x9gdz/",
-          "source": "AWS What's New（英語）",
-          "published": "2026-12-01T08:08:00",
-          "excerpt": "AWS is announcing the preview of Amazon EC2 X9gdz instances, the fastest instances in AWS for electronic design automati…"
+          "published": "2026-12-03T01:20:07",
+          "excerpt": "こんにちは、AI Labの川口あいです。クロジカでは、クラウドサーバーの構築・運用を支援しています。Webサーバーへのアクセスが集中すると、サーバーの負荷が高まり、サイトの応答速度が低下する場合があります。…"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が15件。At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launc…",
+      "summary": "セキュリティの新着が10件。はじめに Fusic Advent Calendar 2026 4日目です！株式会社Fusicでエンジニアをしている山本です。…",
       "articles": [
         {
-          "title": "AWS is making a higher standard of security possible",
-          "link": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
-          "source": "AWS News Blog（英語）",
-          "published": "2026-12-01T16:32:44",
-          "excerpt": "At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launc…"
+          "title": "Transfer Family で利用者ごとに数百のディレクトリを出し分ける認可の作り方",
+          "link": "https://qiita.com/ya_ma23/items/865ac722b1821ad7d542",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-03T16:40:28",
+          "excerpt": "はじめに Fusic Advent Calendar 2026 4日目です！株式会社Fusicでエンジニアをしている山本です。…"
         },
         {
-          "title": "Huang defends China chip strategy, denies national security violations",
-          "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+          "title": "Aikido の評価額は 4 倍の 40 億ドルとなり、ヨーロッパで最も価値のあるサイバーセキュリティのスタートアップ企業となる",
+          "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
           "source": "TechCrunch（英語）",
-          "published": "2026-12-01T15:10:22",
-          "excerpt": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations…"
+          "published": "2026-12-03T16:27:49",
+          "excerpt": "合気道の収益は10か月で400％増加し、約1億ドルとなった。"
         },
         {
-          "title": "Raspberry Pi moves to daily OS images in the name of security",
-          "link": "https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625",
+          "title": "「使っているライブラリで脆弱性あるみたいなんだけどどうする」から始める脆弱性対応 | BABY JOB  テックブログのフィード",
+          "link": "https://zenn.dev/babyjob/articles/mackey0225-library-vulnerability-first-steps",
+          "source": "企業テックブログまとめ",
+          "published": "2026-12-03T15:00:38",
+          "excerpt": "この記事は BABY JOB Advent Calendar 2026 の 4 日目の記事です。この記事は、2026年11月28日に開催された JJUG CCC 2026 Fall で登壇した内容をベースに記事化したものです。…"
+        },
+        {
+          "title": "英国、公共サービスにランサムウェアラケットへの支払いを停止するよう指示",
+          "link": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
           "source": "The Register（英語）",
-          "published": "2026-12-01T14:02:00",
-          "excerpt": "Standard desktop edition drops preinstalled browsers, offering Chromium or Firefox during first boot"
-        },
-        {
-          "title": "大手企業の7割「年末年始のセキュリティが心配」　通常時より強化している対策は？",
-          "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news047.html",
-          "source": "@IT",
-          "published": "2026-12-01T08:15:00",
-          "excerpt": "セキュリティの信用評価プラットフォームを提供するアシュアードの調査によると、自社への直接的なサイバー攻撃被害は51.4％、取引先起因の被害も46.8％に上り、サプライチェーン全体の対策の遅れも浮き彫りになっている。"
+          "published": "2026-12-03T14:44:00",
+          "excerpt": "重要インフラ事業者も禁止に直面しており、中規模および大企業に対する攻撃報告の義務化も行われている"
         }
       ]
     },
     {
       "id": "data",
       "label": "データ分析",
-      "summary": "データ分析の新着が2件。Ars talks to Rep.Zoe Lofgren, who's in line to chair the House Science Committee.…",
+      "summary": "データ分析の新着が1件。Datadog、AIエージェント「Bits AI」の新機能と「AI Control Plane」を発表",
       "articles": [
         {
-          "title": "Is accountability coming for Trump administration's war on science?",
-          "link": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
-          "source": "Ars Technica（英語）",
-          "published": "2026-12-01T15:14:44",
-          "excerpt": "Ars talks to Rep.Zoe Lofgren, who's in line to chair the House Science Committee.…"
-        },
-        {
-          "title": "[AWS]【検証】Amazon DynamoDB Accelerator（DAX）を試す",
-          "link": "https://zenn.dev/77nnaapp/articles/760e8b826f229d",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-01T09:37:32",
-          "excerpt": "同じ顧客情報を何度も取得する場合、DAXにキャッシュがあれば、DynamoDBまでアクセスせずにデータを返せます。読み取りレイテンシーをミリ秒からマイクロ秒に短縮できる場合があります。…"
+          "title": "Datadog、AIエージェント「Bits AI」の新機能と「AI Control Plane」を発表",
+          "link": "https://codezine.jp/article/detail/30571",
+          "source": "CodeZine",
+          "published": "2026-12-03T05:30:00",
+          "excerpt": "Datadog、AIエージェント「Bits AI」の新機能と「AI Control Plane」を発表"
         }
       ]
     },
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が5件。はじめに 2026年11月30日、新しいAWS Amplify（Amplify Gen 3）が発表されました。…",
+      "summary": "開発ツールの新着が3件。GitHub、Copilotの組織向けモデルルールのプレビューを2027年1月に終了",
       "articles": [
         {
-          "title": "【AWS re:Invent 2026】Amplify Gen 3とは？Gen 2との違いや新しいWebアプリ開発の仕組みを理解する",
-          "link": "https://qiita.com/iokubotera7/items/f14851986714093213a3",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-01T15:54:30",
-          "excerpt": "はじめに 2026年11月30日、新しいAWS Amplify（Amplify Gen 3）が発表されました。…"
+          "title": "GitHub、Copilotの組織向けモデルルールのプレビューを2027年1月に終了",
+          "link": "https://codezine.jp/article/detail/30560",
+          "source": "CodeZine",
+          "published": "2026-12-03T07:00:00",
+          "excerpt": "GitHub、Copilotの組織向けモデルルールのプレビューを2027年1月に終了"
         },
         {
-          "title": "【文系未経験】新卒1年目が半年で基本情報・AWS SAAに合格し、設計〜デプロイまでやりきった学習法",
-          "link": "https://qiita.com/Zero2CloudArch/items/527f8b8db1791a1e1081",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-01T15:50:16",
-          "excerpt": "【文系未経験】新卒1年目が半年で基本情報・AWS SAAに合格し、設計〜デプロイまでやりきった学習法 はじめに はじめまして！2026年4月に新卒で入社した、文系（経営学部）出身・1年目のエンジニアです。…"
-        },
-        {
-          "title": "【Next.js × Django】本番デプロイで踏み抜いた罠全記録〜ローカル完動からの生還劇〜",
-          "link": "https://zenn.dev/curicle/articles/f46df0885fe61d",
+          "title": "AWS Amplify Gen 3は何が違う？Gen 2と比べて東京で試したら、SSR が約30秒で切れた",
+          "link": "https://zenn.dev/yamato_snow/articles/amplify-gen3-tokyo-ssr-30s",
           "source": "Zenn AWSトピック",
-          "published": "2026-12-01T10:23:57",
-          "excerpt": "「ローカルの Docker 環境では問題なく動いていたのに、本番サーバーにデプロイした途端に動かなくなる」 Web アプリケーションを開発していると、一度は通る道ではないでしょうか。…"
+          "published": "2026-12-03T03:42:41",
+          "excerpt": "2026年11月30日（米国時間）に、AWS Amplify が作り直されて発表されました。ホスティング、PostgreSQL のデータベース、ログイン、データの API が1つにまとまり、無料の Basic プランから始められます。…"
         },
         {
-          "title": "AWS Quick で HIPAA 対応の環境に AI をデプロイする",
-          "link": "https://aws.amazon.com/jp/blogs/news/deploy-ai-in-a-hipaa-eligible-environment-with-amazon-quick/",
-          "source": "AWS 公式ブログ（日本語）",
-          "published": "2026-12-01T07:20:20",
-          "excerpt": "AWS Quick は HIPAA 対応のサービスですが、それだけで環境が HIPAA に準拠するわけではありません。…"
+          "title": "「鍵を消したはず」のGitHub Actions OIDC、2026年に露わになった4つの死角",
+          "link": "https://zenn.dev/yx/articles/c341b0087b0401",
+          "source": "Zenn AWSトピック",
+          "published": "2026-12-03T01:19:16",
+          "excerpt": "GitHub ActionsからAWSやGCPへの長期的なアクセスキーを追い出し、OIDC(OpenID Connect)による短命トークンに置き換える。この移行はもはや「当然やること」として語られる場面が増えた。…"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "Kiro のエンタープライズ管理が、Policy as Code によるガバナンスと OpenTelemetry に対応",
-      "link": "https://aws.amazon.com/jp/blogs/news/enterprise-management/",
-      "source": "AWS 公式ブログ（日本語）",
-      "published": "2026-12-01T16:42:01",
-      "excerpt": "組織は、品質、コスト、セキュリティを管理下に置いたまま、信頼が高まるのに合わせてエージェントの自律性を広げられるようになりました。…"
-    },
-    {
-      "title": "メモリが Kiro のクライアント間で同期され、Kiro Crew でも使えるようになりました",
-      "link": "https://aws.amazon.com/jp/blogs/news/memory/",
-      "source": "AWS 公式ブログ（日本語）",
-      "published": "2026-12-01T16:41:32",
-      "excerpt": "メモリは Kiro のアカウントを通じて、クライアントとデバイスをまたいで同期されます。…"
-    },
-    {
-      "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
-      "link": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
+      "title": "Huang が Nvidia が 2025 年 6 月に Megaspeed を禁止した理由を説明",
+      "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
       "source": "TechCrunch（英語）",
-      "published": "2026-12-01T16:15:38",
-      "excerpt": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services."
+      "published": "2026-12-03T16:40:08",
+      "excerpt": "Nvidiaの最高経営責任者（CEO）ジェンセン・ファン氏は議員らに対し、マレーシアのデータセンター運営会社メガスピードが中国へのチップ密輸への懸念から機器の検査に抵抗したため、2025年6月に同社へのAIチップの供給を停止したと述べた。"
     },
     {
-      "title": "[随時更新] re:Invent 2026 CEO Keynote with Matt Garman まとめ #AWSreInvent",
-      "link": "https://dev.classmethod.jp/articles/reinvent-2026-ceo-keynote/",
+      "title": "マムダニ: スライスしたいからといって、好きな場所に駐車することはできません",
+      "link": "https://nyc.streetsblog.org/2026/12/02/wednesdays-headlines-you-cannot-double-park-to-get-pizza-edition",
+      "source": "Hacker News（英語）",
+      "published": "2026-12-03T15:59:52",
+      "excerpt": "記事の URL: https://nyc.streetsblog.…"
+    },
+    {
+      "title": "AzureのNSGは複数サブネットで共有できる？1つだけ別のNSGに付け替えて確かめた",
+      "link": "https://dev.classmethod.jp/articles/azure-nsg-subnet-association/",
       "source": "DevelopersIO",
-      "published": "2026-12-01T16:09:32",
-      "excerpt": "AWS re:Invent 2026 CEO Keynoteをまとめます"
+      "published": "2026-12-03T15:57:07",
+      "excerpt": "AzureのNSGは複数のサブネットで共有できますが、1つのサブネットに関連付けられるNSGは1つまでです。NSGを共有した2つのサブネットのうち片方だけを別のNSGに付け替え、APIとポータルで関連付けを確かめました。…"
+    },
+    {
+      "title": "クラウドを使うメリット -後編-",
+      "link": "https://qiita.com/omunomi/items/0ef1fcc2bc069e9b243a",
+      "source": "Qiita AWSタグ",
+      "published": "2026-12-03T15:50:53",
+      "excerpt": "第3回 「クラウドを使うメリット -後編-」 こちらは、全25記事を通じてAWS未経験者が、学習しながら理解を深めていく過程そのものを記録する記事です。細かいいきさつや企画説明は以下記事をご確認いただけますと幸いです。…"
     }
   ]
 }
