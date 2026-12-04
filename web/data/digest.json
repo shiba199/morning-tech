@@ -1,185 +1,192 @@
 {
-  "generated_at": "2026-12-03T16:43:45",
+  "generated_at": "2026-12-04T09:03:38",
   "window_hours": 24,
-  "total": 73,
+  "total": 110,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が18件。はじめに AWS re:Invent 2026 で「Claude Keeps Building: How Coding Agents Change Software Development (sponsored by Anthropic)」…",
+      "summary": "生成AIの新着が19件。製造業の複雑な業務ルール（同じ指標でも定義で数値が大きく変わる、部門ごとに用語の定義が分かれている）をClaudeから確実に参照させるために、catalog・用語集・オントロジーをコンテキストレイヤーとしてGoogleドライブに置き、Ski…",
       "articles": [
         {
-          "title": "【AWS re:Invent 2026】PR に人の承認を何人求めるかを、Anthropic は変更のリスクで決めている",
-          "link": "https://qiita.com/Nori_99/items/47f5e44d88f319537a65",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-03T16:32:20",
-          "excerpt": "はじめに AWS re:Invent 2026 で「Claude Keeps Building: How Coding Agents Change Software Development (sponsored by Anthropic)」…"
+          "title": "Googleドライブ上に製造業のオントロジーや用語集を含むコンテキストレイヤーを定義し、ClaudeからSnowflakeを分析する構成を検証してみた",
+          "link": "https://dev.classmethod.jp/articles/query-with-context-layer-and-snowflake-cortex-agent-for-manufacturing/",
+          "source": "DevelopersIO",
+          "published": "2026-12-04T07:36:27",
+          "excerpt": "製造業の複雑な業務ルール（同じ指標でも定義で数値が大きく変わる、部門ごとに用語の定義が分かれている）をClaudeから確実に参照させるために、catalog・用語集・オントロジーをコンテキストレイヤーとしてGoogleドライブに置き、Ski…"
         },
         {
-          "title": "Amazon は AI エージェントが 94 アクションの侵入試行を 12.7 分で完了するのを監視しました",
-          "link": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
-          "source": "The Register（英語）",
-          "published": "2026-12-03T16:30:00",
-          "excerpt": "幸いなことに、それは本物の MCP サーバーではなく、ハニーポット センサーでした。しかし、脅威が非常に、非常に、現実的であることを示しています。"
+          "title": "AWSとOpenAIが協力してFDEを展開へ",
+          "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
+          "source": "ITmedia NEWS",
+          "published": "2026-12-04T05:08:28",
+          "excerpt": "米Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。"
         },
         {
-          "title": "新しい調査データがそれを裏付ける: エージェント型 AI の時代において、VM はこれまで以上に不可欠です",
-          "link": "https://www.theregister.com/ai-and-ml/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5312528",
-          "source": "The Register（英語）",
-          "published": "2026-12-03T16:00:00",
-          "excerpt": "パートナー コンテンツ: 境界線は依然として重要であることが判明"
+          "title": "AWS DevOps Agent から AWS Ops Agent への進化",
+          "link": "https://aws.amazon.com/jp/blogs/news/aws-ops-agent-evolution-of-aws-devops-agent/",
+          "source": "AWS 公式ブログ（日本語）",
+          "published": "2026-12-04T04:41:31",
+          "excerpt": "AI によってソフトウェアのデリバリーが加速し、アプリケーションが複雑になるなか、運用チームにはアプリケーションの信頼性を損なわずに変化についていくことが求められます。…"
         },
         {
-          "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
-          "link": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
-          "source": "Publickey",
-          "published": "2026-12-03T15:29:28",
-          "excerpt": "Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました（OpenAIに関する発表…"
+          "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+          "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+          "source": "Hacker News（英語）",
+          "published": "2026-12-04T04:14:12",
+          "excerpt": "Article URL: https://futurism.com/artificial-intelligence/openai-financial-trouble Comments URL: https://news.…"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が5件。スタンダードからマルチテナントディストリビューションに、利用中のドメインを無停止で移動できました。約1秒間隔で送ったリクエスト47件は全件 200 で、応答元の切り替わりは1回だけでした。所有権の確認には TXT レコードを使いました。…",
+      "summary": "クラウドの新着が5件。これまで、Kyverno のポリシー運用について記事を書いてきました。Kyverno は、Pod が作られる前に YAML を見て、危ないものを拒否する道具です。では、動き出したあとのコンテナの中は何が見ているのでしょうか。…",
       "articles": [
         {
-          "title": "CloudFront SaaS Manager の OnDomainTakeover で マルチテナントディストリビューションにドメインを移してみた",
-          "link": "https://dev.classmethod.jp/articles/cloudfront-domain-takeover-distribution-tenants/",
-          "source": "DevelopersIO",
-          "published": "2026-12-03T14:20:20",
-          "excerpt": "スタンダードからマルチテナントディストリビューションに、利用中のドメインを無停止で移動できました。約1秒間隔で送ったリクエスト47件は全件 200 で、応答元の切り替わりは1回だけでした。所有権の確認には TXT レコードを使いました。…"
+          "title": "Falco は何を守る？ MITRE ATT&amp;CK で Kubernetes の守りを並べたら、止める仕組みが無い所があった | Scalar Solution Engineer Blogのフィード",
+          "link": "https://zenn.dev/scalar_sol_blog/articles/c058f658cd3c0d",
+          "source": "企業テックブログまとめ",
+          "published": "2026-12-04T08:30:06",
+          "excerpt": "これまで、Kyverno のポリシー運用について記事を書いてきました。Kyverno は、Pod が作られる前に YAML を見て、危ないものを拒否する道具です。では、動き出したあとのコンテナの中は何が見ているのでしょうか。…"
         },
         {
-          "title": "「Excel台帳をシステム化して」の丸投げにどう答える？　情シス向け“移行先”判断ガイド",
-          "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/03/news026.html",
-          "source": "@IT",
-          "published": "2026-12-03T09:00:00",
-          "excerpt": "ゴムマリは、現業部門からExcel台帳のシステム化を求められた際に、今後の管理方法を判断するためのPDFのガイドを無料公開した。その中身を見ていこう。"
-        },
-        {
-          "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」　CloudflareのCEO「軽く見ないで」",
-          "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
+          "title": "暗号資産大手Coinbaseが「コードレッド」　耐量子暗号移行を最優先に……「自社も暗号資産も安全」とも強調",
+          "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003728/",
           "source": "ITmedia NEWS",
-          "published": "2026-12-03T08:34:37",
-          "excerpt": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社は、耐量子暗号（PQC）への移行を急ぐよう求める米政府の勧告を「強く支持する」との共同声明を発表した。"
+          "published": "2026-12-04T05:51:49",
+          "excerpt": "Coinbaseの耐量子暗号対応メンバーは年末にかけ、社内の誰にでも声をかけ、今の作業を止めて協力してもらえる。一方で、「差し迫った脅威はなく、Coinbaseも暗号資産も安全」とも強調している。"
         },
         {
-          "title": "VPC Flow LogsとDuckDBで障害調査ツールを作ってみた",
-          "link": "https://zenn.dev/kurojica/articles/512cb50d060a9e",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-03T01:20:07",
-          "excerpt": "こんにちは、AI Labの川口あいです。クロジカでは、クラウドサーバーの構築・運用を支援しています。Webサーバーへのアクセスが集中すると、サーバーの負荷が高まり、サイトの応答速度が低下する場合があります。…"
+          "title": "RDSの識別子を付け替えてスナップショットから復元すると、接続先や監視設定はそのまま使えるのか試してみた",
+          "link": "https://dev.classmethod.jp/articles/rds-rename-restore-snapshot-endpoint-monitoring/",
+          "source": "DevelopersIO",
+          "published": "2026-12-04T05:03:53",
+          "excerpt": "RDSのDBインスタンスを作り直す際、元の識別子で復元することでエンドポイントと監視設定を維持できるか検証しました。実際にスナップショットからの復元とMySQL 8.…"
+        },
+        {
+          "title": "OpenAIやAnthropicなど8社、耐量子暗号への早期移行を促す米政府の指針を支持 ——Cloudflareは移行完了目標を2029年から2027年末に前倒し",
+          "link": "https://gihyo.jp/article/2026/12/post-quantum-cryptography-joint-statement?utm_source=feed",
+          "source": "gihyo.jp 開発",
+          "published": "2026-12-04T02:07:08",
+          "excerpt": "OpenAIやAnthropicなど8社は2026年12月2日、耐量子暗号（PQC）への早期移行を促す米政府の指針を強く支持する共同声明を発表した。…"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が10件。はじめに Fusic Advent Calendar 2026 4日目です！株式会社Fusicでエンジニアをしている山本です。…",
+      "summary": "セキュリティの新着が11件。The Linux Foundation Japan、AIがセキュリティに与える影響の2026年調査レポート日本語版を公開",
       "articles": [
         {
-          "title": "Transfer Family で利用者ごとに数百のディレクトリを出し分ける認可の作り方",
-          "link": "https://qiita.com/ya_ma23/items/865ac722b1821ad7d542",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-03T16:40:28",
-          "excerpt": "はじめに Fusic Advent Calendar 2026 4日目です！株式会社Fusicでエンジニアをしている山本です。…"
+          "title": "The Linux Foundation Japan、AIがセキュリティに与える影響の2026年調査レポート日本語版を公開",
+          "link": "https://codezine.jp/article/detail/30595",
+          "source": "CodeZine",
+          "published": "2026-12-04T06:45:00",
+          "excerpt": "The Linux Foundation Japan、AIがセキュリティに与える影響の2026年調査レポート日本語版を公開"
         },
         {
-          "title": "Aikido の評価額は 4 倍の 40 億ドルとなり、ヨーロッパで最も価値のあるサイバーセキュリティのスタートアップ企業となる",
-          "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-          "source": "TechCrunch（英語）",
-          "published": "2026-12-03T16:27:49",
-          "excerpt": "合気道の収益は10か月で400％増加し、約1億ドルとなった。"
+          "title": "SSM Session Managerのポートフォワード先のIAMでの制限方法を確認してみた",
+          "link": "https://dev.classmethod.jp/articles/ssm-pf-custom-doc/",
+          "source": "DevelopersIO",
+          "published": "2026-12-04T06:26:36",
+          "excerpt": "AWS SSM Session Managerでユーザごとにポートフォワーディングの接続先を制限する方法を検証しました。カスタムドキュメントとIAMポリシーの組み合わせで、どのように制御が機能するのかを確認しています。"
         },
         {
-          "title": "「使っているライブラリで脆弱性あるみたいなんだけどどうする」から始める脆弱性対応 | BABY JOB  テックブログのフィード",
-          "link": "https://zenn.dev/babyjob/articles/mackey0225-library-vulnerability-first-steps",
-          "source": "企業テックブログまとめ",
-          "published": "2026-12-03T15:00:38",
-          "excerpt": "この記事は BABY JOB Advent Calendar 2026 の 4 日目の記事です。この記事は、2026年11月28日に開催された JJUG CCC 2026 Fall で登壇した内容をベースに記事化したものです。…"
+          "title": "暗号資産大手Coinbaseが「コードレッド」　耐量子暗号移行を最優先に……「自社も暗号資産も安全」とも強調",
+          "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003728/",
+          "source": "ITmedia NEWS",
+          "published": "2026-12-04T05:51:49",
+          "excerpt": "Coinbaseの耐量子暗号対応メンバーは年末にかけ、社内の誰にでも声をかけ、今の作業を止めて協力してもらえる。一方で、「差し迫った脅威はなく、Coinbaseも暗号資産も安全」とも強調している。"
         },
         {
-          "title": "英国、公共サービスにランサムウェアラケットへの支払いを停止するよう指示",
-          "link": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
-          "source": "The Register（英語）",
-          "published": "2026-12-03T14:44:00",
-          "excerpt": "重要インフラ事業者も禁止に直面しており、中規模および大企業に対する攻撃報告の義務化も行われている"
+          "title": "ITシステムの「暗号破り」、AIで早まる恐れ　米政府とIT大手が勧告　仮想通貨は暴落",
+          "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003719/",
+          "source": "ITmedia NEWS",
+          "published": "2026-12-04T03:15:30",
+          "excerpt": "人工知能（AI）が悪用される懸念を背景に、米政府と米IT大手がそれぞれ、官民のサイバーセキュリティ強化を前倒しで進めるよう促す「勧告」を出した。"
         }
       ]
     },
     {
       "id": "data",
       "label": "データ分析",
-      "summary": "データ分析の新着が1件。Datadog、AIエージェント「Bits AI」の新機能と「AI Control Plane」を発表",
+      "summary": "データ分析の新着が3件。Support chap kept being sent to locations with next-level dust problems",
       "articles": [
         {
-          "title": "Datadog、AIエージェント「Bits AI」の新機能と「AI Control Plane」を発表",
-          "link": "https://codezine.jp/article/detail/30571",
-          "source": "CodeZine",
-          "published": "2026-12-03T05:30:00",
-          "excerpt": "Datadog、AIエージェント「Bits AI」の新機能と「AI Control Plane」を発表"
+          "title": "Working in an actual chocolate factory smelled great, but made maintenance a dark and bitter chore",
+          "link": "https://www.theregister.com/on-prem/2026/12/04/working-in-an-actual-chocolate-factory-smelled-great-but-made-maintenance-a-dark-and-bitter-chore/5314186",
+          "source": "The Register（英語）",
+          "published": "2026-12-04T07:32:00",
+          "excerpt": "Support chap kept being sent to locations with next-level dust problems"
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+          "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+          "source": "TechCrunch（英語）",
+          "published": "2026-12-04T00:35:52",
+          "excerpt": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, hi…"
+        },
+        {
+          "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+          "link": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
+          "source": "Ars Technica（英語）",
+          "published": "2026-12-03T20:22:32",
+          "excerpt": "Happy Rocky Day!"
         }
       ]
     },
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が3件。GitHub、Copilotの組織向けモデルルールのプレビューを2027年1月に終了",
+      "summary": "開発ツールの新着が2件。GitHub、課金使用状況レポートAPIの取得範囲を過去24か月に制限　2027年1月1日から",
       "articles": [
         {
-          "title": "GitHub、Copilotの組織向けモデルルールのプレビューを2027年1月に終了",
-          "link": "https://codezine.jp/article/detail/30560",
+          "title": "GitHub、課金使用状況レポートAPIの取得範囲を過去24か月に制限　2027年1月1日から",
+          "link": "https://codezine.jp/article/detail/30579",
           "source": "CodeZine",
-          "published": "2026-12-03T07:00:00",
-          "excerpt": "GitHub、Copilotの組織向けモデルルールのプレビューを2027年1月に終了"
+          "published": "2026-12-04T07:00:00",
+          "excerpt": "GitHub、課金使用状況レポートAPIの取得範囲を過去24か月に制限　2027年1月1日から"
         },
         {
-          "title": "AWS Amplify Gen 3は何が違う？Gen 2と比べて東京で試したら、SSR が約30秒で切れた",
-          "link": "https://zenn.dev/yamato_snow/articles/amplify-gen3-tokyo-ssr-30s",
+          "title": "Terraform MCP Server を活用して自律的な障害調査エージェントを構築する",
+          "link": "https://zenn.dev/bin_zsh/articles/75d297d8bd6de2",
           "source": "Zenn AWSトピック",
-          "published": "2026-12-03T03:42:41",
-          "excerpt": "2026年11月30日（米国時間）に、AWS Amplify が作り直されて発表されました。ホスティング、PostgreSQL のデータベース、ログイン、データの API が1つにまとまり、無料の Basic プランから始められます。…"
-        },
-        {
-          "title": "「鍵を消したはず」のGitHub Actions OIDC、2026年に露わになった4つの死角",
-          "link": "https://zenn.dev/yx/articles/c341b0087b0401",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-03T01:19:16",
-          "excerpt": "GitHub ActionsからAWSやGCPへの長期的なアクセスキーを追い出し、OIDC(OpenID Connect)による短命トークンに置き換える。この移行はもはや「当然やること」として語られる場面が増えた。…"
+          "published": "2026-12-03T18:45:31",
+          "excerpt": "HashiCorp Japan Advent Calendar 2026 4日目の記事です AWS DevOps Agent は 2026/12/2 に AWS Ops Agent に名称が変更されました。なんやねん。…"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "Huang が Nvidia が 2025 年 6 月に Megaspeed を禁止した理由を説明",
-      "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "title": "AWS European Sovereign Cloud: architecture, assurance, and compliance",
+      "link": "https://www.theregister.com/paas-and-iaas/2026/12/04/partner-content-partner-content-aws-european-sovereign-cloud-architecture-assurance-and-compliance/5312386",
+      "source": "The Register（英語）",
+      "published": "2026-12-04T09:00:00",
+      "excerpt": "PARTNER CONTENT: How to evaluate sovereign cloud infrastructure beyond certifications"
+    },
+    {
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
       "source": "TechCrunch（英語）",
-      "published": "2026-12-03T16:40:08",
-      "excerpt": "Nvidiaの最高経営責任者（CEO）ジェンセン・ファン氏は議員らに対し、マレーシアのデータセンター運営会社メガスピードが中国へのチップ密輸への懸念から機器の検査に抵抗したため、2025年6月に同社へのAIチップの供給を停止したと述べた。"
+      "published": "2026-12-04T08:50:43",
+      "excerpt": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania…"
     },
     {
-      "title": "マムダニ: スライスしたいからといって、好きな場所に駐車することはできません",
-      "link": "https://nyc.streetsblog.org/2026/12/02/wednesdays-headlines-you-cannot-double-park-to-get-pizza-edition",
-      "source": "Hacker News（英語）",
-      "published": "2026-12-03T15:59:52",
-      "excerpt": "記事の URL: https://nyc.streetsblog.…"
+      "title": "Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss",
+      "link": "https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463",
+      "source": "The Register（英語）",
+      "published": "2026-12-04T08:45:00",
+      "excerpt": "'This is a strategic call to arms.It is not a tactical emergency'…"
     },
     {
-      "title": "AzureのNSGは複数サブネットで共有できる？1つだけ別のNSGに付け替えて確かめた",
-      "link": "https://dev.classmethod.jp/articles/azure-nsg-subnet-association/",
-      "source": "DevelopersIO",
-      "published": "2026-12-03T15:57:07",
-      "excerpt": "AzureのNSGは複数のサブネットで共有できますが、1つのサブネットに関連付けられるNSGは1つまでです。NSGを共有した2つのサブネットのうち片方だけを別のNSGに付け替え、APIとポータルで関連付けを確かめました。…"
-    },
-    {
-      "title": "クラウドを使うメリット -後編-",
-      "link": "https://qiita.com/omunomi/items/0ef1fcc2bc069e9b243a",
-      "source": "Qiita AWSタグ",
-      "published": "2026-12-03T15:50:53",
-      "excerpt": "第3回 「クラウドを使うメリット -後編-」 こちらは、全25記事を通じてAWS未経験者が、学習しながら理解を深めていく過程そのものを記録する記事です。細かいいきさつや企画説明は以下記事をご確認いただけますと幸いです。…"
+      "title": "ESLint プラグインを上げたときに、ルールが緩んでいないかを機械的に確かめる | Social PLUS Tech Blogのフィード",
+      "link": "https://zenn.dev/socialplus/articles/b302e862cafd10",
+      "source": "企業テックブログまとめ",
+      "published": "2026-12-04T08:42:21",
+      "excerpt": "こんにちは、ずっきーです！フロントエンドのモノレポで、ESLint 10 に上げる事前準備として、先にプラグインを ESLint 10 でも動くバージョンへ上げました。…"
     }
   ]
 }
