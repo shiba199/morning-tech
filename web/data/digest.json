@@ -1,84 +1,98 @@
 {
-  "generated_at": "2026-12-05T01:08:32",
+  "generated_at": "2026-12-05T09:20:14",
   "window_hours": 24,
-  "total": 140,
+  "total": 110,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が21件。同四半期の収益は停滞したと伝えられているが、同社は2つの新しいフロンティアモデルで請求の問題も抱えており、広告収益は改善している可能性があると同社は述べた。",
+      "summary": "生成AIの新着が21件。/plugin install に owner/repo や https:// を渡すだけでプラグインを入れてすぐ使える Claude Code v2.1.337 を、DuckDB のプラグインで検証しました。…",
       "articles": [
         {
-          "title": "OpenAIの年間収益は500億ドルに達すると伝えられている",
-          "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-          "source": "TechCrunch（英語）",
-          "published": "2026-12-05T00:14:47",
-          "excerpt": "同四半期の収益は停滞したと伝えられているが、同社は2つの新しいフロンティアモデルで請求の問題も抱えており、広告収益は改善している可能性があると同社は述べた。"
-        },
-        {
-          "title": "[レポート]SaaS組込AIエージェントに機微な情報を持つ時の4パターンのテナントモデルを学べるワークショップ #AWSreInvent #ARC331",
-          "link": "https://dev.classmethod.jp/articles/reinvent-2026-arc331-report/",
+          "title": "Claude Code v2.1.337 の主要アップデート - /plugin install の Git アドレス対応と claude -p の終了コード変更",
+          "link": "https://dev.classmethod.jp/articles/20261205-cc-updates-v2-1-337/",
           "source": "DevelopersIO",
-          "published": "2026-12-04T23:55:55",
-          "excerpt": "機微なデータを含むSaaSなどでAIエージェントを動かす場合、データをどう持つかが重要です。ここではAWSが提唱するSaaS Anywhereの内容に沿ったデプロイモデルが学べます"
+          "published": "2026-12-05T07:53:08",
+          "excerpt": "/plugin install に owner/repo や https:// を渡すだけでプラグインを入れてすぐ使える Claude Code v2.1.337 を、DuckDB のプラグインで検証しました。…"
         },
         {
-          "title": "カリフォルニア州からチャットボットにうんざりした顧客へ: 2027 年からは人間のエージェントを要求できるようになります",
-          "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-          "source": "Ars Technica（英語）",
-          "published": "2026-12-04T22:52:03",
-          "excerpt": "大企業では、15 分以内に実際の担当者をオファーするか、電話の予約をする必要があります。"
+          "title": "[レポート]AIエージェントのツール呼び出しとスクリプト実行を、CedarとRexで制御するワークショップ #AWSreInvent #OPN309",
+          "link": "https://dev.classmethod.jp/articles/reinvent-2026-opn309-report/",
+          "source": "DevelopersIO",
+          "published": "2026-12-05T07:44:22",
+          "excerpt": "Cederを使ってユーザーやスクリプトの実行を制御します。使いこなしましょう！"
         },
         {
-          "title": "OpenAI の行列乗算の論文は、コンピューター サイエンスのより困難な問題を解決しました",
-          "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-          "source": "Hacker News（英語）",
-          "published": "2026-12-04T22:01:24",
-          "excerpt": "https://archive.ph/vNsW4 コメント URL: https://news.ycombinator.com/item?id=50767519 ポイント: 14 コメント数: 4"
+          "title": "[レポート] 生成AIのコスト削減を品質と一緒に測るセッションに参加しました #AWSreInvent #AIM409",
+          "link": "https://dev.classmethod.jp/articles/reinvent2026-report-aim409/",
+          "source": "DevelopersIO",
+          "published": "2026-12-05T04:50:33",
+          "excerpt": "プロンプトエンジニアリングのベストプラクティスを気兼ねなく試せる良セッション。Bedrock が有効なアカウントでぜひお試しあれ"
+        },
+        {
+          "title": "KiroのSteeringとHooksでAgentの逸脱を防げる？ 2件の実例から考えるHuman Gate設計",
+          "link": "https://zenn.dev/nobu_13/articles/f86534030cd687",
+          "source": "Zenn AWSトピック",
+          "published": "2026-12-05T03:42:54",
+          "excerpt": "KiroのSteeringに禁止事項を書き、Hooksで自動チェックを設定すれば、AI Agentは意図した開発ルールを守り続けられるのでしょうか。…"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が9件。これは何の記事か GitHub ActionsからAWSへOIDC(OpenID Connect)でデプロイする構成自体は、すでに多くの解説記事があります。…",
+      "summary": "クラウドの新着が9件。VPCの説明を読むとCIDRやルートテーブルといった言葉が並び、ネットワーク経験が少ないと最初で止まりがちな分野です。…",
       "articles": [
         {
-          "title": "GitHub Actions→AWSのOIDC認証、immutable subクレーム移行期でも壊れない信頼ポリシーの書き方",
-          "link": "https://qiita.com/NagiPress/items/a9a62f7a74fe38bd26d6",
+          "title": "VPCとサブネット｜AWSのネットワークを「住所と道路」で理解する",
+          "link": "https://qiita.com/TechLab0821/items/55adc743cc6a658dde8b",
           "source": "Qiita AWSタグ",
-          "published": "2026-12-05T00:54:37",
-          "excerpt": "これは何の記事か GitHub ActionsからAWSへOIDC(OpenID Connect)でデプロイする構成自体は、すでに多くの解説記事があります。…"
+          "published": "2026-12-05T08:17:17",
+          "excerpt": "VPCの説明を読むとCIDRやルートテーブルといった言葉が並び、ネットワーク経験が少ないと最初で止まりがちな分野です。…"
         },
         {
-          "title": "Lambda 関数から RDS for PostgreSQL への接続が切れたときだけ、回数に上限を付けて再接続してみた",
-          "link": "https://dev.classmethod.jp/articles/lambda-rds-postgresql-reconnect-on-connection-error-limited/",
-          "source": "DevelopersIO",
-          "published": "2026-12-04T23:00:12",
-          "excerpt": "Lambda から RDS for PostgreSQL への接続が切れたときの見分け方と、上限ありで再接続する実装方法を紹介します。…"
-        },
-        {
-          "title": "AWS X-RayでLambdaの同期／非同期呼び出しを可視化してみよう",
-          "link": "https://qiita.com/chaochire/items/a911a6f252fec3475972",
+          "title": "イベント駆動の考え方｜サーバーレスを「きっかけと処理」で理解する",
+          "link": "https://qiita.com/TechLab0821/items/f51add37207bdcdf2639",
           "source": "Qiita AWSタグ",
-          "published": "2026-12-04T22:11:16",
-          "excerpt": "こんにちは。ソーイ株式会社の村上です。皆さんLambda使ってますか？便利ですよね。…"
+          "published": "2026-12-05T08:16:46",
+          "excerpt": "Lambdaの説明で出てくる「イベント駆動」「コールドスタート」といった言葉がピンと来ない人向けの記事です。…"
         },
         {
-          "title": "[レポート] VPCの外にあるリソースをネットワーク境界で守る方法を学んできました #AWSreInvent #SEC340",
-          "link": "https://dev.classmethod.jp/articles/reinvent2026-report-sec340/",
-          "source": "DevelopersIO",
-          "published": "2026-12-04T21:59:46",
-          "excerpt": "AWS re:Invent 2026のセッションSEC340のレポートです。…"
+          "title": "RDSとDynamoDBの選び方｜リレーショナルとNoSQLの違いから判断する",
+          "link": "https://qiita.com/TechLab0821/items/5fdc049b00e1f04dacfe",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-05T08:16:04",
+          "excerpt": "AWSでデータベースを選ぶ段階になると、RDSとDynamoDBのどちらを使うべきかで迷う人が多い分野です。この記事では、両者のデータモデルの違いを整理し、「どんなデータ・どんなアクセスならどちらか」を判断できる軸を作ることを目指します。…"
+        },
+        {
+          "title": "FlutterのE2EテストをFirebase Test LabからGitHub Actions上のエミュレータへ移行する | Luup Developers Blogのフィード",
+          "link": "https://zenn.dev/luup_developers/articles/flutter-ohtaki-20261205",
+          "source": "企業テックブログまとめ",
+          "published": "2026-12-05T07:58:12",
+          "excerpt": "本記事は、Luup Advent Calendar 2026の5日目の記事になります。こんにちは、Operation開発チームの大瀧です。…"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が12件。これは何の記事か GitHub ActionsからAWSへOIDC(OpenID Connect)でデプロイする構成自体は、すでに多くの解説記事があります。…",
+      "summary": "セキュリティの新着が8件。Article URL: https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE Comments URL: https://news.ycombinator.…",
       "articles": [
+        {
+          "title": "Pipedream Cybersecurity Incident",
+          "link": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+          "source": "Hacker News（英語）",
+          "published": "2026-12-05T05:43:42",
+          "excerpt": "Article URL: https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE Comments URL: https://news.ycombinator.…"
+        },
+        {
+          "title": "Node.js、26.x／24.x／22.xのセキュリティリリースを12月9日以降に公開へ",
+          "link": "https://codezine.jp/article/detail/30585",
+          "source": "CodeZine",
+          "published": "2026-12-05T04:00:00",
+          "excerpt": "Node.js、26.x／24.x／22.xのセキュリティリリースを12月9日以降に公開へ"
+        },
         {
           "title": "GitHub Actions→AWSのOIDC認証、immutable subクレーム移行期でも壊れない信頼ポリシーの書き方",
           "link": "https://qiita.com/NagiPress/items/a9a62f7a74fe38bd26d6",
@@ -92,28 +106,21 @@
           "source": "はてなブックマーク（テクノロジー）",
           "published": "2026-12-04T17:13:48",
           "excerpt": "Togetter編集部 X（旧Twitter）に日々流れる情報の中から、編集部がさまざまなポストを選び出し、わかりやすい形でお届けすることを大切にしています。…"
-        },
-        {
-          "title": "GoogleとMozilla、謎の暗号アルゴリズムの脆弱性を受けてP-256を排除",
-          "link": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
-          "source": "The Register（英語）",
-          "published": "2026-12-04T17:02:00",
-          "excerpt": "ウェブインフラストラクチャの回復力を高めるために設定された3か月の期限"
-        },
-        {
-          "title": "macOS標準のsshで耐量子暗号が優先されていない件 - hnwの日記",
-          "link": "https://hnw.hatenablog.com/entry/2026/12/04/214758",
-          "source": "はてなブックマーク（テクノロジー）",
-          "published": "2026-12-04T14:22:56",
-          "excerpt": "2026年12月2日、米国家安全保障局（NSA）が耐量子計算機暗号（PQC）への移行を急ぐよう勧告を出しました。米政府の共同声明によると、AIによる数学上の新たな発見があり、現在使われている暗号の一部の安全性に影響があるとのことです。…"
         }
       ]
     },
     {
       "id": "data",
       "label": "データ分析",
-      "summary": "データ分析の新着が3件。この記事は e2e Advent Calendar の5日目です。こんにちは！みんなテストしてますか！先日ご紹介した AIエージェント時代のE2E自動テストフレームワーク \"e2e\" ですが、動かすにはもちろんAIが必要になります。…",
+      "summary": "データ分析の新着が3件。AWSでデータベースを選ぶ段階になると、RDSとDynamoDBのどちらを使うべきかで迷う人が多い分野です。この記事では、両者のデータモデルの違いを整理し、「どんなデータ・どんなアクセスならどちらか」を判断できる軸を作ることを目指します。…",
       "articles": [
+        {
+          "title": "RDSとDynamoDBの選び方｜リレーショナルとNoSQLの違いから判断する",
+          "link": "https://qiita.com/TechLab0821/items/5fdc049b00e1f04dacfe",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-05T08:16:04",
+          "excerpt": "AWSでデータベースを選ぶ段階になると、RDSとDynamoDBのどちらを使うべきかで迷う人が多い分野です。この記事では、両者のデータモデルの違いを整理し、「どんなデータ・どんなアクセスならどちらか」を判断できる軸を作ることを目指します。…"
+        },
         {
           "title": "Claude Code のサブスクリプションで e2e を動かす | Ubie テックブログのフィード",
           "link": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
@@ -127,80 +134,73 @@
           "source": "企業テックブログまとめ",
           "published": "2026-12-04T11:14:56",
           "excerpt": "当エントリは『truestar Advent Calendar 2026』4日目の投稿となります。truestarに入社して約10年、Tableauを中心にBIのコンサルティングやダッシュボード開発に携わってきました。…"
-        },
-        {
-          "title": "実際のチョコレート工場での作業は素晴らしい香りでしたが、メンテナンスは暗くて苦い仕事でした",
-          "link": "https://www.theregister.com/on-prem/2026/12/04/working-in-an-actual-chocolate-factory-smelled-great-but-made-maintenance-a-dark-and-bitter-chore/5314186",
-          "source": "The Register（英語）",
-          "published": "2026-12-04T07:32:00",
-          "excerpt": "サポート担当者は次のレベルの粉塵問題がある場所に派遣され続けています"
         }
       ]
     },
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が7件。これは何の記事か GitHub ActionsからAWSへOIDC(OpenID Connect)でデプロイする構成自体は、すでに多くの解説記事があります。…",
+      "summary": "開発ツールの新着が8件。「Next.js 16.5」公開、Turbopackビルド高速化やデプロイ間のキャッシュ再利用",
       "articles": [
+        {
+          "title": "「Next.js 16.5」公開、Turbopackビルド高速化やデプロイ間のキャッシュ再利用",
+          "link": "https://codezine.jp/article/detail/30586",
+          "source": "CodeZine",
+          "published": "2026-12-05T08:00:00",
+          "excerpt": "「Next.js 16.5」公開、Turbopackビルド高速化やデプロイ間のキャッシュ再利用"
+        },
+        {
+          "title": "FlutterのE2EテストをFirebase Test LabからGitHub Actions上のエミュレータへ移行する | Luup Developers Blogのフィード",
+          "link": "https://zenn.dev/luup_developers/articles/flutter-ohtaki-20261205",
+          "source": "企業テックブログまとめ",
+          "published": "2026-12-05T07:58:12",
+          "excerpt": "本記事は、Luup Advent Calendar 2026の5日目の記事になります。こんにちは、Operation開発チームの大瀧です。…"
+        },
+        {
+          "title": "Claude Code v2.1.337 の主要アップデート - /plugin install の Git アドレス対応と claude -p の終了コード変更",
+          "link": "https://dev.classmethod.jp/articles/20261205-cc-updates-v2-1-337/",
+          "source": "DevelopersIO",
+          "published": "2026-12-05T07:53:08",
+          "excerpt": "/plugin install に owner/repo や https:// を渡すだけでプラグインを入れてすぐ使える Claude Code v2.1.337 を、DuckDB のプラグインで検証しました。…"
+        },
         {
           "title": "GitHub Actions→AWSのOIDC認証、immutable subクレーム移行期でも壊れない信頼ポリシーの書き方",
           "link": "https://qiita.com/NagiPress/items/a9a62f7a74fe38bd26d6",
           "source": "Qiita AWSタグ",
           "published": "2026-12-05T00:54:37",
           "excerpt": "これは何の記事か GitHub ActionsからAWSへOIDC(OpenID Connect)でデプロイする構成自体は、すでに多くの解説記事があります。…"
-        },
-        {
-          "title": "Amazon Connect Customerのワークスペースをノーコードでカスタマイズし、AIで自動入力されるフォームを作るワークショップをやってみた #AWSreInvent",
-          "link": "https://dev.classmethod.jp/articles/aws-reinvent-2026-biz315-amazon-connect-workspace-autofill/",
-          "source": "DevelopersIO",
-          "published": "2026-12-04T21:40:39",
-          "excerpt": "AWS re:Invent 2026の「BIZ315」ビルダーセッションに参加し、Amazon Connect Customerでワークスペースと注文フォームをノーコードで構築しました。…"
-        },
-        {
-          "title": "ポスト量子 GitHub SSH",
-          "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
-          "source": "Hacker News（英語）",
-          "published": "2026-12-04T21:29:43",
-          "excerpt": "記事の URL: https://bauer.codes/post/2026/12/post-quantum-github-ssh/ コメント URL: https://news.ycombinator.com/item?…"
-        },
-        {
-          "title": "Claude Code v2.1.336 の主要アップデート - WebFetch の無通信タイムアウトと Anthropic Terraform プロバイダーの検証  #AWSreInvent",
-          "link": "https://dev.classmethod.jp/articles/20261204-cc-updates-v2-1-336/",
-          "source": "DevelopersIO",
-          "published": "2026-12-04T12:43:42",
-          "excerpt": "Anthropic 公式 Terraform プロバイダーで、Claude Managed Agents for Amazon Bedrock のエージェントを作成・更新・アーカイブしました。…"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "2026年12月5日 今日のQiitaトレンド記事をポッドキャストで聴こう！",
-      "link": "https://qiita.com/ennagara128/items/4e739e982ddfdf449f85",
+      "title": "ポリシーの読み方｜Effect・Action・Resourceを分解して理解する",
+      "link": "https://qiita.com/TechLab0821/items/0180c597a9324321e93a",
       "source": "Qiita AWSタグ",
-      "published": "2026-12-05T01:02:50",
-      "excerpt": "前日夜の最新トレンド記事のAIポッドキャストを毎日朝7時に更新しています。通勤中などにながら聴きしよう！…"
+      "published": "2026-12-05T08:17:55",
+      "excerpt": "AWSの権限エラーに当たるたびに、ポリシーのJSONを眺めて止まってしまう人向けの記事です。この記事ではIAMポリシーの基本構造を3要素に分解し、「このポリシーは何を許可しているのか」を自分で読めるようになることを目指します。…"
     },
     {
-      "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ　歌声のAI模倣を検出するツールも",
-      "link": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
-      "source": "ITmedia NEWS",
-      "published": "2026-12-05T00:29:59",
-      "excerpt": "Google傘下のYouTubeは、人間のアーティスト保護に向け、完全AI生成楽曲を音楽サブスクリプションの収益分配対象から除外する取り組みを段階的に導入していると発表した。…"
+      "title": "今年AIにいちばん言ったセリフ、たぶん「敵対的検証して」 | ソーシャルデータバンク テックブログのフィード",
+      "link": "https://zenn.dev/sdb_blog/articles/ooba-blog-010",
+      "source": "企業テックブログまとめ",
+      "published": "2026-12-05T08:00:05",
+      "excerpt": "Social Databank Advent Calendar 2026 の5日目です。最近、QAの業務でもAI（主にClaude Code）を使うことが増えてきました。…"
     },
     {
-      "title": "Hugging Face、100万トークン対応の「Qwen4-35B-A3B」公開を発表",
-      "link": "https://codezine.jp/article/detail/30584",
-      "source": "CodeZine",
-      "published": "2026-12-05T00:00:00",
-      "excerpt": "Hugging Face、100万トークン対応の「Qwen4-35B-A3B」公開を発表"
+      "title": "PHP の不具合を Issue で報告した話 | コドモン Product Team Blog",
+      "link": "https://tech.codmon.com/entry/2026/12/05/170000",
+      "source": "企業テックブログまとめ",
+      "published": "2026-12-05T08:00:00",
+      "excerpt": "この記事は、コドモンAdvent Calendar 2026 5日目の記事です🎄🎅 こんにちは、プロダクト開発部のふくいです。…"
     },
     {
-      "title": "「40年前のCOBOL」「まだ残るIEの亡霊」　技術的負債の清算とAI活用のリアルに迫る",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/05/news003.html",
-      "source": "@IT",
-      "published": "2026-12-04T23:00:00",
-      "excerpt": "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。"
+      "title": "入社して2年、改めて書くasken入社エントリー | asken テックブログ",
+      "link": "https://tech.asken.inc/entry/20261206",
+      "source": "企業テックブログまとめ",
+      "published": "2026-12-05T08:00:00",
+      "excerpt": "この記事は、株式会社asken (あすけん) Advent Calendar 2026 の6日目の記事です。こんにちは。AX推進部でテックリードをしている山口です。…"
     }
   ]
 }
