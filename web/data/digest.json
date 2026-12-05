@@ -1,84 +1,98 @@
 {
-  "generated_at": "2026-12-04T18:13:26",
+  "generated_at": "2026-12-05T01:08:32",
   "window_hours": 24,
-  "total": 112,
+  "total": 140,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が16件。3 行でいうと 前提: 利用者の質問に、本人のデータを調べて答える生成 AI の問い合わせ窓口を、Amazon BedrockのConverse APIとtool useで作った。守りとして Bedrock Guardrails も入れた。…",
+      "summary": "生成AIの新着が21件。同四半期の収益は停滞したと伝えられているが、同社は2つの新しいフロンティアモデルで請求の問題も抱えており、広告収益は改善している可能性があると同社は述べた。",
       "articles": [
         {
-          "title": "【トラブルシューティング】Bedrock Guardrails が守れない場所 ― ツール結果から入り込むプロンプトインジェクションにどう備えたか",
-          "link": "https://qiita.com/orangist/items/7f1eca68bc63335e0fab",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-04T16:09:30",
-          "excerpt": "3 行でいうと 前提: 利用者の質問に、本人のデータを調べて答える生成 AI の問い合わせ窓口を、Amazon BedrockのConverse APIとtool useで作った。守りとして Bedrock Guardrails も入れた。…"
+          "title": "OpenAIの年間収益は500億ドルに達すると伝えられている",
+          "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "source": "TechCrunch（英語）",
+          "published": "2026-12-05T00:14:47",
+          "excerpt": "同四半期の収益は停滞したと伝えられているが、同社は2つの新しいフロンティアモデルで請求の問題も抱えており、広告収益は改善している可能性があると同社は述べた。"
         },
         {
-          "title": "コーディング エージェントがあなたをプル リクエストに埋め込んでいます。さて、何でしょうか？",
-          "link": "https://www.theregister.com/ai-and-ml/2026/12/04/partner-content-your-coding-agents-are-burying-you-in-pull-requests-now-what/5312571",
-          "source": "The Register（英語）",
-          "published": "2026-12-04T16:00:00",
-          "excerpt": "パートナー コンテンツ: コード生成の高速化がリリースの高速化につながる場合、コード レビューと機能テストは AI コーディング エージェントと歩調を合わせる必要があります。"
-        },
-        {
-          "title": "AWS Greenlight for Agentsを自動推論 as a Serviceとして使ってみる",
-          "link": "https://dev.classmethod.jp/articles/aws-greenlight-automated-reasoning-as-a-service/",
+          "title": "[レポート]SaaS組込AIエージェントに機微な情報を持つ時の4パターンのテナントモデルを学べるワークショップ #AWSreInvent #ARC331",
+          "link": "https://dev.classmethod.jp/articles/reinvent-2026-arc331-report/",
           "source": "DevelopersIO",
-          "published": "2026-12-04T14:42:20",
-          "excerpt": "AgentCore Gatewayなしで、AWS GreenlightをClaude Codeから試しました。守りたい性質を問うと自動推論が反例を返し、ポリシーを直すと検証が通る。その一往復を基礎から解説します。"
+          "published": "2026-12-04T23:55:55",
+          "excerpt": "機微なデータを含むSaaSなどでAIエージェントを動かす場合、データをどう持つかが重要です。ここではAWSが提唱するSaaS Anywhereの内容に沿ったデプロイモデルが学べます"
         },
         {
-          "title": "Claude DesktopのWSLセッションでネットワークドライブをサンドボックスから読む方法",
-          "link": "https://dev.classmethod.jp/articles/claude-code-wsl-sandbox-network-drive/",
-          "source": "DevelopersIO",
-          "published": "2026-12-04T13:49:27",
-          "excerpt": "Claude DesktopのWSLセッションで、Windowsで割り当てたネットワークドライブをClaude Codeに読ませられるかを試しました。…"
+          "title": "カリフォルニア州からチャットボットにうんざりした顧客へ: 2027 年からは人間のエージェントを要求できるようになります",
+          "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+          "source": "Ars Technica（英語）",
+          "published": "2026-12-04T22:52:03",
+          "excerpt": "大企業では、15 分以内に実際の担当者をオファーするか、電話の予約をする必要があります。"
+        },
+        {
+          "title": "OpenAI の行列乗算の論文は、コンピューター サイエンスのより困難な問題を解決しました",
+          "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+          "source": "Hacker News（英語）",
+          "published": "2026-12-04T22:01:24",
+          "excerpt": "https://archive.ph/vNsW4 コメント URL: https://news.ycombinator.com/item?id=50767519 ポイント: 14 コメント数: 4"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が4件。これまで、Kyverno のポリシー運用について記事を書いてきました。Kyverno は、Pod が作られる前に YAML を見て、危ないものを拒否する道具です。では、動き出したあとのコンテナの中は何が見ているのでしょうか。…",
+      "summary": "クラウドの新着が9件。これは何の記事か GitHub ActionsからAWSへOIDC(OpenID Connect)でデプロイする構成自体は、すでに多くの解説記事があります。…",
       "articles": [
         {
-          "title": "Falco は何を守る？ MITRE ATT&amp;CK で Kubernetes の守りを並べたら、止める仕組みが無い所があった | Scalar Solution Engineer Blogのフィード",
-          "link": "https://zenn.dev/scalar_sol_blog/articles/c058f658cd3c0d",
-          "source": "企業テックブログまとめ",
-          "published": "2026-12-04T08:30:06",
-          "excerpt": "これまで、Kyverno のポリシー運用について記事を書いてきました。Kyverno は、Pod が作られる前に YAML を見て、危ないものを拒否する道具です。では、動き出したあとのコンテナの中は何が見ているのでしょうか。…"
+          "title": "GitHub Actions→AWSのOIDC認証、immutable subクレーム移行期でも壊れない信頼ポリシーの書き方",
+          "link": "https://qiita.com/NagiPress/items/a9a62f7a74fe38bd26d6",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-05T00:54:37",
+          "excerpt": "これは何の記事か GitHub ActionsからAWSへOIDC(OpenID Connect)でデプロイする構成自体は、すでに多くの解説記事があります。…"
         },
         {
-          "title": "暗号資産大手Coinbaseが「コードレッド」　耐量子暗号移行を最優先に……「自社も暗号資産も安全」とも強調",
-          "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003728/",
-          "source": "ITmedia NEWS",
-          "published": "2026-12-04T05:51:49",
-          "excerpt": "Coinbaseの耐量子暗号対応メンバーは年末にかけ、社内の誰にでも声をかけ、今の作業を止めて協力してもらえる。一方で、「差し迫った脅威はなく、Coinbaseも暗号資産も安全」とも強調している。"
-        },
-        {
-          "title": "RDSの識別子を付け替えてスナップショットから復元すると、接続先や監視設定はそのまま使えるのか試してみた",
-          "link": "https://dev.classmethod.jp/articles/rds-rename-restore-snapshot-endpoint-monitoring/",
+          "title": "Lambda 関数から RDS for PostgreSQL への接続が切れたときだけ、回数に上限を付けて再接続してみた",
+          "link": "https://dev.classmethod.jp/articles/lambda-rds-postgresql-reconnect-on-connection-error-limited/",
           "source": "DevelopersIO",
-          "published": "2026-12-04T05:03:53",
-          "excerpt": "RDSのDBインスタンスを作り直す際、元の識別子で復元することでエンドポイントと監視設定を維持できるか検証しました。実際にスナップショットからの復元とMySQL 8.…"
+          "published": "2026-12-04T23:00:12",
+          "excerpt": "Lambda から RDS for PostgreSQL への接続が切れたときの見分け方と、上限ありで再接続する実装方法を紹介します。…"
         },
         {
-          "title": "OpenAIやAnthropicなど8社、耐量子暗号への早期移行を促す米政府の指針を支持 ——Cloudflareは移行完了目標を2029年から2027年末に前倒し",
-          "link": "https://gihyo.jp/article/2026/12/post-quantum-cryptography-joint-statement?utm_source=feed",
-          "source": "gihyo.jp 開発",
-          "published": "2026-12-04T02:07:08",
-          "excerpt": "OpenAIやAnthropicなど8社は2026年12月2日、耐量子暗号（PQC）への早期移行を促す米政府の指針を強く支持する共同声明を発表した。…"
+          "title": "AWS X-RayでLambdaの同期／非同期呼び出しを可視化してみよう",
+          "link": "https://qiita.com/chaochire/items/a911a6f252fec3475972",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-04T22:11:16",
+          "excerpt": "こんにちは。ソーイ株式会社の村上です。皆さんLambda使ってますか？便利ですよね。…"
+        },
+        {
+          "title": "[レポート] VPCの外にあるリソースをネットワーク境界で守る方法を学んできました #AWSreInvent #SEC340",
+          "link": "https://dev.classmethod.jp/articles/reinvent2026-report-sec340/",
+          "source": "DevelopersIO",
+          "published": "2026-12-04T21:59:46",
+          "excerpt": "AWS re:Invent 2026のセッションSEC340のレポートです。…"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が8件。ウェブインフラストラクチャの回復力を高めるために設定された3か月の期限",
+      "summary": "セキュリティの新着が12件。これは何の記事か GitHub ActionsからAWSへOIDC(OpenID Connect)でデプロイする構成自体は、すでに多くの解説記事があります。…",
       "articles": [
+        {
+          "title": "GitHub Actions→AWSのOIDC認証、immutable subクレーム移行期でも壊れない信頼ポリシーの書き方",
+          "link": "https://qiita.com/NagiPress/items/a9a62f7a74fe38bd26d6",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-05T00:54:37",
+          "excerpt": "これは何の記事か GitHub ActionsからAWSへOIDC(OpenID Connect)でデプロイする構成自体は、すでに多くの解説記事があります。…"
+        },
+        {
+          "title": "「不正アクセスは怖いからね！これでバッチリ！」ヨドバシに売ってる「LANケーブルロック」、本当に何のための商品なのか分からず怖い",
+          "link": "https://togetter.com/li/2778673",
+          "source": "はてなブックマーク（テクノロジー）",
+          "published": "2026-12-04T17:13:48",
+          "excerpt": "Togetter編集部 X（旧Twitter）に日々流れる情報の中から、編集部がさまざまなポストを選び出し、わかりやすい形でお届けすることを大切にしています。…"
+        },
         {
           "title": "GoogleとMozilla、謎の暗号アルゴリズムの脆弱性を受けてP-256を排除",
           "link": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
@@ -87,33 +101,26 @@
           "excerpt": "ウェブインフラストラクチャの回復力を高めるために設定された3か月の期限"
         },
         {
-          "title": "109シネマズ、不正アクセスで「休館」　7日月曜、一部除く全劇場で",
-          "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003741/",
-          "source": "ITmedia NEWS",
-          "published": "2026-12-04T09:41:36",
-          "excerpt": "公式Webサイトへの不正アクセスと個人情報漏えいの可能性を受けた調査・対応のため、7日は一部の上映を除き休館する。"
-        },
-        {
-          "title": "楽天証券の情報漏えい、原因は検証環境に置いた未加工の本番データ　WAFの設定漏れを突かれSQLインジェクションで侵入 | テクノエッジ TechnoEdge",
-          "link": "https://www.techno-edge.net/article/2026/12/04/5908.html",
+          "title": "macOS標準のsshで耐量子暗号が優先されていない件 - hnwの日記",
+          "link": "https://hnw.hatenablog.com/entry/2026/12/04/214758",
           "source": "はてなブックマーク（テクノロジー）",
-          "published": "2026-12-04T08:12:27",
-          "excerpt": "楽天証券は12月4日、11月17日に公表した顧客情報の漏えいについて、経緯と原因をまとめた第3報を公表しました。…"
-        },
-        {
-          "title": "The Linux Foundation Japan、AIがセキュリティに与える影響の2026年調査レポート日本語版を公開",
-          "link": "https://codezine.jp/article/detail/30595",
-          "source": "CodeZine",
-          "published": "2026-12-04T06:45:00",
-          "excerpt": "The Linux Foundation Japan、AIがセキュリティに与える影響の2026年調査レポート日本語版を公開"
+          "published": "2026-12-04T14:22:56",
+          "excerpt": "2026年12月2日、米国家安全保障局（NSA）が耐量子計算機暗号（PQC）への移行を急ぐよう勧告を出しました。米政府の共同声明によると、AIによる数学上の新たな発見があり、現在使われている暗号の一部の安全性に影響があるとのことです。…"
         }
       ]
     },
     {
       "id": "data",
       "label": "データ分析",
-      "summary": "データ分析の新着が4件。当エントリは『truestar Advent Calendar 2026』4日目の投稿となります。truestarに入社して約10年、Tableauを中心にBIのコンサルティングやダッシュボード開発に携わってきました。…",
+      "summary": "データ分析の新着が3件。この記事は e2e Advent Calendar の5日目です。こんにちは！みんなテストしてますか！先日ご紹介した AIエージェント時代のE2E自動テストフレームワーク \"e2e\" ですが、動かすにはもちろんAIが必要になります。…",
       "articles": [
+        {
+          "title": "Claude Code のサブスクリプションで e2e を動かす | Ubie テックブログのフィード",
+          "link": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
+          "source": "企業テックブログまとめ",
+          "published": "2026-12-04T15:53:37",
+          "excerpt": "この記事は e2e Advent Calendar の5日目です。こんにちは！みんなテストしてますか！先日ご紹介した AIエージェント時代のE2E自動テストフレームワーク \"e2e\" ですが、動かすにはもちろんAIが必要になります。…"
+        },
         {
           "title": "BI支援10年で振り返る過去とAIで広がるこれから | truestarテックブログのフィード",
           "link": "https://zenn.dev/truestar/articles/76f45a2002c607",
@@ -127,87 +134,73 @@
           "source": "The Register（英語）",
           "published": "2026-12-04T07:32:00",
           "excerpt": "サポート担当者は次のレベルの粉塵問題がある場所に派遣され続けています"
-        },
-        {
-          "title": "Nvidia CEO ジェンセン・ファンの信頼性が上院で打撃を受ける",
-          "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-          "source": "TechCrunch（英語）",
-          "published": "2026-12-04T00:35:52",
-          "excerpt": "両党の上院議員はエヌビディアのジェンセン・フアン最高経営責任者（CEO）の信頼性に異議を唱え、同氏に中国へのチップ密輸、トランプ氏との関係、メガスピード元幹部との関係を追及した。"
-        },
-        {
-          "title": "ロッキーに50年間隠されていたアポロ11号の記念品",
-          "link": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
-          "source": "Ars Technica（英語）",
-          "published": "2026-12-03T20:22:32",
-          "excerpt": "ハッピーロッキーデー!"
         }
       ]
     },
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が5件。Anthropic 公式 Terraform プロバイダーで、Claude Managed Agents for Amazon Bedrock のエージェントを作成・更新・アーカイブしました。…",
+      "summary": "開発ツールの新着が7件。これは何の記事か GitHub ActionsからAWSへOIDC(OpenID Connect)でデプロイする構成自体は、すでに多くの解説記事があります。…",
       "articles": [
+        {
+          "title": "GitHub Actions→AWSのOIDC認証、immutable subクレーム移行期でも壊れない信頼ポリシーの書き方",
+          "link": "https://qiita.com/NagiPress/items/a9a62f7a74fe38bd26d6",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-05T00:54:37",
+          "excerpt": "これは何の記事か GitHub ActionsからAWSへOIDC(OpenID Connect)でデプロイする構成自体は、すでに多くの解説記事があります。…"
+        },
+        {
+          "title": "Amazon Connect Customerのワークスペースをノーコードでカスタマイズし、AIで自動入力されるフォームを作るワークショップをやってみた #AWSreInvent",
+          "link": "https://dev.classmethod.jp/articles/aws-reinvent-2026-biz315-amazon-connect-workspace-autofill/",
+          "source": "DevelopersIO",
+          "published": "2026-12-04T21:40:39",
+          "excerpt": "AWS re:Invent 2026の「BIZ315」ビルダーセッションに参加し、Amazon Connect Customerでワークスペースと注文フォームをノーコードで構築しました。…"
+        },
+        {
+          "title": "ポスト量子 GitHub SSH",
+          "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+          "source": "Hacker News（英語）",
+          "published": "2026-12-04T21:29:43",
+          "excerpt": "記事の URL: https://bauer.codes/post/2026/12/post-quantum-github-ssh/ コメント URL: https://news.ycombinator.com/item?…"
+        },
         {
           "title": "Claude Code v2.1.336 の主要アップデート - WebFetch の無通信タイムアウトと Anthropic Terraform プロバイダーの検証  #AWSreInvent",
           "link": "https://dev.classmethod.jp/articles/20261204-cc-updates-v2-1-336/",
           "source": "DevelopersIO",
           "published": "2026-12-04T12:43:42",
           "excerpt": "Anthropic 公式 Terraform プロバイダーで、Claude Managed Agents for Amazon Bedrock のエージェントを作成・更新・アーカイブしました。…"
-        },
-        {
-          "title": "コーディングエージェントのハーネスは自作せよ（このように） | Finatext Tech Blogのフィード",
-          "link": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-          "source": "企業テックブログまとめ",
-          "published": "2026-12-04T12:03:52",
-          "excerpt": "ナウキャストCTOの隅田です。コーディングエージェント周りで面白いトピックが社内にたくさんあり、何とか時間を確保して発信していかねばと思っています。…"
-        },
-        {
-          "title": "新しい Amplify は Streaming Response 可能なのか？",
-          "link": "https://zenn.dev/ototrip/articles/tech-new-amplify-1",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-04T09:13:48",
-          "excerpt": "新しい AWS Amplify が発表されましたね！…"
-        },
-        {
-          "title": "GitHub、課金使用状況レポートAPIの取得範囲を過去24か月に制限　2027年1月1日から",
-          "link": "https://codezine.jp/article/detail/30579",
-          "source": "CodeZine",
-          "published": "2026-12-04T07:00:00",
-          "excerpt": "GitHub、課金使用状況レポートAPIの取得範囲を過去24か月に制限　2027年1月1日から"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "【AWS re:Invent 2026】アラートをまず AI が受ける on-call の、Figma と Autodesk での運用",
-      "link": "https://qiita.com/Nori_99/items/99f3c3047a00edbe5710",
+      "title": "2026年12月5日 今日のQiitaトレンド記事をポッドキャストで聴こう！",
+      "link": "https://qiita.com/ennagara128/items/4e739e982ddfdf449f85",
       "source": "Qiita AWSタグ",
-      "published": "2026-12-04T17:55:25",
-      "excerpt": "はじめに AWS re:Invent 2026 で「4 primitives for an AI SRE that runs on-call and improves reliability」（AIM232-S）を聴いてきました。…"
+      "published": "2026-12-05T01:02:50",
+      "excerpt": "前日夜の最新トレンド記事のAIポッドキャストを毎日朝7時に更新しています。通勤中などにながら聴きしよう！…"
     },
     {
-      "title": "ロボット犬とドローンがDARPAの災害トリアージチャレンジに勝利",
-      "link": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-      "source": "Ars Technica（英語）",
-      "published": "2026-12-04T17:37:42",
-      "excerpt": "大学のチームが人材とテクノロジーを組み合わせて、誰に治療が必要かを迅速に判断した方法。"
+      "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ　歌声のAI模倣を検出するツールも",
+      "link": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-05T00:29:59",
+      "excerpt": "Google傘下のYouTubeは、人間のアーティスト保護に向け、完全AI生成楽曲を音楽サブスクリプションの収益分配対象から除外する取り組みを段階的に導入していると発表した。…"
     },
     {
-      "title": "研究のまとめ: 見逃しそうになっていた 6 つのクールな科学ストーリー",
-      "link": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
-      "source": "Ars Technica（英語）",
-      "published": "2026-12-04T17:10:18",
-      "excerpt": "さらに、雄牛とロバが禁断の愛を見つける、鉄器時代の王は本当は女王だった、などなど。"
+      "title": "Hugging Face、100万トークン対応の「Qwen4-35B-A3B」公開を発表",
+      "link": "https://codezine.jp/article/detail/30584",
+      "source": "CodeZine",
+      "published": "2026-12-05T00:00:00",
+      "excerpt": "Hugging Face、100万トークン対応の「Qwen4-35B-A3B」公開を発表"
     },
     {
-      "title": "アイスウィンド デール",
-      "link": "https://www.filfre.net/2026/12/icewind-dale/",
-      "source": "Hacker News（英語）",
-      "published": "2026-12-04T17:08:25",
-      "excerpt": "記事の URL: https://www.filfre.net/2026/12/icewind-dale/ コメント URL: https://news.ycombinator.com/item?…"
+      "title": "「40年前のCOBOL」「まだ残るIEの亡霊」　技術的負債の清算とAI活用のリアルに迫る",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/05/news003.html",
+      "source": "@IT",
+      "published": "2026-12-04T23:00:00",
+      "excerpt": "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。"
     }
   ]
 }
