@@ -1,84 +1,98 @@
 {
-  "generated_at": "2026-12-06T00:20:54",
+  "generated_at": "2026-12-06T07:54:52",
   "window_hours": 24,
-  "total": 94,
+  "total": 95,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が20件。はじめに こんにちは！この記事は Advent Calendar 2026 の6日目です。シリーズの目次と題材の構成は Day1 にあります。Day5 ではエージェントを動かす AgentCore Runtime の話をしました。…",
+      "summary": "生成AIの新着が18件。はじめに 2026 年 11 月 30 日、AWS が「Project C2 (Project Code Confidence)」を限定プレビュー (gated preview) で公開しました。…",
       "articles": [
         {
-          "title": "Strands Agentsでエージェントはどう動く？",
-          "link": "https://qiita.com/Yuki_sKnow/items/be503cd980fdcdd20aa7",
+          "title": "AI でも見落とすことがある並行性バグを自動推論で見つける「Project C2」(限定プレビュー)",
+          "link": "https://qiita.com/leomarokun/items/94cf25af620681c8b238",
           "source": "Qiita AWSタグ",
-          "published": "2026-12-05T23:47:38",
-          "excerpt": "はじめに こんにちは！この記事は Advent Calendar 2026 の6日目です。シリーズの目次と題材の構成は Day1 にあります。Day5 ではエージェントを動かす AgentCore Runtime の話をしました。…"
+          "published": "2026-12-06T07:44:35",
+          "excerpt": "はじめに 2026 年 11 月 30 日、AWS が「Project C2 (Project Code Confidence)」を限定プレビュー (gated preview) で公開しました。…"
         },
         {
-          "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
-          "link": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
-          "source": "ITmedia NEWS",
-          "published": "2026-12-05T22:42:25",
-          "excerpt": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。…"
+          "title": "AWS Quickに夢中になった3時間半 ～ re:Invent 2026で体験した生成AI時代の業務遂行とシステム開発 ～",
+          "link": "https://qiita.com/taro-yamada/items/3f3dfa2245d15de9aba4",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-06T07:14:29",
+          "excerpt": "はじめに AWS re:Invent 2026に参加し、現在、日本への帰国途中です。今回もさまざまなセッションやワークショップに参加しましたが、特に印象に残ったのが最終日に体験したAWS Quickのハンズオンです。…"
         },
         {
-          "title": "TenkaCloudSimulator 開発日記：ChatGPTのDotで開発が自律的に続く仕組みをつくる",
-          "link": "https://qiita.com/tonitoni415/items/01502d592061c8aff1a2",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-05T22:11:31",
-          "excerpt": "ChatGPTのDotで開発が自律的に続く仕組みをつくる この記事は2026年11月時点の開発記録です。TenkaCloudSimulatorの実装を、ChatGPTのDotとサブエージェントで進めています。…"
+          "title": "[レポート] 海外のエンジニアとエージェント型 AI の設計を競うロデオに参加しました #AWSreInvent #GHJ318",
+          "link": "https://dev.classmethod.jp/articles/reinvent-2026-ghj318-report/",
+          "source": "DevelopersIO",
+          "published": "2026-12-06T06:06:48",
+          "excerpt": "高難度セッションとは知らずに飛び込みました。ヒーハー！"
         },
         {
-          "title": "AWS AI Factoriesで実現するOpenAI・AnthropicのAIモデルのオンプレミス利用",
-          "link": "https://qiita.com/YF-40/items/8962a17d55d131a2d80b",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-05T22:10:21",
-          "excerpt": "2026年12月2日、AWSはAWS AI Factoriesを通じて、OpenAIとAnthropicのAIモデルをオンプレミス環境で利用できるようにすると発表しました。…"
+          "title": "Vercelが「AI SDK 7.1」を公開、実行中エージェントへの介入やバッチ処理に対応",
+          "link": "https://codezine.jp/article/detail/30588",
+          "source": "CodeZine",
+          "published": "2026-12-06T04:00:00",
+          "excerpt": "Vercelが「AI SDK 7.1」を公開、実行中エージェントへの介入やバッチ処理に対応"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が14件。CloudFront のキャッシュポリシーにおける最小 TTL が、S3 オブジェクトの `Cache-Control: no-store` や `no-cache` に与える影響を実際に検証してみました。…",
+      "summary": "クラウドの新着が16件。はじめに Amazon ECSとApplication Load Balancer（ALB）を組み合わせたシステムでは、コンテナとALBのそれぞれでヘルスチェックを設定できます。…",
       "articles": [
         {
-          "title": "CloudFront で Cache-Control: no-store を付けたオブジェクトが、最小 TTL の間キャッシュされるか確認してみた",
-          "link": "https://dev.classmethod.jp/articles/cloudfront-no-store-cached-for-minimum-ttl/",
-          "source": "DevelopersIO",
-          "published": "2026-12-05T23:30:12",
-          "excerpt": "CloudFront のキャッシュポリシーにおける最小 TTL が、S3 オブジェクトの `Cache-Control: no-store` や `no-cache` に与える影響を実際に検証してみました。…"
-        },
-        {
-          "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
-          "link": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
-          "source": "ITmedia NEWS",
-          "published": "2026-12-05T22:42:25",
-          "excerpt": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。…"
-        },
-        {
-          "title": "AWS AI Factoriesで実現するOpenAI・AnthropicのAIモデルのオンプレミス利用",
-          "link": "https://qiita.com/YF-40/items/8962a17d55d131a2d80b",
+          "title": "ECSとALBのヘルスチェック設計で考慮すべきこと ― 障害検知・切り離し・タスク置換の違い",
+          "link": "https://qiita.com/KOOLiy/items/e0854680737787d1e26d",
           "source": "Qiita AWSタグ",
-          "published": "2026-12-05T22:10:21",
-          "excerpt": "2026年12月2日、AWSはAWS AI Factoriesを通じて、OpenAIとAnthropicのAIモデルをオンプレミス環境で利用できるようにすると発表しました。…"
+          "published": "2026-12-06T07:45:15",
+          "excerpt": "はじめに Amazon ECSとApplication Load Balancer（ALB）を組み合わせたシステムでは、コンテナとALBのそれぞれでヘルスチェックを設定できます。…"
         },
         {
-          "title": "月額1ドルを削減するためにAWS LambdaのEvent Source Mappingを動的にON/OFFした話",
-          "link": "https://qiita.com/bonjinnorenka/items/c61d4d6beac9c16a254a",
+          "title": "古いPRブランチで cdk deploy したら、廃止予定のAZでRDSが作られ始めて震えた",
+          "link": "https://qiita.com/46shiro/items/cc9bed6a038fe26cadbd",
           "source": "Qiita AWSタグ",
-          "published": "2026-12-05T17:57:56",
-          "excerpt": "月額1ドルを削減するためにAWS LambdaのEvent Source Mappingを動的にON/OFFした話 動機 AWSの請求書をふと見てみるとSQSの課金が無料枠で収まっているはずなのに、なぜか課金されていました。…"
+          "published": "2026-12-06T07:23:16",
+          "excerpt": "※これは「株式会社ネクスウェイ Advent Calendar 2026」 6 日目の記事です🎄 あらゆるコミュニケーションを支援する株式会社ネクスウェイの開発メンバーが、好きな技術・取り組み・学びをゆるく書いていきます ▍はじめに こんに…"
+        },
+        {
+          "title": "Databricks Serverless SQL Warehouseで特徴量とラベルをSQLで検証してみた | Fusic 技術ブログのフィード",
+          "link": "https://zenn.dev/fusic/articles/3e7e91f1debfa1",
+          "source": "企業テックブログまとめ",
+          "published": "2026-12-06T04:29:30",
+          "excerpt": "Fusicのレオナです。本ブログは、Databricksをキャッチアップするセルフアドベントカレンダーの5日目です。…"
+        },
+        {
+          "title": "【GenU】試したまま残っていたら月180ドル。アクセスがなくてもOpenSearch Serverlessは課金され続けていた",
+          "link": "https://zenn.dev/yoss_k3/articles/831b6b37d2a0df",
+          "source": "Zenn AWSトピック",
+          "published": "2026-12-06T03:00:06",
+          "excerpt": "本記事の執筆は2026年11月に行っています。執筆時点と最新とで情報に変化がある可能性があります。…"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が6件。AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。…",
+      "summary": "セキュリティの新着が5件。Amazon Cognito のユーザープールに、パスキー認証を追加してみます。Cognito には標準のパスキーの機能がありますが、使える機能プランは Essentials と Plus です。Lite のユーザープールでは使えません。…",
       "articles": [
+        {
+          "title": "Amazon Cognito の Lite プランにパスキー認証を追加してみる",
+          "link": "https://zenn.dev/shannonllc/articles/cognito-lite-passkey-custom-auth",
+          "source": "Zenn AWSトピック",
+          "published": "2026-12-06T01:45:57",
+          "excerpt": "Amazon Cognito のユーザープールに、パスキー認証を追加してみます。Cognito には標準のパスキーの機能がありますが、使える機能プランは Essentials と Plus です。Lite のユーザープールでは使えません。…"
+        },
+        {
+          "title": "AmazonやAnthropicなど9社、耐量子計算機暗号への移行を支持する共同声明を発表",
+          "link": "https://codezine.jp/article/detail/30587",
+          "source": "CodeZine",
+          "published": "2026-12-06T00:00:00",
+          "excerpt": "AmazonやAnthropicなど9社、耐量子計算機暗号への移行を支持する共同声明を発表"
+        },
         {
           "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
           "link": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
@@ -92,63 +106,63 @@
           "source": "TechCrunch（英語）",
           "published": "2026-12-05T20:22:40",
           "excerpt": "OpenAIとAnthropicは、明らかに連邦治安機関に警報を発したと思われる最近の研究について議論する共同声明を発表した。"
-        },
-        {
-          "title": "TikTok が 10 代の不安をアルゴリズムのウサギの穴に変える方法",
-          "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-          "source": "Ars Technica（英語）",
-          "published": "2026-12-05T12:00:40",
-          "excerpt": "研究者らは、推奨された動画の4本に1本がTikTok独自の安全ポリシーに違反していると述べている。"
-        },
-        {
-          "title": "パイプドリームサイバーセキュリティインシデント",
-          "link": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
-          "source": "Hacker News（英語）",
-          "published": "2026-12-05T05:43:42",
-          "excerpt": "記事の URL: https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE コメント URL: https://news.ycombinator.com/item?…"
         }
       ]
     },
     {
       "id": "data",
       "label": "データ分析",
-      "summary": "データ分析の新着が6件。記事の URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 コメント URL: https://news.ycombinator.com/item?…",
+      "summary": "データ分析の新着が9件。Power BI Proの「1GBの壁」とは何か、そしてなぜPower BIはデータをここまで圧縮できるのか。内部の圧縮エンジン「VertiPaq」の仕組みを、10万行のテストデータで実装検証しながら解説します。",
       "articles": [
+        {
+          "title": "Power BIの「1GBの壁」は怖くない？VertiPaq圧縮の仕組みと10万行検証で見えたデータ設計の鉄則",
+          "link": "https://dev.classmethod.jp/articles/powerbi-1gb/",
+          "source": "DevelopersIO",
+          "published": "2026-12-06T07:49:37",
+          "excerpt": "Power BI Proの「1GBの壁」とは何か、そしてなぜPower BIはデータをここまで圧縮できるのか。内部の圧縮エンジン「VertiPaq」の仕組みを、10万行のテストデータで実装検証しながら解説します。"
+        },
+        {
+          "title": "AWS ContextにGlueテーブルをつないでマネコンのチャットで質問してみた",
+          "link": "https://dev.classmethod.jp/articles/aws-context-glue-tables/",
+          "source": "DevelopersIO",
+          "published": "2026-12-06T04:24:22",
+          "excerpt": "AWS ContextがGAになったので、架空のSaaS勤怠管理データをGlueテーブルにつなぎ、自動生成されるコンテキストグラフから質問に答えられるのか試してみました。"
+        },
+        {
+          "title": "【GenU】試したまま残っていたら月180ドル。アクセスがなくてもOpenSearch Serverlessは課金され続けていた",
+          "link": "https://zenn.dev/yoss_k3/articles/831b6b37d2a0df",
+          "source": "Zenn AWSトピック",
+          "published": "2026-12-06T03:00:06",
+          "excerpt": "本記事の執筆は2026年11月に行っています。執筆時点と最新とで情報に変化がある可能性があります。…"
+        },
         {
           "title": "AI 主導の詐欺経済: 説得の知識、消費者の脆弱性の強化",
           "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
           "source": "Hacker News（英語）",
           "published": "2026-12-05T14:23:49",
           "excerpt": "記事の URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 コメント URL: https://news.ycombinator.com/item?…"
-        },
-        {
-          "title": "AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法",
-          "link": "https://zenn.dev/gamella/articles/4b5cdb7db100fc",
-          "source": "はてなブックマーク（テクノロジー）",
-          "published": "2026-12-05T13:14:41",
-          "excerpt": "この記事は マケデコ Advent Calendar 2026 5日目（12月5日）の記事です。はじめに 皆様、DuckDB使ってますか？…"
-        },
-        {
-          "title": "TikTok が 10 代の不安をアルゴリズムのウサギの穴に変える方法",
-          "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-          "source": "Ars Technica（英語）",
-          "published": "2026-12-05T12:00:40",
-          "excerpt": "研究者らは、推奨された動画の4本に1本がTikTok独自の安全ポリシーに違反していると述べている。"
-        },
-        {
-          "title": "英国のAIインフラ整備計画の代償を国会議員らが調査",
-          "link": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
-          "source": "The Register（英語）",
-          "published": "2026-12-05T09:24:00",
-          "excerpt": "議会委員会は、超大型ビットバーンが光熱費と地域社会にどのような影響を与えるかを知りたいと考えている"
         }
       ]
     },
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が7件。そもそも Amplify Gen 3 とは？AWS Amplify（Amplify Gen 3）は、WebアプリをAWS上でビルド・公開し、アクセスに応じてスケールさせるサービスです。…",
+      "summary": "開発ツールの新着が6件。※これは「株式会社ネクスウェイ Advent Calendar 2026」 6 日目の記事です🎄 あらゆるコミュニケーションを支援する株式会社ネクスウェイの開発メンバーが、好きな技術・取り組み・学びをゆるく書いていきます ▍はじめに こんに…",
       "articles": [
+        {
+          "title": "古いPRブランチで cdk deploy したら、廃止予定のAZでRDSが作られ始めて震えた",
+          "link": "https://qiita.com/46shiro/items/cc9bed6a038fe26cadbd",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-06T07:23:16",
+          "excerpt": "※これは「株式会社ネクスウェイ Advent Calendar 2026」 6 日目の記事です🎄 あらゆるコミュニケーションを支援する株式会社ネクスウェイの開発メンバーが、好きな技術・取り組み・学びをゆるく書いていきます ▍はじめに こんに…"
+        },
+        {
+          "title": "Vercelが「AI SDK 7.1」を公開、実行中エージェントへの介入やバッチ処理に対応",
+          "link": "https://codezine.jp/article/detail/30588",
+          "source": "CodeZine",
+          "published": "2026-12-06T04:00:00",
+          "excerpt": "Vercelが「AI SDK 7.1」を公開、実行中エージェントへの介入やバッチ処理に対応"
+        },
         {
           "title": "Amplify Gen 3 試してみた",
           "link": "https://qiita.com/daizu_void/items/8aba1ae171a5c5957d35",
@@ -162,52 +176,38 @@
           "source": "Zenn AWSトピック",
           "published": "2026-12-05T15:01:05",
           "excerpt": "AWS re:Invent 2026に合わせて、新しいAWS Amplify（Amplify Gen 3）が、Amazonの公式ニュースサイト「About Amazon」で2026年11月30日（米国時間）に紹介されました。…"
-        },
-        {
-          "title": "「Next.js 16.5」公開、Turbopackビルド高速化やデプロイ間のキャッシュ再利用",
-          "link": "https://codezine.jp/article/detail/30586",
-          "source": "CodeZine",
-          "published": "2026-12-05T08:00:00",
-          "excerpt": "「Next.js 16.5」公開、Turbopackビルド高速化やデプロイ間のキャッシュ再利用"
-        },
-        {
-          "title": "FlutterのE2EテストをFirebase Test LabからGitHub Actions上のエミュレータへ移行する | Luup Developers Blogのフィード",
-          "link": "https://zenn.dev/luup_developers/articles/flutter-ohtaki-20261205",
-          "source": "企業テックブログまとめ",
-          "published": "2026-12-05T07:58:12",
-          "excerpt": "本記事は、Luup Advent Calendar 2026の5日目の記事になります。こんにちは、Operation開発チームの大瀧です。…"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "AWSのベストプラクティス、どこを見る？ 決定ガイド・規範ガイダンス・Well-Architectedの使い分け",
-      "link": "https://qiita.com/jstozw/items/a72c90537a96dabba2d5",
-      "source": "Qiita AWSタグ",
-      "published": "2026-12-05T23:19:15",
-      "excerpt": "こんにちは。ozawaです。今回は、AWSでベストプラクティス（以下、ベスプラ）を探すときに、自分がどの資料をどんなときに見ているのかを整理してみました。まずAIに聞いてみるのもありですが、「それ、AWSのどこに書いてあるんだっけ？…"
+      "title": "AWS Interconnect - last mile の Megaport が GA になりました",
+      "link": "https://dev.classmethod.jp/articles/aws-interconnect-last-mile-megaport-ga/",
+      "source": "DevelopersIO",
+      "published": "2026-12-06T07:49:23",
+      "excerpt": "GA になった last mile の Megaport を AWS CLI で確認しました。Northern Virginia と San Jose の Environment は、どちらも available でした。…"
     },
     {
-      "title": "サービス基盤エンジニアリングを支える AI | freee Developers Hub",
-      "link": "https://developers.freee.co.jp/entry/service-infra-engineering-ai",
-      "source": "企業テックブログまとめ",
-      "published": "2026-12-05T23:00:00",
-      "excerpt": "この記事は、freee Developers Advent Calendar 2026 の6日目の記事です。こんにちは！サービス基盤チーム所属の yajima です。…"
-    },
-    {
-      "title": "2026年「よく使うプログラミング言語」ランキングTOP 10――JavaScriptに陰り、Java・PHP衰退",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/06/news002.html",
-      "source": "@IT",
-      "published": "2026-12-05T23:00:00",
-      "excerpt": "2026年秋、開発者動向を探る3つの主要な年次調査（JetBrains、Stack Overflow、GitHub）の最新版が相次いで公開された。…"
-    },
-    {
-      "title": "「私はあなたよりもよく知っています」: サイレント命令オーバーライドの評価 – 15 モデル",
-      "link": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "title": "ミニサイン 2 が登場",
+      "link": "https://00f.net/2026/12/04/minisign2/",
       "source": "Hacker News（英語）",
-      "published": "2026-12-05T22:28:18",
-      "excerpt": "記事の URL: https://www.roboticscenter.…"
+      "published": "2026-12-06T06:49:14",
+      "excerpt": "記事の URL: https://00f.net/2026/12/04/minisign2/ コメント URL: https://news.ycombinator.com/item?id=50781605 ポイント: 8 コメント数: 0"
+    },
+    {
+      "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告　開発企業に3つの要請",
+      "link": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-06T06:38:32",
+      "excerpt": "英秘密情報部（MI6）のメトレウェリ長官は、カタールのドーハ・フォーラムで演説し、AIの「再帰的自己改善」（RSI）が目前に迫り、広範なサイバー混乱が起きる恐れがあると警告した。…"
+    },
+    {
+      "title": "OpenSSH は複合 ML-DSA 87 / ECDSA p384 のサポートを追加します",
+      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "source": "Hacker News（英語）",
+      "published": "2026-12-06T05:37:18",
+      "excerpt": "記事の URL: https://github.…"
     }
   ]
 }
