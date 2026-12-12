@@ -1,213 +1,213 @@
 {
-  "generated_at": "2026-12-11T10:59:40",
+  "generated_at": "2026-12-12T03:56:36",
   "window_hours": 24,
-  "total": 115,
+  "total": 106,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が21件。AI エージェントに ID 付きの証明書を配る IAM agent and workload identity と、AWS Private CA のサービス関連モードの関係を、証明書が信頼される仕組みから説明します。…",
+      "summary": "生成AIの新着が21件。Glue Data CatalogとAWS Contextを実際に動かして段階的に情報を追加したらどうなるか検証してみました",
       "articles": [
         {
-          "title": "AI エージェントに証明書を配る仕組みを公開鍵基盤の基礎から理解する: AWS Private CA のサービス関連モード #AWSreInvent",
-          "link": "https://dev.classmethod.jp/articles/private-ca-service-affiliated-mode-iam-for-agents/",
+          "title": "Glue Data CatalogのBusiness ContextとAWS Contextを段階的に足して、エージェントの売上の答えがどう変わるかを試してみた",
+          "link": "https://dev.classmethod.jp/articles/regrowth-2026-glue-data-catalog-business-context-aws-context/",
           "source": "DevelopersIO",
-          "published": "2026-12-11T09:39:51",
-          "excerpt": "AI エージェントに ID 付きの証明書を配る IAM agent and workload identity と、AWS Private CA のサービス関連モードの関係を、証明書が信頼される仕組みから説明します。…"
+          "published": "2026-12-12T03:29:26",
+          "excerpt": "Glue Data CatalogとAWS Contextを実際に動かして段階的に情報を追加したらどうなるか検証してみました"
         },
         {
-          "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？",
-          "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
-          "source": "@IT",
-          "published": "2026-12-11T09:00:00",
-          "excerpt": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。"
+          "title": "AgentCore GatewayでナレッジベースとWeb検索を組み合わせてみた話",
+          "link": "https://qiita.com/manaty/items/e675854d58fb5370fce1",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-12T03:22:48",
+          "excerpt": "この記事は「AIエージェントくん育成しちゃうぞ Advent Calendar 2026」の12日目の記事です。はじめに こんにちは、マナティです！…"
         },
         {
-          "title": "Ops AgentのSlack双方向通信ではチャットはできるがツールの承認はできなかった話",
-          "link": "https://zenn.dev/smori/articles/aws-devops-agent-slack-integration-handson",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-11T08:55:42",
-          "excerpt": "AWS Ops Agent(2026年12月2日にAWS DevOps Agentから名称変更)は、Slackと連携して、障害調査の状況をチャンネルに投稿できます。…"
+          "title": "AWS WAFでAIエージェントは止められるのか？",
+          "link": "https://qiita.com/ys-yoshida/items/dd0ab2f0440ac11bb5c8",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-12T03:18:31",
+          "excerpt": "はじめに 先日、Xで次のポストが話題になりました。ポストの画像は、AmazonがMetaのショッピングエージェント「Muse」やClaudeからのアクセスに返しているとされる、静的な「シャドウバン」ページのHTMLソースです。…"
         },
         {
-          "title": "AIエージェントInstinctがWhatsApp削除に先立って独自アプリを公開",
-          "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-          "source": "TechCrunch（英語）",
-          "published": "2026-12-11T07:41:20",
-          "excerpt": "WhatsAppから排除されるAIエージェントはInstinctだけではない。Twin のようなスタートアップ企業も同様です。…"
+          "title": "自律型AIエージェントと美術館に行こう | 虎の穴ラボ技術ブログ",
+          "link": "https://toranoana-lab.hatenablog.com/entry/2026/12/12/120000",
+          "source": "企業テックブログまとめ",
+          "published": "2026-12-12T03:00:00",
+          "excerpt": "この記事は虎の穴ラボ Advent Calendar 2026 12日目の記事です。はじめに こんにちは、虎の穴ラボでFantiaの開発をしているよしだです。…"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が10件。AWS SSM Run Command のステータスは `Success` と `Failed` だけじゃないんです。タイムアウトやキャンセルなど、様々なケースを実際に検証して、各ステータスの違いや所要時間を実測してみました。",
+      "summary": "クラウドの新着が13件。Amazon CloudFront入門：S3と組み合わせて静的サイトを速く・安く・安全に配信する S3に置いた静的サイトをそのまま公開すると、海外からのアクセスが遅かったり、S3のURLが直接見えてしまったりします。…",
       "articles": [
         {
-          "title": "SSM Run Commandが「届かない・終わらない」とき、ステータスは何になるのか？実行タイムアウト・配信タイムアウト・キャンセル・停止中EC2で確かめてみた",
-          "link": "https://dev.classmethod.jp/articles/202612-mitsuguchi-ssm-run-command-kensho/",
-          "source": "DevelopersIO",
-          "published": "2026-12-11T10:09:00",
-          "excerpt": "AWS SSM Run Command のステータスは `Success` と `Failed` だけじゃないんです。タイムアウトやキャンセルなど、様々なケースを実際に検証して、各ステータスの違いや所要時間を実測してみました。"
+          "title": "Amazon CloudFront入門：S3と組み合わせて静的サイトを速く・安く・安全に配信する",
+          "link": "https://qiita.com/IT-love-pug/items/2c53cf6236c292981544",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-12T03:16:08",
+          "excerpt": "Amazon CloudFront入門：S3と組み合わせて静的サイトを速く・安く・安全に配信する S3に置いた静的サイトをそのまま公開すると、海外からのアクセスが遅かったり、S3のURLが直接見えてしまったりします。…"
         },
         {
-          "title": "Amszon ECS Managed Instances とは？Amazon EC2・Amazon ECS on EC2・Amazon ECS on Fargate との違いを比較",
-          "link": "https://dev.classmethod.jp/articles/AWS-ECSManagedInstances-EC2-ECSonEC2-ECSonFargate/",
+          "title": "[アップデート] Amazon Aurora DSQL の CDC ストリームが AWS CloudFormation で作成・管理できるようになりました",
+          "link": "https://dev.classmethod.jp/articles/aurora-dsql-cloudformation-cdc-streams/",
           "source": "DevelopersIO",
-          "published": "2026-12-11T09:09:50",
-          "excerpt": "AWS 学習の中で発見した Amazon ECS Managed Instances というサービスについて、Amazon EC2、ECS on EC2、ECS on Fargate との違いを比較しながら、それぞれの特徴と使い分けの目安を…"
+          "published": "2026-12-12T00:50:48",
+          "excerpt": "IaC管理できるようになった"
         },
         {
-          "title": "[アップデート] Amazon Aurora DSQL でポイントインタイムリカバリを使って、任意の時点のデータを新しいクラスターに復元できるようになりました",
-          "link": "https://dev.classmethod.jp/articles/aurora-dsql-pitr/",
-          "source": "DevelopersIO",
-          "published": "2026-12-11T09:02:17",
-          "excerpt": "ポイントインタイムリカバリがDSQLにも"
+          "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+          "link": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+          "source": "The Register（英語）",
+          "published": "2026-12-11T21:14:28",
+          "excerpt": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter"
         },
         {
-          "title": "EC2 Image Builderを組むのに悩んだことをまとめる",
-          "link": "https://zenn.dev/yamadatt/articles/20261211-terraform-image-builder-stack-split",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-11T09:00:00",
-          "excerpt": "RHEL 10のAMIをEC2 Image Builderで作り、そのAMIからEC2を起動するPoCをTerraformで組んでいます。Image Builderそのものについては前回の記事で整理しました。…"
+          "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+          "source": "AWS What's New（英語）",
+          "published": "2026-12-11T16:56:00",
+          "excerpt": "Amazon Aurora DSQL now supports AWS CloudFormation for change data capture (CDC) streams.…"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が9件。はじめに 2026年11月23日に、AWS WAF の新しい料金体系が発表されました！2027年2月1日から適用される新料金体系では、これまでと比較して料金の計算方法がかなりシンプルになります。…",
+      "summary": "セキュリティの新着が11件。はじめに 先日、Xで次のポストが話題になりました。ポストの画像は、AmazonがMetaのショッピングエージェント「Muse」やClaudeからのアクセスに返しているとされる、静的な「シャドウバン」ページのHTMLソースです。…",
       "articles": [
         {
-          "title": "AWS WAF の料金体系が2027年2月1日から変わります！",
-          "link": "https://qiita.com/tomonari_09/items/a86cdd00fa7b950b6de2",
+          "title": "AWS WAFでAIエージェントは止められるのか？",
+          "link": "https://qiita.com/ys-yoshida/items/dd0ab2f0440ac11bb5c8",
           "source": "Qiita AWSタグ",
-          "published": "2026-12-11T10:10:47",
-          "excerpt": "はじめに 2026年11月23日に、AWS WAF の新しい料金体系が発表されました！2027年2月1日から適用される新料金体系では、これまでと比較して料金の計算方法がかなりシンプルになります。…"
+          "published": "2026-12-12T03:18:31",
+          "excerpt": "はじめに 先日、Xで次のポストが話題になりました。ポストの画像は、AmazonがMetaのショッピングエージェント「Muse」やClaudeからのアクセスに返しているとされる、静的な「シャドウバン」ページのHTMLソースです。…"
         },
         {
-          "title": "AWS WAF マネージドルールの Block 方針を比較してみた（個別ルール上書き vs ラベル制御）",
-          "link": "https://qiita.com/tomonari_09/items/32bebc1c0ed8c8412532",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-11T10:04:19",
-          "excerpt": "はじめに AWS WAF のマネージドルールを Block 運用するにあたり、どのような制御方式を採用するのが良いのか調査しました。…"
+          "title": "認証基盤の実装で、アクセストークンの持ち込みをどう防いだか | レバテック開発部のフィード",
+          "link": "https://zenn.dev/levtech/articles/870933d9e8c588",
+          "source": "企業テックブログまとめ",
+          "published": "2026-12-12T03:00:06",
+          "excerpt": "この記事は レバテック開発部 Advent Calendar 2026 12日目の記事です。…"
         },
         {
-          "title": "「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知",
-          "link": "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000",
-          "source": "はてなブックマーク（テクノロジー）",
-          "published": "2026-12-11T07:37:23",
-          "excerpt": "当社が運営する「はてなブログ」の一部機能（外部URLの内容を取得する機能）に脆弱性があり、これを悪用した第三者からの不正アクセスにより、ユーザーの皆さまのログイン状態を保つための情報などが読み取られ、一部のアカウントが不正に利用されたことが…"
+          "title": "Microsoft「.NET Framework」の脆弱性悪用が拡大　適用済みでも必要な確認とは",
+          "link": "https://www.itmedia.co.jp/enterprise/articles/2612/12/news007.html",
+          "source": "ITmedia エンタープライズ",
+          "published": "2026-12-11T22:00:00",
+          "excerpt": "Microsoftの.NET Frameworkに見つかった脆弱性の悪用が、公表直後から急速に広がっている。日米の公的機関は相次いで対応を呼び掛けた。更新プログラムの適用と併せて、企業は何を確認すべきか。"
         },
         {
-          "title": "Cloudflare、セキュリティ監査スキル「security-audit」を更新 ——コード監査の計画と作業の割り振りをスクリプト化",
-          "link": "https://gihyo.jp/article/2026/12/cloudflare-security-audit-skill?utm_source=feed",
-          "source": "gihyo.jp 開発",
-          "published": "2026-12-11T04:45:44",
-          "excerpt": "Cloudflareは2026年12月9日、コーディングエージェント向けのセキュリティ監査スキル「security-audit」を更新した。開発者は対応するエージェントにこのスキルを追加し、ソースコードの監査を依頼できる。"
+          "title": "セキュリティグループとネットワークACLの違いを、ビルの「受付」と「警備員」で覚える",
+          "link": "https://zenn.dev/mokaronda/articles/aws-saa-sg-vs-nacl",
+          "source": "Zenn AWSトピック",
+          "published": "2026-12-11T13:48:39",
+          "excerpt": "AWS SAAの設問で、セキュリティグループとネットワークACL（NACL）の取り違えはきわめて多い。どちらもVPCの通信を「通す／通さない」を決める仕組みで、ひとことで言えばどちらもファイアウォールである。…"
         }
       ]
     },
     {
       "id": "data",
       "label": "データ分析",
-      "summary": "データ分析の新着が7件。イベントの申込受付と参加費の決済をまとめて扱う SaaS「Orgnix」を、Rust（axum）と DynamoDB で作っています。主催者ごとにテナントを分けるマルチテナント構成で、API は AWS Lambda の上で動いています。…",
+      "summary": "データ分析の新着が4件。Glue Data CatalogとAWS Contextを実際に動かして段階的に情報を追加したらどうなるか検証してみました",
       "articles": [
+        {
+          "title": "Glue Data CatalogのBusiness ContextとAWS Contextを段階的に足して、エージェントの売上の答えがどう変わるかを試してみた",
+          "link": "https://dev.classmethod.jp/articles/regrowth-2026-glue-data-catalog-business-context-aws-context/",
+          "source": "DevelopersIO",
+          "published": "2026-12-12T03:29:26",
+          "excerpt": "Glue Data CatalogとAWS Contextを実際に動かして段階的に情報を追加したらどうなるか検証してみました"
+        },
+        {
+          "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+          "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+          "source": "Ars Technica（英語）",
+          "published": "2026-12-11T22:44:19",
+          "excerpt": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs."
+        },
+        {
+          "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
+          "link": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
+          "source": "The Register（英語）",
+          "published": "2026-12-11T17:15:00",
+          "excerpt": "A rounding error for Microsoft.A big deal for open source developers…"
+        },
         {
           "title": "Rust（axum）+ DynamoDB シングルテーブル設計でマルチテナント SaaS を作って分かったこと",
           "link": "https://zenn.dev/maruyamah01/articles/423-rust-dynamodb-multitenant",
           "source": "Zenn AWSトピック",
           "published": "2026-12-11T07:37:21",
           "excerpt": "イベントの申込受付と参加費の決済をまとめて扱う SaaS「Orgnix」を、Rust（axum）と DynamoDB で作っています。主催者ごとにテナントを分けるマルチテナント構成で、API は AWS Lambda の上で動いています。…"
-        },
-        {
-          "title": "Amazon Redshift で Apache Iceberg テーブルのタイムトラベルが可能に",
-          "link": "https://aws.amazon.com/jp/blogs/news/time-travel-for-apache-iceberg-tables-in-amazon-redshift/",
-          "source": "AWS 公式ブログ（日本語）",
-          "published": "2026-12-11T03:36:43",
-          "excerpt": "Amazon Redshift で、AS OF TIMESTAMP 句を使って Apache Iceberg テーブルの過去のスナップショットをクエリできるようになりました。…"
-        },
-        {
-          "title": "Flutter UKI における Amazon Redshift の 10 年",
-          "link": "https://aws.amazon.com/jp/blogs/news/a-decade-of-amazon-redshift-at-flutter-uki/",
-          "source": "AWS 公式ブログ（日本語）",
-          "published": "2026-12-11T02:13:04",
-          "excerpt": "Flutter UKI は 10 年以上にわたり、ミッションクリティカルなワークロードを Amazon Redshift で運用してきました。…"
-        },
-        {
-          "title": "Amazon OpenSearch Service は、Amazon S3 からの構造化データのインテリジェントな取り込みをサポートします",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
-          "source": "AWS What's New（英語）",
-          "published": "2026-12-10T21:22:00",
-          "excerpt": "Amazon OpenSearch Service マネージド ドメインは、Amazon S3 の構造化データのインテリジェントな取り込みをサポートするようになりました。…"
         }
       ]
     },
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が7件。あなたがTerraformを使っている、あるいはHCP Terraform（旧Terraform Cloud）にクラウドの鍵を預けているなら、今すぐこの記事を読んでください。…",
+      "summary": "開発ツールの新着が13件。この記事で分かること AWS Amplify Hostingでは、コミットメッセージに [skip-cd] を入れると、そのコミットの自動ビルドを止められます。…",
       "articles": [
         {
-          "title": "【緊急】HashiCorpのCIボットが乗っ取られた。Terraformの署名用シークレットが流出、HCP Terraformは停止中",
-          "link": "https://qiita.com/emi_ndk/items/78fd5653ad78ca5c8619",
+          "title": "Amplify Hostingの[skip-cd]は末尾でなくても効く（GitHubのスカッシュマージで消える落とし穴つき）",
+          "link": "https://qiita.com/REARHYTHM/items/a5399fdffe4a388fd320",
           "source": "Qiita AWSタグ",
-          "published": "2026-12-11T09:50:21",
-          "excerpt": "あなたがTerraformを使っている、あるいはHCP Terraform（旧Terraform Cloud）にクラウドの鍵を預けているなら、今すぐこの記事を読んでください。…"
+          "published": "2026-12-12T03:39:23",
+          "excerpt": "この記事で分かること AWS Amplify Hostingでは、コミットメッセージに [skip-cd] を入れると、そのコミットの自動ビルドを止められます。…"
         },
         {
-          "title": "Cursor、Gitストレージを毎秒300回超のプッシュに対応させるためS3ベースのWALを採用",
-          "link": "https://www.infoq.com/jp/news/2026/12/cursor-continuity-git-storage/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-          "source": "InfoQ（日本語）",
-          "published": "2026-12-11T08:30:00",
-          "excerpt": "Cursorは、レプリカ間の同期によって整合性を確保する従来方式ではなく、S3をバックエンドとするライトアヘッドログ（WAL）を単一の信頼できる情報源として利用するGitストレージアーキテクチャContinuityを開発した。…"
+          "title": "GitHub ActionsとVertex AIで継続してコードクリーニングできる仕組みを作る | Luup Developers Blogのフィード",
+          "link": "https://zenn.dev/luup_developers/articles/server-hara-20261212",
+          "source": "企業テックブログまとめ",
+          "published": "2026-12-12T03:00:06",
+          "excerpt": "本記事は、Luup Advent Calendar 2026の 12 日目の記事です。こんにちは、株式会社Luupの原です。…"
         },
         {
-          "title": "Aspire 17.0でエージェント向けスキルがプラグイン化、CLI更新なしで最新に",
-          "link": "https://codezine.jp/article/detail/30650",
-          "source": "CodeZine",
-          "published": "2026-12-11T07:00:00",
-          "excerpt": "Aspire 17.0でエージェント向けスキルがプラグイン化、CLI更新なしで最新に"
+          "title": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
+          "link": "https://blue-continuum.com/the-invention-of-immortality",
+          "source": "Hacker News（英語）",
+          "published": "2026-12-12T02:04:11",
+          "excerpt": "Article URL: https://blue-continuum.com/the-invention-of-immortality Comments URL: https://news.ycombinator.com/item?…"
         },
         {
-          "title": "GitHub Copilotコードレビュー、コメントを重大度で絞り込める設定が一般提供に",
-          "link": "https://codezine.jp/article/detail/30646",
-          "source": "CodeZine",
-          "published": "2026-12-11T05:30:00",
-          "excerpt": "GitHub Copilotコードレビュー、コメントを重大度で絞り込める設定が一般提供に"
+          "title": "[アップデート] Amazon Aurora DSQL の CDC ストリームが AWS CloudFormation で作成・管理できるようになりました",
+          "link": "https://dev.classmethod.jp/articles/aurora-dsql-cloudformation-cdc-streams/",
+          "source": "DevelopersIO",
+          "published": "2026-12-12T00:50:48",
+          "excerpt": "IaC管理できるようになった"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "【AWS re:Invent 2026】ABW Grant Welcome Receptionに参加しました！",
-      "link": "https://qiita.com/hoshi7_n/items/859a8cc1dc6b3965abbd",
-      "source": "Qiita AWSタグ",
-      "published": "2026-12-11T10:38:52",
-      "excerpt": "はじめに 今年、All Builders Welcome Grant（ABWG）に採択いただき、AWS re:Invent 2026に参加しました！…"
+      "title": "「要望」ではなく「状況」を聞く〜製造部1年目のデザイナーが見た、製造業のサービス開発にUXが欠かせない理由〜",
+      "link": "https://dev.classmethod.jp/articles/uxdesignatmbt/",
+      "source": "DevelopersIO",
+      "published": "2026-12-12T03:04:55",
+      "excerpt": "リテールから製造部に異動して1年。UI/UXデザイナーの私が、製造業のサービス開発にUXが欠かせないと感じた理由を、AI時代の課題理解やHCDのルーツにも触れながらまとめます。"
     },
     {
-      "title": "GAIA-X には製品、価格、サポートデスクが必要です。速い",
-      "link": "https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692",
-      "source": "The Register（英語）",
-      "published": "2026-12-11T10:15:00",
-      "excerpt": "ヨーロッパのデジタル主権プロジェクトはアーキテクチャに何年も費やし、小規模のサプライヤーがそれを容易にできるようにすることを忘れ、その費用を賄えることを証明するのに 12 か月かかります"
+      "title": "AIにレビューを任せるなら、まずリスクを整理しよう | every Tech Blog",
+      "link": "https://tech.every.tv/entry/2026/12/12/120022",
+      "source": "企業テックブログまとめ",
+      "published": "2026-12-12T03:00:22",
+      "excerpt": "ここ最近AIがコードを書くのが当たり前になり、Harness体制が整っていくにつれて従来ボトルネックだったコーディングのコストが下がり、レビュー、設計、QAといった別の新しいボトルネックへシフトしているのを感じます。…"
     },
     {
-      "title": "「楽天証券離れ」止まらず？　松井証券への国内株移管、12月は20倍の見込み",
-      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003971/",
-      "source": "ITmedia NEWS",
-      "published": "2026-12-11T10:03:36",
-      "excerpt": "松井証券は12月11日、楽天証券からの12月の国内株移管額が、1?10月の単月平均の20倍に及ぶ見込みと、ITmedia NEWSの取材に対し明らかにした。"
+      "title": "AWS、「Amazon Transcribe Turbo」のパブリックプレビューを開始",
+      "link": "https://codezine.jp/article/detail/30664",
+      "source": "CodeZine",
+      "published": "2026-12-12T03:00:00",
+      "excerpt": "AWS、「Amazon Transcribe Turbo」のパブリックプレビューを開始"
     },
     {
-      "title": "「アメリカン・パイ」「ヴィンセント」のシンガー・ソングライター、ドン・マクリーン氏が81歳で死去",
-      "link": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
-      "source": "Hacker News（英語）",
-      "published": "2026-12-11T09:42:28",
-      "excerpt": "記事の URL: https://donmclean.…"
+      "title": "個人で複数のアプリを運営して分かった、作ったあとを仕組みにする話 | mediba テックブログのフィード",
+      "link": "https://zenn.dev/mediba/articles/479e068a2430b3",
+      "source": "企業テックブログまとめ",
+      "published": "2026-12-12T02:38:48",
+      "excerpt": "この記事は、mediba Advent Calendar 2026 の12日目の記事です。2026年の6月から12月にかけて、個人でスマホアプリをいくつか作り、App Store と Google Play に出して運営しています。…"
     }
   ]
 }
