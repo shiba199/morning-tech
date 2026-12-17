@@ -1,14 +1,28 @@
 {
-  "generated_at": "2026-12-17T15:39:46",
+  "generated_at": "2026-12-17T20:06:24",
   "window_hours": 24,
-  "total": 184,
+  "total": 197,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が34件。はじめに 2026年11月にAWSソリューションアーキテクト-アソシエイトに合格しました！この記事では学習で使用した教材、学習期間、合格するためにやった学習方法をご紹介します。これから同じ試験を受ける方のためになれば幸いです。…",
+      "summary": "生成AIの新着が34件。Kiro のメモリ機能が実際に役立っているかを測るために構築した、6 つの評価からなるフレームワークを紹介します。…",
       "articles": [
+        {
+          "title": "Kiro メモリの評価フレームワーク: 実環境でのエージェント性能向上とトークン節約",
+          "link": "https://aws.amazon.com/jp/blogs/news/memory-evals/",
+          "source": "AWS 公式ブログ（日本語）",
+          "published": "2026-12-17T18:38:32",
+          "excerpt": "Kiro のメモリ機能が実際に役立っているかを測るために構築した、6 つの評価からなるフレームワークを紹介します。…"
+        },
+        {
+          "title": "Amazon WorkSpaces Applications adds storage connector re-authentication",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/",
+          "source": "AWS What's New（英語）",
+          "published": "2026-12-17T16:00:00",
+          "excerpt": "Amazon WorkSpaces Applications now supports re-authentication for external storage connectors, allowing customers to req…"
+        },
         {
           "title": "UdemyとClaudeを使い倒してAWSソリューションアーキテクト アソシエイトに１ヶ月半で合格した",
           "link": "https://qiita.com/nekihcom/items/8d0f48839d668a9e86d9",
@@ -22,28 +36,21 @@
           "source": "The Register（英語）",
           "published": "2026-12-17T13:14:00",
           "excerpt": "FTCは、和解案がチャットボットなしの検索オプションを約束しているため、13歳未満のロールアウトは親の同意を無視したと主張"
-        },
-        {
-          "title": "re:Growth 2026 大阪で「IAM for agents and workloads で大量のエージェントに身分証を配ろう」というタイトルで登壇しました #AWSreInvent #regrowth_osaka",
-          "link": "https://dev.classmethod.jp/articles/regrowth2026-osaka-iam-for-agents/",
-          "source": "DevelopersIO",
-          "published": "2026-12-17T12:58:14",
-          "excerpt": "re:Invent 2026で「IAM for agents and workloads で大量のエージェントに身分証を配ろう」 というタイトルで登壇しました。…"
-        },
-        {
-          "title": "Gemini in Chrome、依頼に応じてスキルを自動選択、参照ファイルの組み込みにも対応 ——サイドパネルのチャットでスキルの作成も可能に",
-          "link": "https://gihyo.jp/article/2026/12/gemini-in-chrome-skills-update?utm_source=feed",
-          "source": "gihyo.jp 開発",
-          "published": "2026-12-17T10:32:51",
-          "excerpt": "Googleは2026年12月10日、デスクトップ版Chromeの「Gemini in Chrome」で、スキルの自動選択機能を順次提供すると発表した。…"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が23件。子育ての愚痴をこぼして、コメントでコツを共有できるアプリ「子育てひと息」を、Flutter + Supabaseで作っています。…",
+      "summary": "クラウドの新着が21件。TL;DR モデルの評価のたびに、復元した DB から学習用データを抽出していました。抽出に約 14 時間かかり、その間は本番の学習を流せませんでした 本番の学習が書く学習用データ（S3 の固定キー。…",
       "articles": [
+        {
+          "title": "評価の入力を学習用データのS3の版で固定する - 14時間の抽出をやめ、本番学習を止めずにモデルを評価する",
+          "link": "https://qiita.com/zucky-quest/items/8cd8b3db511bb9009478",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-17T15:46:19",
+          "excerpt": "TL;DR モデルの評価のたびに、復元した DB から学習用データを抽出していました。抽出に約 14 時間かかり、その間は本番の学習を流せませんでした 本番の学習が書く学習用データ（S3 の固定キー。…"
+        },
         {
           "title": "SupabaseからAWSへの全面移行を、手元で検証してから保留にした：素のPostgresとPostgREST越しに確かめる",
           "link": "https://zenn.dev/crs/articles/hitoiki-22-supabase-to-aws-migration-on-hold",
@@ -64,21 +71,21 @@
           "source": "Zenn AWSトピック",
           "published": "2026-12-17T15:00:07",
           "excerpt": "こんにちは、日々クラウドセキュリティ業務に従事しているエンジニアです。先日、「AWS re:Invent 2026」でセキュリティ系のセッションやワークショップなどに参加してきました。…"
-        },
-        {
-          "title": "S3バケットのパブリックアクセスを判定するフローとAWSサービスによる検出粒度をまとめてみた【備忘録】",
-          "link": "https://zenn.dev/cscloud_blog/articles/whether-s3-is-available-to-the-public",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-17T15:00:07",
-          "excerpt": "Amazon S3バケットの意図しない公開は、クラウド環境におけるデータ漏洩の古典的な原因であり注意が必要です。…"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が29件。レドモンドの祝賀袋には、最大 50 個のメールボックスに対する一時的な免除が含まれていますが、ブロックされた郵便物には同情はありません",
+      "summary": "セキュリティの新着が26件。IAM Access Analyzer の validate-policy は、IAM ポリシーの文法の誤りと、広すぎる許可を指摘する API です。追加の料金はかかりません。…",
       "articles": [
+        {
+          "title": "IAM ポリシーの誤りを Access Analyzer の validate-policy で、マージ前に見つける",
+          "link": "https://qiita.com/ryo_krsk/items/0900e59f86a4eb5206d7",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-17T18:03:10",
+          "excerpt": "IAM Access Analyzer の validate-policy は、IAM ポリシーの文法の誤りと、広すぎる許可を指摘する API です。追加の料金はかかりません。…"
+        },
         {
           "title": "あけましておめでとう！ Exchange Online、1月にSMTP基本認証のブロックを開始",
           "link": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
@@ -99,56 +106,56 @@
           "source": "@IT",
           "published": "2026-12-17T10:28:00",
           "excerpt": "PHPのセキュリティチームは2026年12月16日、セキュリティアップデートを17日に公開すると予告した。サポート対象の全バージョンが対象で、修正する脆弱性の最高深刻度は「CRITICAL」だ。…"
-        },
-        {
-          "title": "伊藤忠テクノソリューションズのクラウドサービスで認証情報漏えい　顧客システムに侵入試みた形跡も",
-          "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004154/",
-          "source": "ITmedia NEWS",
-          "published": "2026-12-17T09:48:23",
-          "excerpt": "伊藤忠テクノソリューションズのクラウドサービス「StageCrew」で認証情報の一部が漏えいした。同じIPアドレスから契約企業の別のシステムにも侵入の試みがあり、同社は14日、サービスを全面停止した。"
         }
       ]
     },
     {
       "id": "data",
       "label": "データ分析",
-      "summary": "データ分析の新着が5件。ビットキーでAndroidアプリの開発をしている山本です。最近ある不具合の調査を行った際、Firestore SDKの動作で予想していなかった動きがあったので後学のために整理しておきます。…",
+      "summary": "データ分析の新着が11件。Memory production for Apple's in-house modems is expected to begin in 2028.",
       "articles": [
         {
-          "title": "大量データ取得時にFirestore SDKを利用する上での落とし穴 | Bitkey Developersのフィード",
-          "link": "https://zenn.dev/bitkey_dev/articles/cb109440d9b851",
-          "source": "企業テックブログまとめ",
-          "published": "2026-12-17T15:00:09",
-          "excerpt": "ビットキーでAndroidアプリの開発をしている山本です。最近ある不具合の調査を行った際、Firestore SDKの動作で予想していなかった動きがあったので後学のために整理しておきます。…"
+          "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+          "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+          "source": "Ars Technica（英語）",
+          "published": "2026-12-17T19:51:27",
+          "excerpt": "Memory production for Apple's in-house modems is expected to begin in 2028."
         },
         {
-          "title": "CDKでPythonのLambdaの依存をDockerなしで組む｜pipの--platformと--only-binaryでWindowsから配置する",
-          "link": "https://qiita.com/nelore/items/93b7401380c1159014dc",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-17T14:13:10",
-          "excerpt": "AWS CDK で Python の Lambda を作るとき、依存のライブラリを入れる方法として、まず目に入るのは Docker で組むやり方です。lambda.Code.…"
+          "title": "Small pipes could be a big business—if Autofac can automate it",
+          "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+          "source": "TechCrunch（英語）",
+          "published": "2026-12-17T19:30:32",
+          "excerpt": "Venture capital s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket s…"
         },
         {
-          "title": "S3 TablesにPutRowsで流し続けているテーブルへ、Athenaから書き込めるのか確かめてみた",
-          "link": "https://zenn.dev/penginpenguin/articles/6ff3bed758b74a",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-17T14:10:37",
-          "excerpt": "AWS Community Builderのぺんぎん（@jitepengin）です。2026年11月29日に、Amazon S3 Tablesへ行を直接書き込めるPutRows APIが発表されました。…"
+          "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+          "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+          "source": "Ars Technica（英語）",
+          "published": "2026-12-17T18:46:25",
+          "excerpt": "TikTok plans to appeal the Digital Services Act ruling."
         },
         {
-          "title": "HN に伝えてください: カナダはプライバシーを破壊する法案 C-22 を可決したばかりで、企業は撤退しつつあります",
-          "link": "https://news.ycombinator.com/item?id=50927980",
-          "source": "Hacker News（英語）",
-          "published": "2026-12-16T23:44:46",
-          "excerpt": "カナダ自由人権協会によると、この法案により、政府はメッセージング アプリ、スマート ホーム デバイス、ラップトップ、携帯電話などのあらゆるデジタル サービスに対して、司法の許可なしに製品に監視ツールを組み込むよう命令することができ、企業はす…"
+          "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+          "link": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
+          "source": "Ars Technica（英語）",
+          "published": "2026-12-17T17:57:09",
+          "excerpt": "Is it worth putting some extra power into a standard commuter bike package?"
         }
       ]
     },
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が8件。ビットキーでAndroidアプリの開発をしている山本です。最近ある不具合の調査を行った際、Firestore SDKの動作で予想していなかった動きがあったので後学のために整理しておきます。…",
+      "summary": "開発ツールの新着が9件。この記事は、「AWS AmplifyとAWS×フロントエンド #AWSAmplifyJP Advent Calendar 2026」の18日目の記事です。2026年、AWS AmplifyはGen3へと進化しました。…",
       "articles": [
+        {
+          "title": "山岡家Map(非公式)をAWS Amplify Gen3に引っ越した話",
+          "link": "https://zenn.dev/mierune/articles/try-122-amplify-gen3",
+          "source": "Zenn AWSトピック",
+          "published": "2026-12-17T16:07:55",
+          "excerpt": "この記事は、「AWS AmplifyとAWS×フロントエンド #AWSAmplifyJP Advent Calendar 2026」の18日目の記事です。2026年、AWS AmplifyはGen3へと進化しました。…"
+        },
         {
           "title": "大量データ取得時にFirestore SDKを利用する上での落とし穴 | Bitkey Developersのフィード",
           "link": "https://zenn.dev/bitkey_dev/articles/cb109440d9b851",
@@ -169,45 +176,38 @@
           "source": "DevelopersIO",
           "published": "2026-12-17T14:07:27",
           "excerpt": "CodePipeline V2の実行モード（SUPERSEDED / QUEUED / PARALLEL）を、同じパイプラインで3回連続起動して比較検証しました。…"
-        },
-        {
-          "title": "GitHub、Copilot Automationsにコピー・共有機能と新ツールを追加",
-          "link": "https://codezine.jp/article/detail/30717",
-          "source": "CodeZine",
-          "published": "2026-12-17T07:00:00",
-          "excerpt": "GitHub、Copilot Automationsにコピー・共有機能と新ツールを追加"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "米国司法省がAIを活用したNemesIISハッキング事件に巻き込まれる",
-      "link": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
-      "source": "The Register（英語）",
-      "published": "2026-12-17T15:34:00",
-      "excerpt": "研究者らが職員の電話番号やメッセージが盗まれた可能性を報告しているため、FRBは従来の警報システムをオフラインにする"
-    },
-    {
-      "title": "フロンティアラボはユーザーの安全性テストのために AI チャットボットを公開していない",
-      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
       "source": "TechCrunch（英語）",
-      "published": "2026-12-17T15:21:16",
-      "excerpt": "AIの安全性研究者らは、フロンティアラボからのアクセスを増やすことがなければ、チャットボットがユーザーの精神的健康にとって安全かどうかを判断できないと述べている。"
+      "published": "2026-12-17T19:55:41",
+      "excerpt": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if th…"
     },
     {
-      "title": "TikTok、「中毒性のあるデザイン」の有害な影響でEUから20億ドルの罰金",
-      "link": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "source": "Ars Technica（英語）",
+      "published": "2026-12-17T19:18:22",
+      "excerpt": "With AIbyME, the new monitors can have an area dedicated to a chatbot."
+    },
+    {
+      "title": "Mojo v1.3.0 Release",
+      "link": "https://mojolang.org/releases/v1.3.0/",
+      "source": "Hacker News（英語）",
+      "published": "2026-12-17T19:02:31",
+      "excerpt": "Article URL: https://mojolang.org/releases/v1.3.0/ Comments URL: https://news.ycombinator.com/item?…"
+    },
+    {
+      "title": "Google Finance lands on iPhone with a dedicated iOS app",
+      "link": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
       "source": "TechCrunch（英語）",
-      "published": "2026-12-17T15:14:50",
-      "excerpt": "同委員会は木曜日の発表で、規制当局は無限スクロールや自動再生などの機能の変更を要求しており、これらは「サービスの過剰かつ強迫的な利用」につながると述べた。"
-    },
-    {
-      "title": "WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ",
-      "link": "https://www.publickey1.jp/blog/26/webrailwayweb.html",
-      "source": "Publickey",
-      "published": "2026-12-17T15:14:45",
-      "excerpt": "Webアプリケーションのホスティングサービスを提供しているRailwayは、無料で静的Webサイトのホスティングを提供する新サービス「Railway Websites」を発表しました。Introducing Railway Website.…"
+      "published": "2026-12-17T19:01:29",
+      "excerpt": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more."
     }
   ]
 }
