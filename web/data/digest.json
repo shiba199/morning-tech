@@ -1,119 +1,126 @@
 {
-  "generated_at": "2026-12-16T22:50:50",
+  "generated_at": "2026-12-17T02:55:16",
   "window_hours": 24,
-  "total": 151,
+  "total": 170,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が28件。AWS Ops Agent で日本国内のみを対象に処理したいときは、東京リージョンに Agent Space を作成するだけで大丈夫です。データ保存先は東京リージョンに固定され、推論処理も日本国内で行われます。",
+      "summary": "生成AIの新着が30件。Claude Code開発ノウハウ大公開スペシャル#2の開催レポートと、新Claude Projectsについての登壇内容を紹介します。…",
       "articles": [
         {
-          "title": "AWS Ops Agent で利用されるリージョンを日本国内に限定することは可能なのか教えてください",
-          "link": "https://dev.classmethod.jp/articles/tsnote-ops-agent-data-storage-inference-region-japan/",
+          "title": "「Claude Code開発ノウハウ大公開スペシャル#2」を大阪で開催＆登壇しました！",
+          "link": "https://dev.classmethod.jp/articles/claude-code-knowhow-special-2/",
           "source": "DevelopersIO",
-          "published": "2026-12-16T22:00:11",
-          "excerpt": "AWS Ops Agent で日本国内のみを対象に処理したいときは、東京リージョンに Agent Space を作成するだけで大丈夫です。データ保存先は東京リージョンに固定され、推論処理も日本国内で行われます。"
+          "published": "2026-12-17T02:47:29",
+          "excerpt": "Claude Code開発ノウハウ大公開スペシャル#2の開催レポートと、新Claude Projectsについての登壇内容を紹介します。…"
         },
         {
-          "title": "見えない文字がAIを操る！？ プロンプトインジェクションの恐怖と対策　#マンガでわかるAIの仕組み 第5話",
-          "link": "https://codezine.jp/article/detail/30233",
-          "source": "CodeZine",
-          "published": "2026-12-16T22:00:00",
-          "excerpt": "白い背景に白い文字。人間には見えない「隠し命令」が、メールやWebページに仕込まれていたら……？間接的プロンプトインジェクションの仕組みと、身を守るための3つのガードレールを解説します。…"
-        },
-        {
-          "title": "Google、サイバー防御特化の「Gemini Titanium」発表　48時間で100件超の未知の脆弱性を発見",
-          "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+          "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
+          "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
           "source": "ITmedia NEWS",
-          "published": "2026-12-16T21:44:56",
-          "excerpt": "Googleは、サイバー防御特化型AIモデル「Gemini Titanium」を発表した。脆弱性の発見や検証、修正パッチ生成に加え、マルウェア解析などにも対応する。先行テストでは48時間で100件超のゼロデイ脆弱性を発見した。…"
+          "published": "2026-12-17T01:57:52",
+          "excerpt": "Adobeは、「Photoshop」と「Lightroom」に生成AI機能を一括でオフにできる設定を追加したと発表した。環境設定でチェックを外すと「生成塗りつぶし」などが無効になるが、従来の非生成AI機能は引き続き使える。…"
         },
         {
-          "title": "Gemini Live 1 および Gemini Live Duplex 1",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-          "source": "Hacker News（英語）",
-          "published": "2026-12-16T20:07:25",
-          "excerpt": "記事の URL: https://blog.…"
+          "title": "EKS Pod IdentityとIAM for agentsの違いを整理したメモ（re:Invent 2026）",
+          "link": "https://qiita.com/light0227/items/c8a43339035db36699af",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-17T01:46:41",
+          "excerpt": "re:Invent 2026で発表されたIAM for agentsについて調べていたら、Amazon EKSには以前からEKS Pod Identityという仕組みがあることを知りました。…"
+        },
+        {
+          "title": "mise の [skills] で Agent Skills を管理してみた",
+          "link": "https://dev.classmethod.jp/articles/mise-skills-version-management/",
+          "source": "DevelopersIO",
+          "published": "2026-12-17T00:46:34",
+          "excerpt": "開発ツールの管理を mise に寄せている方向けに、v2026.12 系で追加された実験的機能 [skills] で Agent Skills を管理する方法をまとめました。…"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が14件。CloudFrontの背後に公開ALBを置く場合、CloudFrontが付ける専用のヘッダーをALBで確認する方法があります。ヘッダーが一致しないリクエストは拒否できますが、ALBへ接続する経路は残ります。…",
+      "summary": "クラウドの新着が17件。re:Invent 2026で発表されたIAM for agentsについて調べていたら、Amazon EKSには以前からEKS Pod Identityという仕組みがあることを知りました。…",
       "articles": [
         {
-          "title": "公開ALBをinternalへ安全に移行する。",
-          "link": "https://qiita.com/tonitoni415/items/f7f2aa657689f96b78b8",
+          "title": "EKS Pod IdentityとIAM for agentsの違いを整理したメモ（re:Invent 2026）",
+          "link": "https://qiita.com/light0227/items/c8a43339035db36699af",
           "source": "Qiita AWSタグ",
-          "published": "2026-12-16T22:11:45",
-          "excerpt": "CloudFrontの背後に公開ALBを置く場合、CloudFrontが付ける専用のヘッダーをALBで確認する方法があります。ヘッダーが一致しないリクエストは拒否できますが、ALBへ接続する経路は残ります。…"
+          "published": "2026-12-17T01:46:41",
+          "excerpt": "re:Invent 2026で発表されたIAM for agentsについて調べていたら、Amazon EKSには以前からEKS Pod Identityという仕組みがあることを知りました。…"
         },
         {
-          "title": "S3にPBFを置いてサーバー側でGeoJSONに戻す、低コストな地理空間データ設計",
-          "link": "https://qiita.com/riku-shiru/items/ce7087d11a251622c8e3",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-16T22:11:07",
-          "excerpt": "はじめに みなさんはWeb地図や位置情報サービスで広域の地理空間データを扱うとき、どのようにデータを保持していますでしょうか？…"
+          "title": "[アップデート] Amazon Aurora DSQL がセーブポイントに対応し、トランザクションの一部だけ取り消せるようになりました",
+          "link": "https://dev.classmethod.jp/articles/aurora-dsql-savepoints/",
+          "source": "DevelopersIO",
+          "published": "2026-12-17T00:43:23",
+          "excerpt": "PostgreSQL のセーブポイント機能がサポートされた"
         },
         {
-          "title": "【Day 17】売上CSVを出力してS3へ保存する：文字コード・再送・ダウンロードの検証",
-          "link": "https://qiita.com/Pitts7/items/dd34045a13d3947630c7",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-16T22:09:37",
-          "excerpt": "はじめに Day 16では、期間・商品を選んで売上を確認するダッシュボードを作りました。今回は、その条件の売上明細をCSVへ出力し、MiniStackのS3に保存してダウンロードできるようにします。…"
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "source": "TechCrunch（英語）",
+          "published": "2026-12-17T00:21:58",
+          "excerpt": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employ…"
         },
         {
-          "title": "「人月見積もり」も「人数課金ライセンス」もAIに追い付いていない　レガシー移行で崩れる“契約の前提”",
-          "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news010.html",
-          "source": "@IT",
-          "published": "2026-12-16T20:00:00",
-          "excerpt": "人月ベースの見積もり、ユーザー数に応じたライセンス体系、成果物の検収基準――。レガシーシステム移行にAI（人工知能）を活用する今、従来の契約の前提が崩れつつある。…"
+          "title": "AWS CloudHSM から AWS KMS への移行で運用負荷を削減",
+          "link": "https://aws.amazon.com/jp/blogs/news/reduce-operational-overhead-by-migrating-from-aws-cloudhsm-to-aws-kms/",
+          "source": "AWS 公式ブログ（日本語）",
+          "published": "2026-12-17T00:01:08",
+          "excerpt": "AWS CloudHSM から AWS KMS に移行すると、HSM のプロビジョニング、パッチ適用、高可用性の管理が不要になり、運用負荷とコストを削減できます。…"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が12件。Googleは、サイバー防御特化型AIモデル「Gemini Titanium」を発表した。脆弱性の発見や検証、修正パッチ生成に加え、マルウェア解析などにも対応する。先行テストでは48時間で100件超のゼロデイ脆弱性を発見した。…",
+      "summary": "セキュリティの新着が22件。Microsoftは、ASP.NETとIISの重大な脆弱性2件についての調査結果と緩和策を公開した。自律型攻撃基盤ARTEXや自己拡散型ワームによる悪用が確認されており、更新適用や再起動などの対処を解説している。",
       "articles": [
         {
-          "title": "Google、サイバー防御特化の「Gemini Titanium」発表　48時間で100件超の未知の脆弱性を発見",
-          "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
-          "source": "ITmedia NEWS",
-          "published": "2026-12-16T21:44:56",
-          "excerpt": "Googleは、サイバー防御特化型AIモデル「Gemini Titanium」を発表した。脆弱性の発見や検証、修正パッチ生成に加え、マルウェア解析などにも対応する。先行テストでは48時間で100件超のゼロデイ脆弱性を発見した。…"
-        },
-        {
-          "title": "「Chrome拡張機能がマルウェアだった」　Webブラウザの安全性を巡る“3つの難題",
-          "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news014.html",
+          "title": "「ASP.NET」「IIS」に2つの重大な脆弱性　Microsoftが攻撃手法と緩和策を解説",
+          "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news030.html",
           "source": "@IT",
-          "published": "2026-12-16T20:00:00",
-          "excerpt": "SaaSや生成AIの普及によって、Webブラウザは企業の業務に欠かせない存在となった。一方、導入時には安全だった拡張機能が後から悪意のある機能を持つようになるなど、IT部門が見落としがちなリスクもある。…"
+          "published": "2026-12-17T02:00:00",
+          "excerpt": "Microsoftは、ASP.NETとIISの重大な脆弱性2件についての調査結果と緩和策を公開した。自律型攻撃基盤ARTEXや自己拡散型ワームによる悪用が確認されており、更新適用や再起動などの対処を解説している。"
         },
         {
-          "title": "同じ IAM ロールを使うエージェントを、IAM のエージェント ID で見分ける",
-          "link": "https://zenn.dev/exwzd/articles/20261217-iam-agent-identity-runtime",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-16T19:38:54",
-          "excerpt": "CTO 室の伊賀です。この記事は生成 AI と一緒に作成しています。記事全体の構成と書き方の方針は筆者が決め、検証環境の構築、検証の実行、文章の下書きと推敲に生成 AI を使いました。…"
+          "title": "EKS Pod IdentityとIAM for agentsの違いを整理したメモ（re:Invent 2026）",
+          "link": "https://qiita.com/light0227/items/c8a43339035db36699af",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-17T01:46:41",
+          "excerpt": "re:Invent 2026で発表されたIAM for agentsについて調べていたら、Amazon EKSには以前からEKS Pod Identityという仕組みがあることを知りました。…"
         },
         {
-          "title": "フォーティネット認証バイパスの重大な欠陥が攻撃を受けている",
-          "link": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
-          "source": "The Register（英語）",
-          "published": "2026-12-16T18:26:52",
-          "excerpt": "ベンダーは先週 CVE-2026-142383 を公開しました。6日後、研究者たちは野生の搾取を発見した…"
+          "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置　診断「中」「Low」で後回し　個情委が指導",
+          "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
+          "source": "ITmedia NEWS",
+          "published": "2026-12-17T01:32:25",
+          "excerpt": "システムのWebサーバで利用していたフレームワークの脆弱性を悪用された。…"
+        },
+        {
+          "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+          "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+          "source": "Hacker News（英語）",
+          "published": "2026-12-17T01:12:08",
+          "excerpt": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x Comments URL: https://news.ycombinator.com/item?…"
         }
       ]
     },
     {
       "id": "data",
       "label": "データ分析",
-      "summary": "データ分析の新着が4件。Ribbit Capital には 3 つの新しい投資手段があり、それぞれの資金調達目標は 5 億ドルです。",
+      "summary": "データ分析の新着が4件。According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messa…",
       "articles": [
+        {
+          "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+          "link": "https://news.ycombinator.com/item?id=50927980",
+          "source": "Hacker News（英語）",
+          "published": "2026-12-16T23:44:46",
+          "excerpt": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messa…"
+        },
         {
           "title": "フィンテックVCのRibbit Capital、3つの新規ファンドで15億ドルを狙う",
           "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
@@ -134,21 +141,28 @@
           "source": "AWS 公式ブログ（日本語）",
           "published": "2026-12-16T03:04:11",
           "excerpt": "シニア SA が Amazon Redshift を診断するときのチェック項目と判断基準を、AI エージェントが使える形にまとめた「Redshift APEX Skills」を GitHub で公開しました。…"
-        },
-        {
-          "title": "AWSが「DuckDB SQL」を共通のデータ分析言語に採用！Athenaのプレビューから見える、これからのAWS分析基盤",
-          "link": "https://qiita.com/Martim500/items/2bae4bf50ed0a53db915",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-16T02:50:29",
-          "excerpt": "こんにちは！Martimです！…"
         }
       ]
     },
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が9件。はじめに 最近、マルチアカウント環境で アカウント間の通信経路の見直し をやっています。…",
+      "summary": "開発ツールの新着が10件。GitHub、Copilot code reviewのMax、Adaptiveなど5機能を一般提供",
       "articles": [
+        {
+          "title": "GitHub、Copilot code reviewのMax、Adaptiveなど5機能を一般提供",
+          "link": "https://codezine.jp/article/detail/30713",
+          "source": "CodeZine",
+          "published": "2026-12-17T00:30:00",
+          "excerpt": "GitHub、Copilot code reviewのMax、Adaptiveなど5機能を一般提供"
+        },
+        {
+          "title": "Redis 関連 GitHub リポジトリ群へのサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog",
+          "link": "https://blog.flatt.tech/entry/redis_cicd_attacked",
+          "source": "はてなブックマーク（テクノロジー）",
+          "published": "2026-12-16T22:49:42",
+          "excerpt": "2026 年 12 月 14 日（UTC）、Redis の開発者 2 人の GitHub アカウントが何者かに悪用され、同社の CI/CD（GitHub Actions）に対する攻撃が発生しました。…"
+        },
         {
           "title": "【AWS】Transit Gatewayのルートテーブルでアカウント間の通信を絞る：関連付け・伝播・blackholeをTerraformと図で整理",
           "link": "https://qiita.com/chikara_inohara/items/979e68f0d777803147a1",
@@ -162,52 +176,38 @@
           "source": "Publickey",
           "published": "2026-12-16T15:28:18",
           "excerpt": "GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。Pull requests now include an A.…"
-        },
-        {
-          "title": "HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと",
-          "link": "https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html",
-          "source": "Publickey",
-          "published": "2026-12-16T15:26:27",
-          "excerpt": "IBM傘下のHashiCorpは、12月8日から発生していた社内システムやクラウドサービスへの外部からの侵入の疑いについて調査と検証が完了したとし、クラウドサービスおよびソフトウェアの提供について再開したことを明らかにしました。Hashi.…"
-        },
-        {
-          "title": "スプリントレビューの目的を作り直して、2回やってみた | BABY JOB  テックブログのフィード",
-          "link": "https://zenn.dev/babyjob/articles/sprint-review-purpose-redefinition",
-          "source": "企業テックブログまとめ",
-          "published": "2026-12-16T15:00:05",
-          "excerpt": "この記事は BABY JOB Advent Calendar 2026 の 17 日目の記事です。はじめまして！…"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "テスラ、カリフォルニアにロボタクシーサービスを導入するための規制強化を開始",
-      "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
-      "source": "TechCrunch（英語）",
-      "published": "2026-12-16T22:30:49",
-      "excerpt": "テスラは、同州で商用ロボタクシーサービスを開始するための長期にわたる規制プロセスの第2段階として、無人運転試験の許可を申請した。"
+      "title": "[アドカレ2026] 手描きの構成図を撮ったらAWSが建った | DENET 技術ブログ",
+      "link": "https://blog.denet.co.jp/%e3%82%a2%e3%83%89%e3%82%ab%e3%83%ac2026-%e7%b4%99%e3%81%ab%e6%8f%8f%e3%81%84%e3%81%9f%e6%a7%8b%e6%88%90%e5%9b%b3%e3%82%92%e6%92%ae%e5%bd%b1%e3%81%97%e3%81%9f%e3%82%89aws%e3%81%8c%e5%bb%ba%e3%81%a3/",
+      "source": "企業テックブログまとめ",
+      "published": "2026-12-17T02:00:20",
+      "excerpt": "投稿 [アドカレ2026] 手描きの構成図を撮ったらAWSが建った は DENET 技術ブログ に最初に表示されました。"
     },
     {
-      "title": "AIの主要研究所が危険な行為をしていると4州のAGが集団訴訟で主張",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
-      "source": "The Register（英語）",
-      "published": "2026-12-16T22:06:52",
-      "excerpt": "OpenAI、Anthropic、その他の企業が「高リスク AI」を自社で管理できない場合、おそらく裁判所が管理できるようになるでしょう。"
+      "title": "AI導入とあわせて考えたい開発プロセス | NTT DATA TECHのフィード",
+      "link": "https://zenn.dev/nttdata_tech/articles/9b90b1242ea7ea",
+      "source": "企業テックブログまとめ",
+      "published": "2026-12-17T02:00:05",
+      "excerpt": "システム開発でAIを使う場面が増えています。単純に考えると、コードを書く生産性が上がれば、システム変更をより早くリリースできる気がします。しかし、実際はどうでしょうか。…"
     },
     {
-      "title": "Google、初のフロンティア専用サイバーモデル「Titanium」を発売",
-      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "source": "TechCrunch（英語）",
-      "published": "2026-12-16T22:01:11",
-      "excerpt": "Google の最初の専用フロンティア サイバー モデルは大きな機能を誇り、研究者が重要なシステムのゼロデイ脆弱性を発見するのに使用されたと同社は述べています。"
+      "title": "自作キーボードで作業環境を見直し続けた話 | Luup Developers Blogのフィード",
+      "link": "https://zenn.dev/luup_developers/articles/iot-kuwahara-20261217",
+      "source": "企業テックブログまとめ",
+      "published": "2026-12-17T02:00:05",
+      "excerpt": "この記事は Luup Advent Calendar 2026 の17日目の記事です。こんにちは、LuupのIoTチームの桑原です。…"
     },
     {
-      "title": "デジタルが止まればFAXでしのぐ　システム障害で起きた「アナログ回帰」の実態",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news095.html",
-      "source": "ITmedia エンタープライズ",
-      "published": "2026-12-16T22:00:00",
-      "excerpt": "帝国データバンクが2026年のシステム障害についての企業調査を発表した。回答企業の54.7％、大企業では67.…"
+      "title": "システムが壊れるのは「状態」ではなく「あいだ」だった | DRESS CODE TECH BLOGのフィード",
+      "link": "https://zenn.dev/dress_code/articles/designing-the-gaps-between-states",
+      "source": "企業テックブログまとめ",
+      "published": "2026-12-17T02:00:05",
+      "excerpt": "型や単体テストが整うと、ある 1 時点の正しい状態はコーディングエージェントでもかなりの精度で書ける。そのぶん目立つようになってきたのが、処理と処理の「あいだ」に起きるずれ。1 リクエスト単位では正しく動くので、単体テストを通り抜ける。…"
     }
   ]
 }
