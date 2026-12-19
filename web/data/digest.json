@@ -1,49 +1,63 @@
 {
-  "generated_at": "2026-12-19T08:48:36",
+  "generated_at": "2026-12-19T14:47:34",
   "window_hours": 24,
-  "total": 153,
+  "total": 150,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が20件。Zendesk Contact Center の音声 AI エージェントを、Amazon Connect の着信フローから呼んで日本語で電話してみました。…",
+      "summary": "生成AIの新着が23件。Article URL: https://www.npr.…",
       "articles": [
         {
-          "title": "Amazon Connect の着信フローからZendeskの音声 AI エージェントを呼んで、日本語で会話してみた",
-          "link": "https://dev.classmethod.jp/articles/amazon-connect-zendesk-contact-center-voice-ai-agent/",
+          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "source": "Hacker News（英語）",
+          "published": "2026-12-19T13:39:22",
+          "excerpt": "Article URL: https://www.npr.…"
+        },
+        {
+          "title": "Amazon Bedrock の Converse API で「こんにちは」するまでにハマった8つのエラーと解決策【aws login × boto3 × Claude】",
+          "link": "https://qiita.com/NOVITA1116/items/fde35e71ad5ae8cd2541",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-19T13:05:42",
+          "excerpt": "はじめに AI エージェント開発のハンズオンを始めたところ、最初の一歩である 「Bedrock の Converse API で Claude に『こんにちは』と送るだけ」のコード を動かすまでに、8回エラーに遭遇しました。…"
+        },
+        {
+          "title": "Claude Code v2.1.353 の主要アップデート - MCP サーバーのスキルの GA と auto mode で Claude にブロックルールを伝える変更",
+          "link": "https://dev.classmethod.jp/articles/20261219-cc-updates-v2-1-353/",
           "source": "DevelopersIO",
-          "published": "2026-12-19T05:58:31",
-          "excerpt": "Zendesk Contact Center の音声 AI エージェントを、Amazon Connect の着信フローから呼んで日本語で電話してみました。…"
+          "published": "2026-12-19T10:36:21",
+          "excerpt": "Claude Code v2.1.353 の主要アップデートを解説。MCP サーバーのスキルが一般提供（GA）になりました。auto mode では設定したブロックルールが Claude に伝わるため、ルールに当たる操作が減ります。…"
         },
         {
-          "title": "Azure SRE Agentに入門してみる(学習メモ) | ヘッドウォータースのフィード",
-          "link": "https://zenn.dev/headwaters/articles/eabdd2c7163106",
-          "source": "企業テックブログまとめ",
-          "published": "2026-12-19T05:14:21",
-          "excerpt": "2026/12/19 Azure SRE Agentは障害の調査、原因の切り分け、復旧作業の自動化を担うAIエージェントです。…"
-        },
-        {
-          "title": "GitHub Next、形式検証を支援する「PDD Kit」をMITライセンスで公開 ――コードが仕様どおりに動くことをAIエージェントが証明し、仕様が開発者の意図に沿っているかも確認",
-          "link": "https://gihyo.jp/article/2026/12/pdd-kit-mit-license?utm_source=feed",
+          "title": "AIエージェントの作業手順を管理する「Lightflow」、0.9.0で工程の並列実行に対応 ――定型処理はPython関数に任せ、判断や承認が必要な工程でエージェントに制御を戻す",
+          "link": "https://gihyo.jp/article/2026/12/lightflow-0.9.0?utm_source=feed",
           "source": "gihyo.jp 開発",
-          "published": "2026-12-19T05:11:28",
-          "excerpt": "GitHub Nextは2026年12月18日、コードの形式検証を支援する「Proof-Driven Development Kit（PDD Kit）」のソースコードをMITライセンスで公開した。…"
-        },
-        {
-          "title": "Amazon Bedrockで生成AIの回答をJSON形式で安定して取得する方法",
-          "link": "https://zenn.dev/abc_yoko/articles/977d99ea090460",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-19T03:19:51",
-          "excerpt": "生成AIをシステムに組み込む際、回答をJSON形式で取得したい場面があります。しかし、プロンプトでJSON形式を指定するだけでは、必ずしも期待どおりの結果が得られるとは限りません。…"
+          "published": "2026-12-19T09:19:34",
+          "excerpt": "2026年12月18日、AIエージェント向けのワークフロー実行ツール「Lightflow」のバージョン0.9.0が、GoogleのGitHubリポジトリでリリースされた。"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が18件。VPCが2つなら、VPCピアリングでつなぐのが手軽です。しかし、開発・本番・共有サービスとVPCが増えてくると、ピアリングの数がどんどん増え、ルートテーブルの管理も大変になります。そんなときに使うのがTransit Gatewayです。…",
+      "summary": "クラウドの新着が17件。はじめに 2026年11月11日、AWS Emulatorがリリースされました。AWSアカウントを用意せずに、手元のPCでAWSのAPIを呼び出してアプリケーションの開発やテストができるツールです。…",
       "articles": [
+        {
+          "title": "AWS EmulatorでTerraformとCloudFormationを使ってみたら、ECSはRUNNINGでもRailsは起動していなかった",
+          "link": "https://qiita.com/shimura_atsushi/items/ca8a0adea6478ff9f025",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-19T13:21:06",
+          "excerpt": "はじめに 2026年11月11日、AWS Emulatorがリリースされました。AWSアカウントを用意せずに、手元のPCでAWSのAPIを呼び出してアプリケーションの開発やテストができるツールです。…"
+        },
+        {
+          "title": "[新機能]Aurora PostgreSQL から Amazon S3 Tables へレプリケーションしたApache Iceberg テーブルを Snowflake から読めるか試してみた",
+          "link": "https://dev.classmethod.jp/articles/aurora-postgresql-s3-tables-replication-snowflake/",
+          "source": "DevelopersIO",
+          "published": "2026-12-19T10:21:19",
+          "excerpt": "Aurora PostgreSQL と S3 Tables、Snowflake を組み合わせた連携を実際に試してみました。…"
+        },
         {
           "title": "【Terraform×AWS】Transit Gatewayで複数のVPCをつなぐ：ルートテーブルで通信できる範囲を決める",
           "link": "https://qiita.com/ham-nao/items/0efd574c909f46328bc9",
@@ -57,28 +71,21 @@
           "source": "Qiita AWSタグ",
           "published": "2026-12-19T08:38:22",
           "excerpt": "LambdaからRDSに接続していると、アクセスが増えたときに「too many connections」のエラーが出ることがあります。…"
-        },
-        {
-          "title": "Expanding our safeguards on AI research",
-          "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "source": "Hacker News（英語）",
-          "published": "2026-12-19T01:45:19",
-          "excerpt": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.…"
-        },
-        {
-          "title": "[アップデート] Amazon Aurora DSQL が PostgreSQL のトリガーにも対応しました",
-          "link": "https://dev.classmethod.jp/articles/aurora-dsql-triggers/",
-          "source": "DevelopersIO",
-          "published": "2026-12-19T01:36:54",
-          "excerpt": "ついにトリガーも！！"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が16件。👋 はじめに 最近、企業や公的機関を狙ったサイバー攻撃のニュースをよく目にします。ファイアウォールやWAF、EDRなど、さまざまなセキュリティ対策がありますが、どれだけ対策を強化しても侵入リスクをゼロにはできません。…",
+      "summary": "セキュリティの新着が16件。「1Password」を手掛けるAgileBitsは、11月の不正アクセスに関する調査結果を公表した。LinkedInでの偽の採用面接を装う攻撃が発端で、GitHubトークンを悪用して一部顧客の氏名やメールアドレスなどが流出した。…",
       "articles": [
+        {
+          "title": "1Password、不正アクセスの調査結果を公表　偽の採用面接が発端、保管庫の流出なし",
+          "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
+          "source": "ITmedia NEWS",
+          "published": "2026-12-19T09:56:09",
+          "excerpt": "「1Password」を手掛けるAgileBitsは、11月の不正アクセスに関する調査結果を公表した。LinkedInでの偽の採用面接を装う攻撃が発端で、GitHubトークンを悪用して一部顧客の氏名やメールアドレスなどが流出した。…"
+        },
         {
           "title": "サイバー攻撃は「侵入される前提」で考える。被害を最小限に抑えるセキュリティ対策",
           "link": "https://qiita.com/kawbow/items/38a4694823c9094faa73",
@@ -99,21 +106,21 @@
           "source": "ITmedia NEWS",
           "published": "2026-12-19T07:41:45",
           "excerpt": "氏名や電話番号、メアドの他、銀行口座番号582件、クレジットカード番号547件、パスポート番号169件、VISAプリペイド番号1212件が漏えいしたという。"
-        },
-        {
-          "title": "えきねっとに不正アクセス、「JRE ID」1万3336人分漏えい　ロッカー予約サイトからも1694人分",
-          "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004203/",
-          "source": "ITmedia NEWS",
-          "published": "2026-12-19T06:58:06",
-          "excerpt": "被害拡大を防ぐため同日、JRE IDによる両サービスへのログインを一時停止。えきねっとでは「合言葉」を設定してログインする方法に変更したが、18日中にJRE IDによるログインを再開した。"
         }
       ]
     },
     {
       "id": "data",
       "label": "データ分析",
-      "summary": "データ分析の新着が4件。メールアドレス、生年月日、性別、郵便番号、町域レベルの住所、ノジマモバイル会員ポイントカード番号が漏えいした。",
+      "summary": "データ分析の新着が5件。Google Cloud Japan Advent Calendar 2026の 19 日目の記事です。…",
       "articles": [
+        {
+          "title": "Gemini Enterprise で BigQuery 履歴を活かす Knowledge Catalog のパーソナライズ | Google Cloud Japanのフィード",
+          "link": "https://zenn.dev/google_cloud_jp/articles/e249a2748d8b44",
+          "source": "企業テックブログまとめ",
+          "published": "2026-12-19T08:41:41",
+          "excerpt": "Google Cloud Japan Advent Calendar 2026の 19 日目の記事です。…"
+        },
         {
           "title": "ノジマ、モバイル会員のメアドなど最大1848万件漏えい　社内のデータ分析用システムに不正アクセス",
           "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/",
@@ -122,33 +129,33 @@
           "excerpt": "メールアドレス、生年月日、性別、郵便番号、町域レベルの住所、ノジマモバイル会員ポイントカード番号が漏えいした。"
         },
         {
+          "title": "BigQueryの会話型分析に「いきなり質問しない」運用にした話 | asken テックブログ",
+          "link": "https://tech.asken.inc/entry/20261220",
+          "source": "企業テックブログまとめ",
+          "published": "2026-12-19T08:00:00",
+          "excerpt": "この記事は、株式会社asken (あすけん) Advent Calendar 2026 の20日目の記事です。こんにちは。asken AX推進部の渡辺です。…"
+        },
+        {
           "title": "DynamoDBでアイテムを追加してみた",
           "link": "https://qiita.com/ak2ie/items/32863187ea95ecbde9f5",
           "source": "Qiita AWSタグ",
           "published": "2026-12-19T01:31:59",
           "excerpt": "この記事は個人的AWSサーバーレス入門の19日目の記事です。DynamoDBにアイテムを追加する方法を解説します。追加条件に合致しない場合はエラーになることも確認してみます。…"
-        },
-        {
-          "title": "Athena で件数を調べただけなのに、本番の処理で S3 の 503 SlowDown が出た話 | OPTiM TECH BLOG",
-          "link": "https://tech-blog.optim.co.jp/entry/2026/12/19/100000",
-          "source": "企業テックブログまとめ",
-          "published": "2026-12-19T01:00:00",
-          "excerpt": "Amazon Athena で S3 のログを数えただけで、同じ場所を読む本番処理の GetObject に 503 SlowDown が発生。…"
-        },
-        {
-          "title": "DynamoDB からFilterExpressionで取得結果をフィルタリングしてみた",
-          "link": "https://qiita.com/ak2ie/items/79c57b4fc6acc785ee1f",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-18T14:26:12",
-          "excerpt": "この記事は個人的AWSサーバーレス入門の18日目の記事です。DynamoDBからアイテムを取得するときにフィルタリングする方法は複数あります。この記事ではFilterExpressionを利用してみます。…"
         }
       ]
     },
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が12件。VPCが2つなら、VPCピアリングでつなぐのが手軽です。しかし、開発・本番・共有サービスとVPCが増えてくると、ピアリングの数がどんどん増え、ルートテーブルの管理も大変になります。そんなときに使うのがTransit Gatewayです。…",
+      "summary": "開発ツールの新着が13件。はじめに 2026年11月11日、AWS Emulatorがリリースされました。AWSアカウントを用意せずに、手元のPCでAWSのAPIを呼び出してアプリケーションの開発やテストができるツールです。…",
       "articles": [
+        {
+          "title": "AWS EmulatorでTerraformとCloudFormationを使ってみたら、ECSはRUNNINGでもRailsは起動していなかった",
+          "link": "https://qiita.com/shimura_atsushi/items/ca8a0adea6478ff9f025",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-19T13:21:06",
+          "excerpt": "はじめに 2026年11月11日、AWS Emulatorがリリースされました。AWSアカウントを用意せずに、手元のPCでAWSのAPIを呼び出してアプリケーションの開発やテストができるツールです。…"
+        },
         {
           "title": "【Terraform×AWS】Transit Gatewayで複数のVPCをつなぐ：ルートテーブルで通信できる範囲を決める",
           "link": "https://qiita.com/ham-nao/items/0efd574c909f46328bc9",
@@ -169,45 +176,38 @@
           "source": "CodeZine",
           "published": "2026-12-19T08:00:00",
           "excerpt": "GitHub、dotfilesでクラウド上のCopilotを個人向けにカスタマイズ可能に"
-        },
-        {
-          "title": "AWS Amplify Gen 3とは？Gen 1/Gen 2との違いと公開ロードマップ",
-          "link": "https://qiita.com/MK_Tech/items/891a72a054246b3b4ddf",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-19T07:51:09",
-          "excerpt": "はじめに AWS re:Invent 2026で、AWS Amplify Gen 3がリリースされました。この記事では、Gen 3の概要とGen 1/Gen 2との違いを紹介したあと、公開ロードマップの内容をまとめます。…"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "AI Builder Daysにて「AI-native SDLCを教えてみて気づいたAI時代の開発プロセスの変え方」というテーマで登壇しました！ #AIBuildersDay2026",
-      "link": "https://dev.classmethod.jp/articles/ai-native-sdlc-learn/",
+      "title": "【AI Builders Day 2026】速報！参加レポート",
+      "link": "https://qiita.com/rindo_610/items/3ec1ca0b1f550cc59b39",
+      "source": "Qiita AWSタグ",
+      "published": "2026-12-19T14:40:15",
+      "excerpt": "はじめに 2026年12月19日にAWS Japanの麻布台オフィスで開催された「JAWS-UG Presents - AI Builders Day 2026」に参加してきました。…"
+    },
+    {
+      "title": "Meta の Muse Glimmer 1.5 を NVIDIA DGX Spark で動かして 1.0 と比べてみた",
+      "link": "https://dev.classmethod.jp/articles/dgx-spark-muse-glimmer-1-5-first-touch/",
       "source": "DevelopersIO",
-      "published": "2026-12-19T06:51:06",
-      "excerpt": "AI Builder DaysでAI-native SDLCについて発表した際の資料と、そこから気づいたAI時代の開発プロセスの変え方についてシェアします。"
+      "published": "2026-12-19T14:23:42",
+      "excerpt": "Muse Glimmer 1.5 を NVIDIA DGX Spark で同条件の 1.0 と比べました。DFlash-2 で単発 32.57 tok/s と 1.0 の 1.32 倍に伸び、動画入力も通りました。…"
     },
     {
-      "title": "Discord: Enabling Project Phoenix",
-      "link": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
+      "title": "The Wastefulness of Tech",
+      "link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
       "source": "Hacker News（英語）",
-      "published": "2026-12-19T06:16:28",
-      "excerpt": "Article URL: http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/ Comments URL: https://news.ycombinator.…"
+      "published": "2026-12-19T13:30:02",
+      "excerpt": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.…"
     },
     {
-      "title": "Nishikaに入社しました～なんで入社したの編～ | Nishika Tech Blogのフィード",
-      "link": "https://zenn.dev/team_nishika/articles/530ec64e1300d2",
-      "source": "企業テックブログまとめ",
-      "published": "2026-12-19T06:13:46",
-      "excerpt": "2027年2月にNishika入社予定の笠井です。(現在、有休消化中です。) 先日、Nishikaで忘年会があり入社エントリを入社前に書いてよいと言っていただき記事を書いています。…"
-    },
-    {
-      "title": "テスラ「モデル3」オーナー、初のユーザー車検に挑戦　“鬼門”といわれた検査の行方は",
-      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004201/",
-      "source": "ITmedia NEWS",
-      "published": "2026-12-19T06:00:00",
-      "excerpt": "納車から5年、筆者のModel 3が2回目の車検を迎えました。今回は生まれて初めて、自らクルマを運輸支局に持ち込む「ユーザー車検」に挑戦。…"
+      "title": "【AWSアプデ】EBSのMulti-AZボリュームを書き込み中に切り替えてみた",
+      "link": "https://qiita.com/eureka_/items/d5e28d0999f71c632fe2",
+      "source": "Qiita AWSタグ",
+      "published": "2026-12-19T13:13:42",
+      "excerpt": "この記事は「まありのひとりアドベントカレンダー」の8日目の記事です！はじめに 2026/11/30に、EBSのMulti-AZボリュームが発表されました。1つのボリュームに書いたデータが2つのAZに同時に保存される機能です。…"
     }
   ]
 }
