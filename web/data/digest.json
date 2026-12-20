@@ -1,84 +1,91 @@
 {
-  "generated_at": "2026-12-20T00:14:34",
+  "generated_at": "2026-12-20T05:25:12",
   "window_hours": 24,
-  "total": 122,
+  "total": 116,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が22件。Claude CodeのAgentとSkillに顔と人格を与え、オンライン会議風の「Claude朝会」を実装しました。雑談から本題へ進み、話した内容が今日のプランにまとまる流れと、キャラクターをUIとして使う可能性を紹介します。…",
+      "summary": "生成AIの新着が23件。AWS Ops Agent のカスタムスキルを使い、Amazon EMR と Amazon MWAA の障害パターンを決定木として SKILL.md に記述する方法を紹介します。…",
       "articles": [
         {
-          "title": "Claude Codeのエージェントをキャラクター化して朝会を開いてみた | SIOS Tech Lab",
-          "link": "https://tech-lab.sios.jp/archives/58079",
-          "source": "企業テックブログまとめ",
-          "published": "2026-12-19T23:00:00",
-          "excerpt": "Claude CodeのAgentとSkillに顔と人格を与え、オンライン会議風の「Claude朝会」を実装しました。雑談から本題へ進み、話した内容が今日のプランにまとまる流れと、キャラクターをUIとして使う可能性を紹介します。…"
+          "title": "カスタムエージェントスキルで Amazon EMR と Amazon MWAA のデバッグ時間を短縮する",
+          "link": "https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/",
+          "source": "AWS 公式ブログ（日本語）",
+          "published": "2026-12-20T05:07:23",
+          "excerpt": "AWS Ops Agent のカスタムスキルを使い、Amazon EMR と Amazon MWAA の障害パターンを決定木として SKILL.md に記述する方法を紹介します。…"
         },
         {
-          "title": "Claude API 料金を支払わないでください",
-          "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-          "source": "Hacker News（英語）",
-          "published": "2026-12-19T22:47:07",
-          "excerpt": "記事の URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html コメント URL: https://news.ycombinator.com/item?…"
+          "title": "Anthropic、AIによる生物学の発見候補集「Claude Conjectures」公開",
+          "link": "https://codezine.jp/article/detail/30746",
+          "source": "CodeZine",
+          "published": "2026-12-20T04:00:00",
+          "excerpt": "Anthropic、AIによる生物学の発見候補集「Claude Conjectures」公開"
         },
         {
-          "title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
-          "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
-          "source": "ITmedia NEWS",
-          "published": "2026-12-19T22:32:15",
-          "excerpt": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。…"
+          "title": "AI Agentの前に業務フローの整理をしよう",
+          "link": "https://dev.classmethod.jp/articles/workflow-before-ai-agent/",
+          "source": "DevelopersIO",
+          "published": "2026-12-20T03:04:07",
+          "excerpt": "個人は加速、変わるか現場？ツールを選ぶ、その前に順番。暗黙知を解き、手順を変換。地味な整理が、AIの基盤。…"
         },
         {
-          "title": "SSHush – ポリシー対応の SSH エージェント",
-          "link": "https://sshu.sh/",
-          "source": "Hacker News（英語）",
-          "published": "2026-12-19T22:27:57",
-          "excerpt": "記事の URL: https://sshu.sh/ コメント URL: https://news.ycombinator.com/item?id=50970919 ポイント: 15 コメント数: 6"
+          "title": "Claude API と Bedrock（runtime / mantle）の違い",
+          "link": "https://zenn.dev/cvl/articles/claude-api-vs-bedrock-runtime-mantle",
+          "source": "Zenn AWSトピック",
+          "published": "2026-12-20T02:42:09",
+          "excerpt": "Claude を使った API（議事録のまとめ、書類の読み取りなど）を勉強しています。そこで最初に迷ったのが「Claude をどこから呼ぶか」です。…"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が15件。「AIインフラ」の整備には、考慮すべきさまざまな課題があります。AIの普及がITインフラ全般にも変化をもたらしつつある中、企業はAIインフラにどう向き合えばよいのでしょうか。3つの調査結果から探ります。",
+      "summary": "クラウドの新着が16件。個人サイトを公開するとき、サーバーを常時起動しておく必要はありません。HTMLや画像をS3に置き、CloudFrontから配信すれば、アクセスが少ないサイトを小さな構成で運用できます。…",
       "articles": [
         {
-          "title": "AIでホスティングがまさかの復活？　「AIインフラ」から考えるITインフラ“次の一手”",
-          "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/20/news003.html",
-          "source": "@IT",
-          "published": "2026-12-19T23:00:00",
-          "excerpt": "「AIインフラ」の整備には、考慮すべきさまざまな課題があります。AIの普及がITインフラ全般にも変化をもたらしつつある中、企業はAIインフラにどう向き合えばよいのでしょうか。3つの調査結果から探ります。"
+          "title": "Python CDKで個人サイトを安く作る｜非公開S3＋CloudFront＋ACMをGitHub ActionsのOIDCで自動配信",
+          "link": "https://zenn.dev/zhao_xinyou/articles/598a759fbe9a55",
+          "source": "Zenn AWSトピック",
+          "published": "2026-12-20T04:37:03",
+          "excerpt": "個人サイトを公開するとき、サーバーを常時起動しておく必要はありません。HTMLや画像をS3に置き、CloudFrontから配信すれば、アクセスが少ないサイトを小さな構成で運用できます。…"
         },
         {
-          "title": "AWS EC2 Mac Instances の利用開始で躓いたこと",
-          "link": "https://qiita.com/tmatsu200/items/32d31078f932db87b54e",
+          "title": "【Terraform×AWS】CloudWatch LogsのログをFirehose経由でS3に保存する：長期保存のコストを抑える",
+          "link": "https://qiita.com/ham-nao/items/1e25974155be7c8d3687",
           "source": "Qiita AWSタグ",
-          "published": "2026-12-19T22:10:19",
-          "excerpt": "はじめに みんな大好きiOSアプリのCI環境を構築するために、EC2 Mac Instancesを初めて利用しました。この記事では、利用するにあたり調べたことや躓いたことを記載しています。…"
+          "published": "2026-12-20T03:34:59",
+          "excerpt": "CloudWatch Logsにログを長く置いておくと、保存の料金がじわじわ増えていきます。一方で、監査や障害調査のために「ログは1年分残しておいてほしい」と言われることもあります。…"
         },
         {
-          "title": "VPC エンドポイント 2 つで、プライベートサブネットの EC2 インスタンスに Session Manager で接続してみた",
-          "link": "https://dev.classmethod.jp/articles/ssm-connect-ec2-without-internet/",
-          "source": "DevelopersIO",
-          "published": "2026-12-19T22:00:11",
-          "excerpt": "インターネットゲートウェイもパブリック IPv4 アドレスもない EC2 インスタンスに、VPC エンドポイントを使って Systems Manager Session Manager で接続できるか試してみました。…"
+          "title": "HN を表示: ESP-DECT、5 ドルの ESP32-S3 上の DECT ベース ステーション、DECT チップなし",
+          "link": "https://github.com/gianklug/esp-dect",
+          "source": "Hacker News（英語）",
+          "published": "2026-12-20T02:43:03",
+          "excerpt": "記事の URL: https://github.com/gianklug/esp-dect コメント URL: https://news.ycombinator.com/item?id=50972864 ポイント: 23 コメント数: 1"
         },
         {
-          "title": "Cygamesは約2週間でどうAWSへ移行するのか？ 大規模クラウド移行について考えてみた",
-          "link": "https://qiita.com/MobABC/items/1c15db6216f55f1b5525",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-19T20:56:54",
-          "excerpt": "はじめに 2026年12月10日、株式会社Cygamesは、不正アクセスの影響を受けたゲーム5タイトルの運用環境をAWSへ移行することを発表しました。…"
+          "title": "SSA取得後、初めてAWS Lambdaを使ってWebサイト監視に挑戦！気づいた3つのこと",
+          "link": "https://zenn.dev/nictechcloud/articles/4aa7503650f10b",
+          "source": "Zenn AWSトピック",
+          "published": "2026-12-20T00:57:04",
+          "excerpt": "以前、EC2にNginxをインストールしたとき、サーバーの中からはHTTP 200が返ってきたのに、外部からはページを開けないということがありました。…"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が9件。AWS WAFは、HTTP/HTTPSリクエストを検査して許可・遮断などを判定するWebアプリケーションファイアウォールです。…",
+      "summary": "セキュリティの新着が9件。11月に実装されたやつが例の共同声明後に改めてアナウンスされた感じ",
       "articles": [
+        {
+          "title": "[アップデート] Azure App Service と Azure Functions がポスト量子暗号の TLS 鍵交換に対応しました",
+          "link": "https://dev.classmethod.jp/articles/azure-appservice-tls-x25519mlkem768/",
+          "source": "DevelopersIO",
+          "published": "2026-12-20T01:59:42",
+          "excerpt": "11月に実装されたやつが例の共同声明後に改めてアナウンスされた感じ"
+        },
         {
           "title": "AWS WAF入門：Web ACL・マネージドルール・レートベースルールでWebアプリを守る",
           "link": "https://qiita.com/IT-love-pug/items/803a2d98cd2d2e789191",
@@ -99,21 +106,28 @@
           "source": "はてなブックマーク（テクノロジー）",
           "published": "2026-12-19T15:23:00",
           "excerpt": "金融機関向けバンキングアプリを提供するSBIネオバンキングシステム（出典：SBIネオバンキングシステム）（ビジネス+IT） SBIネオバンキングシステムは12月18日、金融機関向けバンキングアプリへの不正アクセスの原因が、アプリ基盤「Vol…"
-        },
-        {
-          "title": "1Password、不正アクセスの調査結果を公表　偽の採用面接が発端、保管庫の流出なし",
-          "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
-          "source": "ITmedia NEWS",
-          "published": "2026-12-19T09:56:09",
-          "excerpt": "「1Password」を手掛けるAgileBitsは、11月の不正アクセスに関する調査結果を公表した。LinkedInでの偽の採用面接を装う攻撃が発端で、GitHubトークンを悪用して一部顧客の氏名やメールアドレスなどが流出した。…"
         }
       ]
     },
     {
       "id": "data",
       "label": "データ分析",
-      "summary": "データ分析の新着が8件。私は博士研究員で、生物医学研究に携わっています。私たちのグループは人間の血球のコンピューター分析に重点を置いており、データに基づいて深層学習モデルを定期的にトレーニングしています。…",
+      "summary": "データ分析の新着が7件。AWS Ops Agent のカスタムスキルを使い、Amazon EMR と Amazon MWAA の障害パターンを決定木として SKILL.md に記述する方法を紹介します。…",
       "articles": [
+        {
+          "title": "カスタムエージェントスキルで Amazon EMR と Amazon MWAA のデバッグ時間を短縮する",
+          "link": "https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/",
+          "source": "AWS 公式ブログ（日本語）",
+          "published": "2026-12-20T05:07:23",
+          "excerpt": "AWS Ops Agent のカスタムスキルを使い、Amazon EMR と Amazon MWAA の障害パターンを決定木として SKILL.md に記述する方法を紹介します。…"
+        },
+        {
+          "title": "Q 上の楕円曲線に対する Birch と Swinnerton-Dyer の順位予想",
+          "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+          "source": "Hacker News（英語）",
+          "published": "2026-12-20T00:59:15",
+          "excerpt": "https://github.com/openai/math/tree/82134501e62799757b9ca899...コメント URL: https://news.ycombinator.com/item?…"
+        },
         {
           "title": "Tell HN: Opus 5.5 は「生物学に隣接する」コードの作業を拒否しています",
           "link": "https://news.ycombinator.com/item?id=50968353",
@@ -127,87 +141,73 @@
           "source": "はてなブックマーク（テクノロジー）",
           "published": "2026-12-19T15:23:00",
           "excerpt": "金融機関向けバンキングアプリを提供するSBIネオバンキングシステム（出典：SBIネオバンキングシステム）（ビジネス+IT） SBIネオバンキングシステムは12月18日、金融機関向けバンキングアプリへの不正アクセスの原因が、アプリ基盤「Vol…"
-        },
-        {
-          "title": "Gemini Enterprise で BigQuery 履歴を活かす Knowledge Catalog のパーソナライズ | Google Cloud Japanのフィード",
-          "link": "https://zenn.dev/google_cloud_jp/articles/e249a2748d8b44",
-          "source": "企業テックブログまとめ",
-          "published": "2026-12-19T08:41:41",
-          "excerpt": "Google Cloud Japan Advent Calendar 2026の 19 日目の記事です。…"
-        },
-        {
-          "title": "ノジマ、モバイル会員のメアドなど最大1848万件漏えい　社内のデータ分析用システムに不正アクセス",
-          "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/",
-          "source": "ITmedia NEWS",
-          "published": "2026-12-19T08:02:16",
-          "excerpt": "メールアドレス、生年月日、性別、郵便番号、町域レベルの住所、ノジマモバイル会員ポイントカード番号が漏えいした。"
         }
       ]
     },
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が11件。はじめに この記事の情報は2026年12月時点のものです。仕様や対応状況は変更される可能性があるため、利用前に最新の公式情報をご確認ください。縁あってAWS re:Invent2026へ行ってまいりました。…",
+      "summary": "開発ツールの新着が12件。個人サイトを公開するとき、サーバーを常時起動しておく必要はありません。HTMLや画像をS3に置き、CloudFrontから配信すれば、アクセスが少ないサイトを小さな構成で運用できます。…",
       "articles": [
         {
-          "title": "Bee CLIを使ってBee FrontierのデータをPCへバックアップしてみた",
-          "link": "https://qiita.com/ngta/items/8a63b558996bc20aa188",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-19T22:12:14",
-          "excerpt": "はじめに この記事の情報は2026年12月時点のものです。仕様や対応状況は変更される可能性があるため、利用前に最新の公式情報をご確認ください。縁あってAWS re:Invent2026へ行ってまいりました。…"
-        },
-        {
-          "title": "2:TerraformでAWSのマルチAZ・3層アーキテクチャを構築してみた",
-          "link": "https://zenn.dev/yk0523/articles/e8c06d4a9d8f4b",
+          "title": "Python CDKで個人サイトを安く作る｜非公開S3＋CloudFront＋ACMをGitHub ActionsのOIDCで自動配信",
+          "link": "https://zenn.dev/zhao_xinyou/articles/598a759fbe9a55",
           "source": "Zenn AWSトピック",
-          "published": "2026-12-19T15:51:44",
-          "excerpt": "前回の記事では、AWSを利用したマルチAZ・3層アーキテクチャの設計について紹介しました。…"
+          "published": "2026-12-20T04:37:03",
+          "excerpt": "個人サイトを公開するとき、サーバーを常時起動しておく必要はありません。HTMLや画像をS3に置き、CloudFrontから配信すれば、アクセスが少ないサイトを小さな構成で運用できます。…"
         },
         {
-          "title": "AWS EmulatorでTerraformとCloudFormationを使ってみたら、ECSはRUNNINGでもRailsは起動していなかった",
-          "link": "https://qiita.com/shimura_atsushi/items/ca8a0adea6478ff9f025",
+          "title": "【Terraform×AWS】CloudWatch LogsのログをFirehose経由でS3に保存する：長期保存のコストを抑える",
+          "link": "https://qiita.com/ham-nao/items/1e25974155be7c8d3687",
           "source": "Qiita AWSタグ",
-          "published": "2026-12-19T13:21:06",
-          "excerpt": "はじめに 2026年11月11日、AWS Emulatorがリリースされました。AWSアカウントを用意せずに、手元のPCでAWSのAPIを呼び出してアプリケーションの開発やテストができるツールです。…"
+          "published": "2026-12-20T03:34:59",
+          "excerpt": "CloudWatch Logsにログを長く置いておくと、保存の料金がじわじわ増えていきます。一方で、監査や障害調査のために「ログは1年分残しておいてほしい」と言われることもあります。…"
         },
         {
-          "title": "【Terraform×AWS】Transit Gatewayで複数のVPCをつなぐ：ルートテーブルで通信できる範囲を決める",
-          "link": "https://qiita.com/ham-nao/items/0efd574c909f46328bc9",
+          "title": "【Terraform×AWS】SNSとSQSでファンアウト構成を作る：キューポリシーとフィルターポリシーの書き方",
+          "link": "https://qiita.com/ham-nao/items/83e0cc7e4a5c8b01d642",
           "source": "Qiita AWSタグ",
-          "published": "2026-12-19T08:40:06",
-          "excerpt": "VPCが2つなら、VPCピアリングでつなぐのが手軽です。しかし、開発・本番・共有サービスとVPCが増えてくると、ピアリングの数がどんどん増え、ルートテーブルの管理も大変になります。そんなときに使うのがTransit Gatewayです。…"
+          "published": "2026-12-20T03:33:32",
+          "excerpt": "「注文が入ったら、在庫を減らす処理とメールを送る処理と分析用の記録を、それぞれ別々に動かしたい」。こんなときに使われるのが、SNSとSQSを組み合わせたファンアウト（fan-out）という構成です。…"
+        },
+        {
+          "title": "MCPの公式Swift SDK「Swift SDK for MCP」、バージョン1.0に",
+          "link": "https://codezine.jp/article/detail/30743",
+          "source": "CodeZine",
+          "published": "2026-12-20T00:00:00",
+          "excerpt": "MCPの公式Swift SDK「Swift SDK for MCP」、バージョン1.0に"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "Zoom のカスタム ビデオ コーデックでゼロデイ RCE を見つける",
-      "link": "https://mrbruh.com/zoom/#exploitation",
-      "source": "Hacker News（英語）",
-      "published": "2026-12-19T23:40:53",
-      "excerpt": "記事の URL: https://mrbruh.com/zoom/#exploitation コメント URL: https://news.ycombinator.com/item?id=50971585 ポイント: 3 コメント数: 1"
+      "title": "GPUを借りられなかった話",
+      "link": "https://zenn.dev/m4h0x/articles/799c04c53f20b2",
+      "source": "Zenn AWSトピック",
+      "published": "2026-12-20T04:19:42",
+      "excerpt": "GPUの購入からローカルLLMをデプロイした話。全5回 1.GPUを借りられなかった話 < 今回 2.GPUを購入した話 3.ローカルLLMを試してみた話 4.Kubernetesに組み込んでみた話 5.…"
     },
     {
-      "title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
-      "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
-      "source": "ITmedia NEWS",
-      "published": "2026-12-19T23:17:45",
-      "excerpt": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。…"
-    },
-    {
-      "title": "アルバイト事業部のEMとしての4年間を振り返る | LIVESENSE ENGINEER BLOG",
-      "link": "https://made.livesense.co.jp/entry/2026/12/20/080000",
+      "title": "既存のレポートを壊さずに AppsFlyer 広告支出の dbt パイプラインを構築 |ペアエンジニアリング - 中",
+      "link": "https://medium.com/eureka-engineering/building-a-dbt-pipeline-for-appsflyer-ad-spend-without-breaking-existing-reports-0ec3cabf4b9b",
       "source": "企業テックブログまとめ",
-      "published": "2026-12-19T23:00:00",
-      "excerpt": "リブセンスのインフラエンジニアの中野が、アルバイト事業部のEM(エンジニアリングマネージャー)としてやったことを振り返る記事です。"
+      "published": "2026-12-20T04:01:03",
+      "excerpt": "既存のレポートを壊さずに AppsFlyer 広告支出の dbt パイプラインを構築 |ペアエンジニアリング - 中"
     },
     {
-      "title": "[レポート] Sigma Computingの2026年ベスト機能は何？配信イベント「The Sigmas」を視聴しました | truestarテックブログのフィード",
-      "link": "https://zenn.dev/truestar/articles/8279260853ac44",
+      "title": "【開催報告】Girls Meet STEM in AWS で実践女子学園中学校の皆さんをお迎えしました",
+      "link": "https://aws.amazon.com/jp/blogs/news/girls-meet-stem-jissen-jhs-2026/",
+      "source": "AWS 公式ブログ（日本語）",
+      "published": "2026-12-20T04:00:41",
+      "excerpt": "こんにちは。アマゾン ウェブ サービス ジャパン合同会社 (以下、AWS) でソリューションアーキテクトとして […]"
+    },
+    {
+      "title": "新卒でタイガーチームに配属された話 | freee Developers Hub",
+      "link": "https://developers.freee.co.jp/entry/new-grad-tiger-team",
       "source": "企業テックブログまとめ",
-      "published": "2026-12-19T22:16:29",
-      "excerpt": "この投稿は『Sigma Computing - Qiita Advent Calendar 2026』20日目の投稿です。…"
+      "published": "2026-12-20T04:00:00",
+      "excerpt": "はじめに この記事は freee Developers Advent Calendar 2026 の20日目の記事です。昨日は ohdaiさんの記事 でした。こんにちは、choku です。26新卒のエンジニアとしてfreeeに入社しました。…"
     }
   ]
 }
