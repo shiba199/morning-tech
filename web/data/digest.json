@@ -1,199 +1,213 @@
 {
-  "generated_at": "2026-12-21T01:42:50",
+  "generated_at": "2026-12-21T08:01:48",
   "window_hours": 24,
-  "total": 160,
+  "total": 176,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が32件。WordPressのサイトがデータベース接続エラーで落ちた朝、ChatGPTで約30分で復旧・原因特定・対応まで完了させた話です。…",
+      "summary": "生成AIの新着が37件。週刊生成AI with AWS, AI 駆動開発の国内事例が 4 本そろった2026年12月14日号 - 株式会社マーブル様、株式会社CUUSOO SYSTEM様、auエネルギー＆ライフ株式会社様、伊藤忠商事株式会社様の国内事例ブログを紹介…",
       "articles": [
         {
-          "title": "WordPressでデータベース接続エラー。GPTで調査開始から約5分で復旧、約30分で一時対応完了した話。",
-          "link": "https://dev.classmethod.jp/articles/wordpress-error-fix-by-gpt/",
-          "source": "DevelopersIO",
-          "published": "2026-12-21T01:25:44",
-          "excerpt": "WordPressのサイトがデータベース接続エラーで落ちた朝、ChatGPTで約30分で復旧・原因特定・対応まで完了させた話です。…"
+          "title": "週刊生成AI with AWS – 2026年12月14日週",
+          "link": "https://aws.amazon.com/jp/blogs/news/weekly-genai-20261214/",
+          "source": "AWS 公式ブログ（日本語）",
+          "published": "2026-12-21T07:33:35",
+          "excerpt": "週刊生成AI with AWS, AI 駆動開発の国内事例が 4 本そろった2026年12月14日号 - 株式会社マーブル様、株式会社CUUSOO SYSTEM様、auエネルギー＆ライフ株式会社様、伊藤忠商事株式会社様の国内事例ブログを紹介…"
         },
         {
-          "title": "AIエージェントを外側で制御するという考え方 〜AWS re:Invent 2026の現地セッションまとめ〜",
-          "link": "https://qiita.com/melktzk/items/933ffcc39bd8f77bafc7",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-21T01:11:42",
-          "excerpt": "はじめに tsuzuki(@melktzk)です。2026年11月末から12月初めにかけてラスベガスで開かれたAWS re:Invent 2026に、初めて現地参加してきました。…"
+          "title": "プロンプトだけで「サービス横断の顧客分析」ができる時代へ ― 行動分析データ基盤の上に分析エージェントを作った話 ― | ENGINEERING BLOG ドコモ開発者ブログ",
+          "link": "https://nttdocomo-developers.jp/entry/2026/12/18/090000_15",
+          "source": "企業テックブログまとめ",
+          "published": "2026-12-21T06:00:00",
+          "excerpt": "あらまし 「AIにデータを渡せば，あとは良い分析をしてくれる」――そう思われがちですが，実務で使える分析を行うには，AIに渡す前の準備が欠かせませんでした．…"
         },
         {
-          "title": "Anthropic's developer backlash has officially broken a GitHub record",
-          "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
-          "source": "Hacker News（英語）",
-          "published": "2026-12-21T00:50:08",
-          "excerpt": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?…"
+          "title": "AWS Ops Agent for networking に、マルチアカウント環境のネットワーク障害を調べさせてみた",
+          "link": "https://zenn.dev/aws_japan/articles/ops-agent-networking-multi-account",
+          "source": "Zenn AWSトピック",
+          "published": "2026-12-21T04:59:27",
+          "excerpt": "本記事は「re:Invent アップデート紹介 & やってみた祭り」の参加記事です。期間中に公開した記事は、Zenn のトピック #2026awsjpreinvent からご覧いただけます。…"
         },
         {
-          "title": "AWS AI League 2026 社内予選でダンジョン攻略エージェントを作ってみた",
-          "link": "https://qiita.com/dnpds-hagisawa/items/1eddacc81c0320c69a32",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-21T00:36:00",
-          "excerpt": "AWSがDNPグループ向けに開催したAWS AI Leagueプライベートイベント「AWS AI League 2026」が大日本印刷株式会社（DNP）で開催され、そのVirtual Competition（社内予選）に参加しました。…"
+          "title": "GitHub、Copilot利用状況メトリクスにおけるVS Codeエージェントの二重集計を修正",
+          "link": "https://codezine.jp/article/detail/30752",
+          "source": "CodeZine",
+          "published": "2026-12-21T04:00:00",
+          "excerpt": "GitHub、Copilot利用状況メトリクスにおけるVS Codeエージェントの二重集計を修正"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が13件。Apache Iceberg と Amazon S3 Tables の仕組みを入門し、温湿度センサーのデータで S3 汎用バケットの Parquet と比較しました。約1.…",
+      "summary": "クラウドの新着が15件。LambdaからAuroraにつなぐときのコネクション管理を調べていて知った、TiDB CloudのServerless Driverを使ってみました。…",
       "articles": [
         {
-          "title": "スキャン量は約3分の1、なのに遅い？ 約1.65億行で試す Apache Iceberg と Amazon S3 Tables | OPTiM TECH BLOG",
-          "link": "https://tech-blog.optim.co.jp/entry/2026/12/21/100000",
+          "title": "TiDB CloudのServerless Driverを使って、LambdaからTiDB Cloud Starterにつないでみた",
+          "link": "https://dev.classmethod.jp/articles/tidb-serverless-driver-lambda/",
+          "source": "DevelopersIO",
+          "published": "2026-12-21T06:17:31",
+          "excerpt": "LambdaからAuroraにつなぐときのコネクション管理を調べていて知った、TiDB CloudのServerless Driverを使ってみました。…"
+        },
+        {
+          "title": "Amazon S3 FilesとAWS BatchでOSパッケージミラーの更新基盤を見直す",
+          "link": "https://zenn.dev/nttdata_tech/articles/8028a78cc0abed",
+          "source": "Zenn AWSトピック",
+          "published": "2026-12-21T06:15:51",
+          "excerpt": "外部リポジトリに直接アクセスできない環境では、OSパッケージのミラーを用意することがあります。…"
+        },
+        {
+          "title": "EightのSREチームで取り組んだデプロイ方式の移行検証とタスク起動の高速化（インターン成果報告） | Sansan Tech Blog",
+          "link": "https://buildersbox.corp-sansan.com/entry/2026/12/21/150000",
           "source": "企業テックブログまとめ",
-          "published": "2026-12-21T01:00:00",
-          "excerpt": "Apache Iceberg と Amazon S3 Tables の仕組みを入門し、温湿度センサーのデータで S3 汎用バケットの Parquet と比較しました。約1.…"
+          "published": "2026-12-21T06:00:00",
+          "excerpt": "はじめに こんにちは。技術本部 Eight Engineering Unit Platformグループで約1カ月間インターンをしていた須賀和士です。…"
         },
         {
-          "title": "ドメイン駆動でインフラを設計したい",
-          "link": "https://qiita.com/dodai10s/items/cf9c334b57dd0a8cc017",
+          "title": "AWS LambdaとEventBridgeで実現する次世代インフラ運用自動化の実践パターン",
+          "link": "https://qiita.com/Maku-Inc/items/e01c08abcd3a869e741f",
           "source": "Qiita AWSタグ",
-          "published": "2026-12-21T00:15:58",
-          "excerpt": "はじめに 本記事はNSSOL Advent Calendar 2026の23日目の記事です。この記事を書こうと思ったきっかけは、ある勉強会でインフラ設計もドメイン知識を意識する必要があるという話を聞いたことです。…"
-        },
-        {
-          "title": "PHP2Shell: AWS Transform でレガシー PHP をパッチ適用済みのランタイムへ移行",
-          "link": "https://aws.amazon.com/jp/blogs/news/php2shell-using-aws-transform-to-move-legacy-php-onto-a-patched-runtime/",
-          "source": "AWS 公式ブログ（日本語）",
-          "published": "2026-12-20T23:34:01",
-          "excerpt": "PHP2Shell は、2026 年 10 月に修正された 2 件の重大な脆弱性 (CVE-2026-109618、CVE-2026-109619) の総称です。…"
-        },
-        {
-          "title": "AWS インフラストラクチャ全体で IMDSv1 を無効化し、IMDSv2 のメリットを最大限に活用",
-          "link": "https://aws.amazon.com/jp/blogs/news/get-the-full-benefits-of-imdsv2-and-disable-imdsv1-across-your-aws-infrastructure/",
-          "source": "AWS 公式ブログ（日本語）",
-          "published": "2026-12-20T23:28:48",
-          "excerpt": "Amazon EC2 のインスタンスメタデータサービス (IMDS) で IMDSv2 のメリットを十分に得るには、IMDSv1 を無効化する必要があります。…"
+          "published": "2026-12-21T05:39:50",
+          "excerpt": "「Cron式のAmazon EventBridgeで深夜にLambdaを定期実行し、Describe系APIでリージョン内の全EC2やEBSを総なめしてタグ漏れや非暗号化リソースを洗い出す」——運用現場でいまなお見かけるこの手法は、AWS…"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が12件。攻撃者は顧客のシステムから盗んだログイン情報でNHNテコラスのサービスの管理画面に入り、脆弱性を突いて運用管理用サーバに到達した。",
+      "summary": "セキュリティの新着が14件。AWS Health の通知を受けて、Amazon Data Firehose のセキュリティ対応として、複数アカウントの IAM ポリシーに KMS 権限を一括追加する方法を紹介します。…",
       "articles": [
+        {
+          "title": "Amazon Data Firehose の SSE-CMK 送信元の IAM ポリシーを、スクリプトで複数アカウントに一括更新してみた",
+          "link": "https://dev.classmethod.jp/articles/amazon-data-firehose-sse-cmk-iam-policy-bulk-update/",
+          "source": "DevelopersIO",
+          "published": "2026-12-21T07:07:40",
+          "excerpt": "AWS Health の通知を受けて、Amazon Data Firehose のセキュリティ対応として、複数アカウントの IAM ポリシーに KMS 権限を一括追加する方法を紹介します。…"
+        },
+        {
+          "title": "CATSを使ったAWSのセキュリティコントロール試してみた",
+          "link": "https://qiita.com/ak24ma/items/52f69b861c0b768fd304",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-21T06:40:17",
+          "excerpt": "はじめに 最近Control Acceptance Testing Suite (CATS)というOSSを耳にして、興味を持ったので実際に動かしてみました。…"
+        },
+        {
+          "title": "SBI系銀行アプリへの不正アクセス、全13行がアプリを停止　開発基盤「Volt MX」に脆弱性",
+          "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004225/",
+          "source": "ITmedia NEWS",
+          "published": "2026-12-21T04:33:25",
+          "excerpt": "SBIネオバンキングシステムは銀行アプリへの不正アクセスの原因が、ソフトバンクが販売するアプリ開発基盤の脆弱性だったと発表した。18日には停止対象を全13行に拡大し、21日時点で復旧を発表していない。"
+        },
         {
           "title": "「ウマ娘」などに影響、NHNテコラスへの不正アクセスは顧客システムの侵害が起点　脆弱性突かれ管理サーバに侵入許す",
           "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004208/",
           "source": "ITmedia NEWS",
           "published": "2026-12-21T01:00:00",
           "excerpt": "攻撃者は顧客のシステムから盗んだログイン情報でNHNテコラスのサービスの管理画面に入り、脆弱性を突いて運用管理用サーバに到達した。"
-        },
-        {
-          "title": "セガが「SEGA Account」で“自社構築の古い認証システム”から脱却した理由",
-          "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news024.html",
-          "source": "@IT",
-          "published": "2026-12-21T00:45:00",
-          "excerpt": "複数のアカウントを運用してきたセガは、共通アカウント「SEGA Account」開始に当たり、自社構築の既存システムを一から再構築するのではなく、外部サービスを採用して認証システムを構築した。その背景とは。"
-        },
-        {
-          "title": "AWS におけるソフトウェアライフサイクル全体の脆弱性管理",
-          "link": "https://aws.amazon.com/jp/blogs/news/managing-vulnerabilities-across-the-software-lifecycle-on-aws/",
-          "source": "AWS 公式ブログ（日本語）",
-          "published": "2026-12-20T23:39:59",
-          "excerpt": "2026 年 12 月に発出された NSPM-19 は、米国連邦政府の文民機関に対し、インターネットに公開されているシステムの棚卸し、不要な公開の排除、AI を活用した脆弱性の発見、検証、優先順位付けを求めています。…"
-        },
-        {
-          "title": "ポリシーで EC2 インスタンスの認証情報を使用できる場所を制限する方法",
-          "link": "https://aws.amazon.com/jp/blogs/news/how-to-use-policies-to-restrict-where-ec2-instance-credentials-can-be-used-from/",
-          "source": "AWS 公式ブログ（日本語）",
-          "published": "2026-12-20T23:19:32",
-          "excerpt": "本記事では、グローバル条件キー aws:ec2InstanceSourceVPC と aws:ec2InstanceSourcePrivateIPv4 を使用して、EC2 インスタンスの認証情報を発行先のインスタンスからのみ使用できるように…"
         }
       ]
     },
     {
       "id": "data",
       "label": "データ分析",
-      "summary": "データ分析の新着が2件。Amazon OpenSearch Service の最適化エンジンは、各ドキュメントを Parquet ファイルと Lucene インデックスの両方に保存し、カラムナ分析と全文検索を 1 つのクエリで組み合わせます。…",
+      "summary": "データ分析の新着が4件。駅奪取チームでエンジニアをしている id:kebhr です。これは モバイルファクトリー Advent Calendar 2026 の 21 日目の記事です。…",
       "articles": [
         {
-          "title": "Amazon OpenSearch Service 最適化エンジンの内部構造",
-          "link": "https://aws.amazon.com/jp/blogs/news/inside-the-amazon-opensearch-service-optimized-engine/",
-          "source": "AWS 公式ブログ（日本語）",
-          "published": "2026-12-20T06:18:11",
-          "excerpt": "Amazon OpenSearch Service の最適化エンジンは、各ドキュメントを Parquet ファイルと Lucene インデックスの両方に保存し、カラムナ分析と全文検索を 1 つのクエリで組み合わせます。…"
+          "title": "Android の本番用アプリでライセンステスターのテスト購入を拒否する | Mobile Factory Tech Blog",
+          "link": "https://tech.mobilefactory.jp/entry/2026/12/21/150000",
+          "source": "企業テックブログまとめ",
+          "published": "2026-12-21T06:00:00",
+          "excerpt": "駅奪取チームでエンジニアをしている id:kebhr です。これは モバイルファクトリー Advent Calendar 2026 の 21 日目の記事です。…"
         },
         {
-          "title": "カスタムエージェントスキルで Amazon EMR と Amazon MWAA のデバッグ時間を短縮する",
-          "link": "https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/",
-          "source": "AWS 公式ブログ（日本語）",
-          "published": "2026-12-20T05:07:23",
-          "excerpt": "AWS Ops Agent のカスタムスキルを使い、Amazon EMR と Amazon MWAA の障害パターンを決定木として SKILL.md に記述する方法を紹介します。…"
+          "title": "プロンプトだけで「サービス横断の顧客分析」ができる時代へ ― 行動分析データ基盤の上に分析エージェントを作った話 ― | ENGINEERING BLOG ドコモ開発者ブログ",
+          "link": "https://nttdocomo-developers.jp/entry/2026/12/18/090000_15",
+          "source": "企業テックブログまとめ",
+          "published": "2026-12-21T06:00:00",
+          "excerpt": "あらまし 「AIにデータを渡せば，あとは良い分析をしてくれる」――そう思われがちですが，実務で使える分析を行うには，AIに渡す前の準備が欠かせませんでした．…"
+        },
+        {
+          "title": "SBI系銀行アプリへの不正アクセス、全13行がアプリを停止　開発基盤「Volt MX」に脆弱性",
+          "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004225/",
+          "source": "ITmedia NEWS",
+          "published": "2026-12-21T04:33:25",
+          "excerpt": "SBIネオバンキングシステムは銀行アプリへの不正アクセスの原因が、ソフトバンクが販売するアプリ開発基盤の脆弱性だったと発表した。18日には停止対象を全13行に拡大し、21日時点で復旧を発表していない。"
+        },
+        {
+          "title": "Yubikey-Agent、ポスト量子 SSH キーを使用可能に",
+          "link": "https://words.filippo.io/yubikey-agent-pqc/",
+          "source": "Hacker News（英語）",
+          "published": "2026-12-21T01:59:29",
+          "excerpt": "記事の URL: https://words.filippo.io/yubikey-agent-pqc/ コメント URL: https://news.ycombinator.com/item?…"
         }
       ]
     },
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が10件。こんにちは。サービスプラットフォーム部 SRE チームの谷合です。普段はメガネ集めと、キャンプギア収集、毎日のビールを楽しみながら生きています。こちらは ANDPAD Advent Calendar 2026 の21日目の記事です。…",
+      "summary": "開発ツールの新着が12件。はじめに 今回はインフラ構築のコード化(Infrastructure as Code)ツールの一つである、SSTの基礎についてまとめてみました。…",
       "articles": [
         {
-          "title": "月4,000コミット超のリリース基盤を、本番を止めずに GitOps へ[第1回] | ANDPAD Tech Blog",
-          "link": "https://tech.andpad.co.jp/entry/2026/12/21/100000",
-          "source": "企業テックブログまとめ",
-          "published": "2026-12-21T01:00:00",
-          "excerpt": "こんにちは。サービスプラットフォーム部 SRE チームの谷合です。普段はメガネ集めと、キャンプギア収集、毎日のビールを楽しみながら生きています。こちらは ANDPAD Advent Calendar 2026 の21日目の記事です。…"
+          "title": "IaCツール【SST】の基礎をまとめてみた",
+          "link": "https://qiita.com/jyas-protein/items/bfb69118a0e9a7b2ab6c",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-21T07:49:38",
+          "excerpt": "はじめに 今回はインフラ構築のコード化(Infrastructure as Code)ツールの一つである、SSTの基礎についてまとめてみました。…"
         },
         {
-          "title": "Anthropic's developer backlash has officially broken a GitHub record",
-          "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
-          "source": "Hacker News（英語）",
-          "published": "2026-12-21T00:50:08",
-          "excerpt": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?…"
-        },
-        {
-          "title": "変更作業20時間から8.3時間へ　大企業9社が「深夜のCLI手作業」から脱却できた理由",
-          "link": "https://www.itmedia.co.jp/enterprise/articles/2612/21/news020.html",
-          "source": "ITmedia エンタープライズ",
-          "published": "2026-12-21T00:25:00",
-          "excerpt": "変更作業は1回20時間から8.3時間に、成功率は70％から93％に――。IDCは、ネットワークをコードで管理する「Network as Code」を利用する大企業9社でこうした効果を確認した。定着の条件は技術導入だけではないという。"
-        },
-        {
-          "title": "[アップデート] Azure HorizonDB が Terraform（azurerm）に対応しました",
-          "link": "https://dev.classmethod.jp/articles/azure-horizondb-terraform/",
+          "title": "CloudFormation のリソースインポート機能による、既存リソースへの影響有無の確認方法を教えてください。",
+          "link": "https://dev.classmethod.jp/articles/cloudformation-resource-import-check-impact-on-existing-resources/",
           "source": "DevelopersIO",
-          "published": "2026-12-20T22:21:53",
-          "excerpt": "昨今話題の HorizonDB"
+          "published": "2026-12-21T07:36:05",
+          "excerpt": "CloudFormation のリソースインポート機能によって既存リソースの作成や削除・プロパティ構成の変更が行われることはありません。…"
+        },
+        {
+          "title": "GitHub、プルリクエストのOverviewページで失敗したチェックの再実行が可能に",
+          "link": "https://codezine.jp/article/detail/30754",
+          "source": "CodeZine",
+          "published": "2026-12-21T07:00:00",
+          "excerpt": "GitHub、プルリクエストのOverviewページで失敗したチェックの再実行が可能に"
+        },
+        {
+          "title": "EightのSREチームで取り組んだデプロイ方式の移行検証とタスク起動の高速化（インターン成果報告） | Sansan Tech Blog",
+          "link": "https://buildersbox.corp-sansan.com/entry/2026/12/21/150000",
+          "source": "企業テックブログまとめ",
+          "published": "2026-12-21T06:00:00",
+          "excerpt": "はじめに こんにちは。技術本部 Eight Engineering Unit Platformグループで約1カ月間インターンをしていた須賀和士です。…"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "Zscaler 経由の Session Manager 接続が成功したり失敗したりする原因を CloudTrail から切り分けてみた",
-      "link": "https://dev.classmethod.jp/articles/zscaler-session-manager-cloudtrail-troubleshooting/",
+      "title": "ロッテやPLAYWORKSの実践から学ぶ、リサーチとインクルーシブデザイン共創イベントが1月13日開催",
+      "link": "https://codezine.jp/article/detail/30757",
+      "source": "CodeZine",
+      "published": "2026-12-21T07:30:00",
+      "excerpt": "ロッテやPLAYWORKSの実践から学ぶ、リサーチとインクルーシブデザイン共創イベントが1月13日開催"
+    },
+    {
+      "title": "AIで画面を作る前に、何のために作るのかを決める",
+      "link": "https://dev.classmethod.jp/articles/ai-screen-generation-purpose-first/",
       "source": "DevelopersIO",
-      "published": "2026-12-21T01:26:34",
-      "excerpt": "Session Manager の接続が成功・失敗する原因をCloudTrailで追跡したところ、ZIA と ZPA で異なる接続経路が使われており、SCP の条件が不十分だったことが判明しました。…"
+      "published": "2026-12-21T06:52:11",
+      "excerpt": "デザインシステムを整えれば、AIが画面を自動で組んでくれる。そんな期待が広がる中で、本当に必要なのは「何のために画面を作るのか」という問い直しです。…"
     },
     {
-      "title": "Transit Gatewayのポリシーベースルーティングで通信が全断する3つの条件",
-      "link": "https://qiita.com/RyugaMisono/items/8310e78cfd0362d36dbe",
-      "source": "Qiita AWSタグ",
-      "published": "2026-12-21T01:22:34",
-      "excerpt": "Transit Gatewayのアタッチメントにポリシーテーブルを関連付けたら、通信が止まった。このとき疑うのは、次の3つです。症状 原因 見るもの 関連付け直後から全パケットが落ちる ポリシーテーブルが空。…"
+      "title": "製造業の概念モデルをNeo4j Ontology Graph Specificationで定義しNeo4j Browserで可視化してみた",
+      "link": "https://dev.classmethod.jp/articles/try-neo4j-ontology-graph-specification/",
+      "source": "DevelopersIO",
+      "published": "2026-12-21T06:36:49",
+      "excerpt": "Ontology Viewerではファイルごとの概念表示に限定されていた製造業モデルを、Neo4j Ontology Graph Specificationで統合し、Cypherを使ったクロスファイル検索を試みました。…"
     },
     {
-      "title": "Docker Sandboxesを使ってAIが自走するラボを作ってみる | wwwave's Techblogのフィード",
-      "link": "https://zenn.dev/wwwave/articles/aaf366c3d9d637",
-      "source": "企業テックブログまとめ",
-      "published": "2026-12-21T01:00:08",
-      "excerpt": "この記事は、社内アドベントカレンダー12/21の記事です。こんにちは、knakaです。私が所属するプロダクトチームでは、週に数回プロダクトの改善を目的したリファインメントの場が設定されています。…"
-    },
-    {
-      "title": "AWS全冠を半年で達成した話 | NTT DATA TECHのフィード",
-      "link": "https://zenn.dev/nttdata_tech/articles/badbe7326bde9a",
-      "source": "企業テックブログまとめ",
-      "published": "2026-12-21T01:00:07",
-      "excerpt": "こんにちは！AIハッカソン・もぐもぐ勉強会 X Tokenomics Advent Calendar 2026の21日目を担当します、NTTデータグループ 技術革新統括本部 AI技術部の鈴木です。…"
+      "title": "三井住友銀行、古いOSなら銀行アプリ停止　不正送金騒動受け - 日本経済新聞",
+      "link": "https://www.nikkei.com/article/DGXZQOUB2137B0R21C26A2000000/",
+      "source": "はてなブックマーク（テクノロジー）",
+      "published": "2026-12-21T06:06:17",
+      "excerpt": "三井住友銀行は21日、基本ソフト（OS）が古い状態のスマートフォンで銀行アプリを使用停止にすると発表した。23日から順次停止する。OSの脆弱性を原因として同行の銀行アプリから預金が不正送金された可能性がある。…"
     }
   ]
 }
