@@ -1,49 +1,56 @@
 {
-  "generated_at": "2026-12-24T06:53:52",
+  "generated_at": "2026-12-24T14:30:44",
   "window_hours": 24,
-  "total": 164,
+  "total": 162,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が27件。Article URL: https://www.reddit.…",
+      "summary": "生成AIの新着が26件。AIを駆使して猫の動画を自動生成し、YouTuberになるための仕組みをAWS上に構築してみました。…",
       "articles": [
         {
-          "title": "Did OpenAI just ban Codex from composing music through code?",
-          "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-          "source": "Hacker News（英語）",
-          "published": "2026-12-24T05:23:39",
-          "excerpt": "Article URL: https://www.reddit.…"
-        },
-        {
-          "title": "金融特化AIエージェント「Vibe-Trading」は、Claude Codeに勝てるのか試してみた | エンジニアブログ - GMOインターネットグループ グループ研究開発本部",
-          "link": "https://recruit.group.gmo/engineer/jisedai/blog/vibe-trading_claude-code/",
-          "source": "企業テックブログまとめ",
-          "published": "2026-12-24T04:59:08",
-          "excerpt": "こんにちは。AI研究開発室のK.S.（女性）です。最近は「AIエージェント」という言葉を聞かない日がないくらい、AIに仕事を任せる仕組みが増えてきました。…"
-        },
-        {
-          "title": "Azure OpenAIからMicrosoft Foundryへのアップグレード～前編：アップグレード前の事前準備～ | JBS Tech Blog",
-          "link": "https://blog.jbs.co.jp/entry/2026/12/24/135837",
-          "source": "企業テックブログまとめ",
-          "published": "2026-12-24T04:58:37",
-          "excerpt": "本記事では、Azure OpenAIリソースをMicrosoft Foundryへアップグレードした際の事前準備や確認ポイントについて紹介します。"
-        },
-        {
-          "title": "AI エージェントに任せるゲーム QA とソフトウェアファクトリー：「AWS ゲーム開発者 2026年を振り返る会」参加レポート",
-          "link": "https://dev.classmethod.jp/articles/aws-game-dev-2026-recap-ai-development/",
+          "title": "クリスマスなので猫動画を量産する仕組みを SageMaker AI で作って YouTuber になってみた",
+          "link": "https://dev.classmethod.jp/articles/shoma-christmas-mass-produce-cat-videos-sagemaker-ai-become-youtuber/",
           "source": "DevelopersIO",
-          "published": "2026-12-24T04:19:27",
-          "excerpt": "AWS ゲーム開発者 2026年を振り返る会に参加しました。このウェビナーでは、AI を使ったゲームの自動QAとソフトウェアファクトリーについて紹介されていたので、その内容と感想をお伝えします。"
+          "published": "2026-12-24T14:10:20",
+          "excerpt": "AIを駆使して猫の動画を自動生成し、YouTuberになるための仕組みをAWS上に構築してみました。…"
+        },
+        {
+          "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
+          "link": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
+          "source": "The Register（英語）",
+          "published": "2026-12-24T13:30:00",
+          "excerpt": "The carrier didn’t ask for a PIN"
+        },
+        {
+          "title": "OpenAI has banned composing music in Codex",
+          "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+          "source": "Hacker News（英語）",
+          "published": "2026-12-24T12:47:51",
+          "excerpt": "Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?…"
+        },
+        {
+          "title": "Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries",
+          "link": "https://www.theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675",
+          "source": "The Register（英語）",
+          "published": "2026-12-24T10:28:00",
+          "excerpt": "The next in our series of festive database solutions for Christmas present delivery"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が15件。CloudWatch のドキュメントには、AWS が「このメトリクスには、この値でアラームを付けておくとよい」とまとめた 推奨アラーム のページがあります。…",
+      "summary": "クラウドの新着が14件。はじめに AWS Lambda（Python）の関数で例外をraiseすると、自分ではログを1行も出していなくても、ERRORのログが1件出ます。出しているのは自分のコードではなく、Lambdaのランタイムです。…",
       "articles": [
+        {
+          "title": "Lambda（Python）は例外をraiseするだけでERRORログが勝手に出る",
+          "link": "https://qiita.com/nishiguchi_2/items/736af622ee7b83adf78b",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-24T13:33:09",
+          "excerpt": "はじめに AWS Lambda（Python）の関数で例外をraiseすると、自分ではログを1行も出していなくても、ERRORのログが1件出ます。出しているのは自分のコードではなく、Lambdaのランタイムです。…"
+        },
         {
           "title": "AWS の推奨アラームを Terraform で入れる：公式の値の読み方と、つまずきやすい4つの点（EC2・RDS・Lambda）",
           "link": "https://qiita.com/Tsumiki-Labs/items/3f61ec0598d49ebedc77",
@@ -52,68 +59,68 @@
           "excerpt": "CloudWatch のドキュメントには、AWS が「このメトリクスには、この値でアラームを付けておくとよい」とまとめた 推奨アラーム のページがあります。…"
         },
         {
+          "title": "Claude Code のセルフホスト環境を ECS + Fargate で動かす ── Kubernetes を使わない構成例",
+          "link": "https://zenn.dev/activecore/articles/fa466a5dc8cdf0",
+          "source": "Zenn AWSトピック",
+          "published": "2026-12-24T04:45:30",
+          "excerpt": "Claude Code のセルフホスト環境（self-hosted environments）の仕組みと、使うための前提 Kubernetes ではなく ECS + Fargate を選んだ理由と、公式レシピからの置き換え方 1 セッション…"
+        },
+        {
           "title": "暗号が破られる日は想定より早い？　Microsoftが「耐量子暗号」への移行を加速",
           "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/24/news046.html",
           "source": "@IT",
           "published": "2026-12-24T03:45:00",
           "excerpt": "Microsoftは、重要な製品・サービスの耐量子暗号（PQC）への移行目標を2029年から2027年末に前倒しする。背景にあるのは、量子コンピュータの進化だけでなく、AIが既存の暗号技術の弱点を発見するリスクの高まりだ。"
-        },
-        {
-          "title": "Direct Connect で接続したオンプレミスのエッジデバイスに、AWS IoT secure tunneling で SSH 接続する",
-          "link": "https://qiita.com/ysk_kdo/items/998ed299f7f95a6a69cf",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-24T00:26:37",
-          "excerpt": "1.要旨 オンプレミスのエッジデバイスを AWS Direct Connect（専用線）で AWS に接続している環境で、運用のためにエッジデバイスへ SSH 接続したい場合があります。…"
-        },
-        {
-          "title": "AWS RDS 延長サポート（Extended Support）の想定外課金を全リージョン一括検出する ReadOnly Python / CLI チェック",
-          "link": "https://qiita.com/cerezohack/items/92965abe71af4a9af35e",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-24T00:01:44",
-          "excerpt": "はじめに：起きる症状と30秒でわかる結論 「EC2 や RDS の構成は何も変えていないのに、ある月から AWS のデータベース請求額が突然跳ね上がった」——その最有力原因のひとつが Amazon RDS 延長サポート（RDS Extend…"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が20件。AWS Security Hubのコア機能が追加料金なしで利用可能に",
+      "summary": "セキュリティの新着が22件。テナントや環境ごとにAWSアカウントを分けていると、各アカウントのAWS WAFの管理が課題になるかと思います。…",
       "articles": [
         {
-          "title": "AWS Security Hubのコア機能が追加料金なしで利用可能に",
-          "link": "https://codezine.jp/article/detail/30806",
-          "source": "CodeZine",
-          "published": "2026-12-24T04:00:00",
-          "excerpt": "AWS Security Hubのコア機能が追加料金なしで利用可能に"
+          "title": "マルチアカウント環境のAWS WAFをFirewall Managerで一元管理し、TerraformでIaC化してみた",
+          "link": "https://qiita.com/shrimpfield/items/beb517f0570d3c817591",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-24T13:14:57",
+          "excerpt": "テナントや環境ごとにAWSアカウントを分けていると、各アカウントのAWS WAFの管理が課題になるかと思います。…"
         },
         {
-          "title": "じゃんぱら、約78万件の個人情報漏えい　一部は口座番号も　委託先の開発環境経由で不正アクセス",
-          "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004373/",
-          "source": "ITmedia NEWS",
-          "published": "2026-12-24T03:47:28",
-          "excerpt": "一部は本人確認書類の種類と番号、銀行口座名義や口座番号も含む。"
+          "title": "そのフリーWi-Fi接続大丈夫？〜ViteのCVE-2026-140097を踏まえて〜 | OPTIMINDテックブログのフィード",
+          "link": "https://zenn.dev/optimind/articles/free-wifi-dev-server-exposure",
+          "source": "企業テックブログまとめ",
+          "published": "2026-12-24T10:22:14",
+          "excerpt": "今アドベントカレンダーやってます。この記事は番外編です。この記事は多大にAIの力を借りて書いています。社用PCの場合は、フリーWi-Fiの利用やアプリのインストールについて、まず自社の規定を確認してください。…"
         },
         {
-          "title": "暗号が破られる日は想定より早い？　Microsoftが「耐量子暗号」への移行を加速",
-          "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/24/news046.html",
+          "title": "競輪の基幹システムに不正アクセス、全8場の開催順延　「KEIRIN.JP」も停止",
+          "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/24/news085.html",
           "source": "@IT",
-          "published": "2026-12-24T03:45:00",
-          "excerpt": "Microsoftは、重要な製品・サービスの耐量子暗号（PQC）への移行目標を2029年から2027年末に前倒しする。背景にあるのは、量子コンピュータの進化だけでなく、AIが既存の暗号技術の弱点を発見するリスクの高まりだ。"
+          "published": "2026-12-24T10:22:00",
+          "excerpt": "JKAは競輪の基幹システム「2022VIS」サーバへの不正アクセスを発表した。「KEIRIN.JP」の顧客情報が漏えいした可能性があり、同サイトを停止し12月24日の全8場の開催を順延した。"
         },
         {
-          "title": "ゲームの構成図で追う re:Invent 2026 と最新セキュリティ：「AWS ゲーム開発者 2026年を振り返る会」参加レポート",
-          "link": "https://dev.classmethod.jp/articles/aws-game-dev-2026-recap-updates/",
+          "title": "CloudWatch LogsのIAMポリシーでARN末尾が `:*` だけの場合、2027/4/26以降に拒否される操作が出てくるそうなので情報を整理してみた",
+          "link": "https://dev.classmethod.jp/articles/cloudwatch-logs-iam-log-group-arn/",
           "source": "DevelopersIO",
-          "published": "2026-12-24T03:36:46",
-          "excerpt": "2026年12月23日開催のウェビナー「AWS ゲーム開発者 2026年を振り返る会」の参加レポートです。…"
+          "published": "2026-12-24T07:20:12",
+          "excerpt": "2027年4月に予定されているCloudWatch Logs のIAM権限判定の変更について、公式ドキュメントをベースにまとめました。ロググループとログストリームのARN指定が厳密化され、現在のポリシーが通らなくなる可能性があります。…"
         }
       ]
     },
     {
       "id": "data",
       "label": "データ分析",
-      "summary": "データ分析の新着が5件。Amazon Redshift で自動検出を有効にすると、メタデータが AWS Glue Data Catalog に自動で発行されるようになりました。…",
+      "summary": "データ分析の新着が3件。We're still waiting on 14 of the 20 things we thought might happen in 2026.",
       "articles": [
+        {
+          "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+          "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+          "source": "Ars Technica（英語）",
+          "published": "2026-12-24T12:00:10",
+          "excerpt": "We're still waiting on 14 of the 20 things we thought might happen in 2026."
+        },
         {
           "title": "Amazon Redshift のメタデータ検出機能を発表: AWS Context で AI エージェントによるデータの検索とクエリを支援",
           "link": "https://aws.amazon.com/jp/blogs/news/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/",
@@ -127,28 +134,28 @@
           "source": "ITmedia NEWS",
           "published": "2026-12-23T22:43:19",
           "excerpt": "KFCアプリでの注文、ネット予約、クリスマス予約の店頭受け取りには影響はない。"
-        },
-        {
-          "title": "AgentCore Code Interpreterを活用してAIエージェントでデータ分析してみた",
-          "link": "https://dev.classmethod.jp/articles/code-interpreter-analysis/",
-          "source": "DevelopersIO",
-          "published": "2026-12-23T12:49:40",
-          "excerpt": "CodeInterpreterを使ったデータ分析を試してみました！"
-        },
-        {
-          "title": "DynamoDB黒魔術 - リレーショナルデータをDynamoDBで扱うには",
-          "link": "https://zenn.dev/lapi/articles/2026-12-23-dynamodb-black-magic",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-23T12:11:19",
-          "excerpt": "こんにちは、Lapi（@dragoneena12）です。この記事はAnthrotech Advent Calendar 2026の23日目の記事です。…"
         }
       ]
     },
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が9件。CloudWatch のドキュメントには、AWS が「このメトリクスには、この値でアラームを付けておくとよい」とまとめた 推奨アラーム のページがあります。…",
+      "summary": "開発ツールの新着が9件。テナントや環境ごとにAWSアカウントを分けていると、各アカウントのAWS WAFの管理が課題になるかと思います。…",
       "articles": [
+        {
+          "title": "マルチアカウント環境のAWS WAFをFirewall Managerで一元管理し、TerraformでIaC化してみた",
+          "link": "https://qiita.com/shrimpfield/items/beb517f0570d3c817591",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-24T13:14:57",
+          "excerpt": "テナントや環境ごとにAWSアカウントを分けていると、各アカウントのAWS WAFの管理が課題になるかと思います。…"
+        },
+        {
+          "title": "【第21回】【AWS】5アカウントのマルチアカウント設計：何を奪われたら、何が残るか（Terraform / SCP / OIDC）",
+          "link": "https://qiita.com/LouisAndreN/items/c7b7e7ec769c32ba6cca",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-24T12:56:22",
+          "excerpt": "📋 シリーズ全体の構成と目次： 第4部 — プラットフォームとしての運用 第18回: 動いている本番機をAnsibleで採用する 第19回: 署名付きタグによるPull型GitOps（公開予定） 第20回: ディスクが死んだ前提での再構築（…"
+        },
         {
           "title": "AWS の推奨アラームを Terraform で入れる：公式の値の読み方と、つまずきやすい4つの点（EC2・RDS・Lambda）",
           "link": "https://qiita.com/Tsumiki-Labs/items/3f61ec0598d49ebedc77",
@@ -162,52 +169,38 @@
           "source": "企業テックブログまとめ",
           "published": "2026-12-24T04:06:49",
           "excerpt": "業務で、GitLab を使って Coverity の静的解析をスケジュール実行するパイプラインを構築する機会がありました。解析のたびに Coverity Connect を開き、検出内容を確認して修正の要否を判断するのは手間がかかります。…"
-        },
-        {
-          "title": "AWS RDS 延長サポート（Extended Support）の想定外課金を全リージョン一括検出する ReadOnly Python / CLI チェック",
-          "link": "https://qiita.com/cerezohack/items/92965abe71af4a9af35e",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-24T00:01:44",
-          "excerpt": "はじめに：起きる症状と30秒でわかる結論 「EC2 や RDS の構成は何も変えていないのに、ある月から AWS のデータベース請求額が突然跳ね上がった」——その最有力原因のひとつが Amazon RDS 延長サポート（RDS Extend…"
-        },
-        {
-          "title": "チームの開発ツール管理に「mise」を導入した話 | JCB Tech Blog",
-          "link": "https://tech.jcblab.jp/entry/2026/12/24/090000",
-          "source": "企業テックブログまとめ",
-          "published": "2026-12-24T00:00:00",
-          "excerpt": "本稿はJCB Advent Calendar 2026の12月24日の記事です。こんにちは。JCBデジタルソリューション開発部の水下です。私たちのチームでは生成AIを活用した開発を進めています。…"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "All Builders Welcome Grant だからこその AWS re:Invent 2026 体験",
-      "link": "https://qiita.com/88noa/items/301b3f6402102727dd8f",
-      "source": "Qiita AWSタグ",
-      "published": "2026-12-24T06:13:02",
-      "excerpt": "はじめに みなさん、こんにちは！この度、All Builders welcome Grant (ABWG) に採択していただき、AWS re:Invent 2026 に参加してきました。…"
+      "title": "2026年にPublickeyでよく読まれた記事はどれ？ 年間人気記事トップ10発表！",
+      "link": "https://www.publickey1.jp/blog/26/2026publickey_10.html",
+      "source": "Publickey",
+      "published": "2026-12-24T14:12:18",
+      "excerpt": "2026年もPublickeyをご愛読いただきましてありがとうございます。今年はみなさまにとってどんな一年だったでしょうか。…"
     },
     {
-      "title": "All Builders Welcome Grant で行く AWS re:Invent 2026 ～応募体験記～",
-      "link": "https://qiita.com/88noa/items/c32fe4873f33d2f1230f",
-      "source": "Qiita AWSタグ",
-      "published": "2026-12-24T06:10:18",
-      "excerpt": "はじめに みなさん、こんにちは！このたび、All Builders Welcome Grant に採択され、AWS re:Invent 2026 に参加してきました！…"
+      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "source": "TechCrunch（英語）",
+      "published": "2026-12-24T13:45:26",
+      "excerpt": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordi…"
     },
     {
-      "title": "1か月で AWS の Pro 認定を2つ取るためにやった学習法",
-      "link": "https://qiita.com/88noa/items/f056c653ba04ca5ffe15",
+      "title": "EnvoyってなんだYO",
+      "link": "https://qiita.com/har1101/items/2c1f3bc2b891115e61ad",
       "source": "Qiita AWSタグ",
-      "published": "2026-12-24T06:03:41",
-      "excerpt": "はじめに みなさん、こんにちは！以下のアドベントカレンダーを見かけて、そういえば私の認定試験に向けた学習法を書いてみたことなかった！…"
+      "published": "2026-12-24T13:35:01",
+      "excerpt": "こんにちは、ふくちです。2026年11月25日のアップデートで、ELB for Envoyなるものが登場したらしいです。…"
     },
     {
-      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-      "link": "https://www.fermionresearch.com/research/neutrino-2/",
+      "title": "Loyal Puli 1.5",
+      "link": "https://loyal.ai/puli1.5",
       "source": "Hacker News（英語）",
-      "published": "2026-12-24T06:01:58",
-      "excerpt": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?…"
+      "published": "2026-12-24T13:33:24",
+      "excerpt": "Article URL: https://loyal.ai/puli1.5 Comments URL: https://news.ycombinator.com/item?…"
     }
   ]
 }
