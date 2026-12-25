@@ -1,49 +1,56 @@
 {
-  "generated_at": "2026-12-24T20:09:31",
+  "generated_at": "2026-12-25T00:27:09",
   "window_hours": 24,
-  "total": 157,
+  "total": 155,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が26件。はじめに エージェント向けの高速な判定専用モデルの１つとして、Strands Deciderがあります。AWSでGPUを使ってモデルを動かそうとすると、選択肢がいくつもあります。…",
+      "summary": "生成AIの新着が37件。AWSのPhysical AI Production Designerに同梱されているプランナーU3とコード生成ツールを手元のMacで動かし、2台のKUKAロボットがブリキのおもちゃを溶接する計画を立てました。…",
       "articles": [
         {
-          "title": "Strands DeciderをAWS4環境（SageMaker / Lambda / EKS / AgentCore）で動かして、速度と料金を比べてみた",
-          "link": "https://qiita.com/ys-yoshida/items/0d22aa3f7af9a82ffcfb",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-24T19:12:46",
-          "excerpt": "はじめに エージェント向けの高速な判定専用モデルの１つとして、Strands Deciderがあります。AWSでGPUを使ってモデルを動かそうとすると、選択肢がいくつもあります。…"
-        },
-        {
-          "title": "エージェントファーストの新しいAWS Amplify とはなんなのか？実際にデプロイしてみた",
-          "link": "https://zenn.dev/aws_japan/articles/acf886142cbc9b",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-24T15:00:07",
-          "excerpt": "本記事は「re:Invent アップデート紹介 & やってみた祭り」の参加記事です。期間中に公開した記事は、Zenn のトピック #2026awsjpreinvent からご覧いただけます。…"
-        },
-        {
-          "title": "Popular to-do app Things now works with ChatGPT and Claude",
-          "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-          "source": "TechCrunch（英語）",
-          "published": "2026-12-24T15:00:00",
-          "excerpt": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things…"
-        },
-        {
-          "title": "[レポート] Best of AWS re:Invent - Amazon Neptune と AWS Context のオントロジーで説明可能なエージェントを作る #AWSreInvent",
-          "link": "https://dev.classmethod.jp/articles/20261219-aws-reinvent-2026-dat449/",
+          "title": "フィジカルAIでサンタのおもちゃ工場 〜Kiroの代わりにClaude Codeを置き、Production Designerのプランナーとコード生成を手元で動かした〜",
+          "link": "https://dev.classmethod.jp/articles/santa-toy-factory-physical-ai-production-designer/",
           "source": "DevelopersIO",
-          "published": "2026-12-24T14:57:29",
-          "excerpt": "AWS ContextとAmazon Neptuneのオントロジーで、AIエージェントの正確性・一貫性・説明可能性を高める方法を、AWS re:Invent 2026のセッションから解説します。…"
+          "published": "2026-12-25T00:08:02",
+          "excerpt": "AWSのPhysical AI Production Designerに同梱されているプランナーU3とコード生成ツールを手元のMacで動かし、2台のKUKAロボットがブリキのおもちゃを溶接する計画を立てました。…"
+        },
+        {
+          "title": "Claude Codeの残り使用率、毎回確認するのがつらくて体力ゲージを作った",
+          "link": "https://qiita.com/AyaKunisawa/items/3ebd887d676d101220ff",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-25T00:03:37",
+          "excerpt": "はじめに よいClaude Codeライフを送れていますか？…"
+        },
+        {
+          "title": "Strands Box の紹介: Dogwood を活用した AI エージェント向けサンドボックス",
+          "link": "https://aws.amazon.com/jp/blogs/news/introducing-strands-box-ai-agent-sandboxes-powered-by-dogwood/",
+          "source": "AWS 公式ブログ（日本語）",
+          "published": "2026-12-24T23:09:19",
+          "excerpt": "AI エージェントの自律性を活かしながら、危険なコマンドの実行や認証情報への意図しないアクセスをどう防ぐか。本記事では、AWS がデベロッパープレビューとしてリリースしたオープンソースのサンドボックス Strands Box を紹介します。…"
+        },
+        {
+          "title": "Dogwood Local Engine の紹介: 時系列条件に基づくエージェントアクションのガバナンス",
+          "link": "https://aws.amazon.com/jp/blogs/news/introducing-the-dogwood-local-engine-temporal-governance-for-agent-actions/",
+          "source": "AWS 公式ブログ（日本語）",
+          "published": "2026-12-24T23:08:05",
+          "excerpt": "Dogwood Local Engine は、AI エージェントのツール呼び出しを、過去のアクションの結果や順序、タイミングといった時系列条件に基づいて許可または拒否するオープンソースのエンジンです。…"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が17件。はじめに エージェント向けの高速な判定専用モデルの１つとして、Strands Deciderがあります。AWSでGPUを使ってモデルを動かそうとすると、選択肢がいくつもあります。…",
+      "summary": "クラウドの新着が13件。はじめに 異なるAWSアカウントにあるVPC同士を、CloudFormationでピアリング接続したい要件があった。その際、IAMまわりの権限で見落としていた部分があったため、備忘録として残しておく。…",
       "articles": [
+        {
+          "title": "【VPCピアリング】異なるアカウント間でVPC同士を接続する際に気を付けたいポイント",
+          "link": "https://qiita.com/tadanotsubuyaki/items/11f02ae7a6487e3832e6",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-24T23:42:16",
+          "excerpt": "はじめに 異なるAWSアカウントにあるVPC同士を、CloudFormationでピアリング接続したい要件があった。その際、IAMまわりの権限で見落としていた部分があったため、備忘録として残しておく。…"
+        },
         {
           "title": "Strands DeciderをAWS4環境（SageMaker / Lambda / EKS / AgentCore）で動かして、速度と料金を比べてみた",
           "link": "https://qiita.com/ys-yoshida/items/0d22aa3f7af9a82ffcfb",
@@ -64,21 +71,28 @@
           "source": "Hacker News（英語）",
           "published": "2026-12-24T17:05:01",
           "excerpt": "Article URL: https://nsarchive.gwu.…"
-        },
-        {
-          "title": "EC2 を Systems Manager で管理する手順(DHMC / Host Management)",
-          "link": "https://qiita.com/leomarokun/items/33b05957ef92329d80c6",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-24T16:52:06",
-          "excerpt": "この記事について EC2 を AWS Systems Manager(SSM) で管理する 2 つの設定、DHMC(デフォルトのホスト管理設定)と Host Management の手順です。…"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が20件。AWSを使うならセキュリティを考えないといけないのは分かっていても、何から手をつければいいのか迷います。私はまず「何を守りたいのか」と「守れなかったときにどうなるのか」から考えるのがいいと思っています。…",
+      "summary": "セキュリティの新着が15件。PC専門店「ドスパラ」を運営するサードウエーブは、自社システムへの不正アクセスによって、2000年6月16日～2026年12月19日の期間に登録や利用があった顧客727万5328人分の情報が漏えいした可能性を発表した。",
       "articles": [
+        {
+          "title": "「ドスパラ」運営元に不正アクセス、2000年6月から過去26年分、727万人超の情報漏えいか",
+          "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news052.html",
+          "source": "@IT",
+          "published": "2026-12-24T22:45:00",
+          "excerpt": "PC専門店「ドスパラ」を運営するサードウエーブは、自社システムへの不正アクセスによって、2000年6月16日～2026年12月19日の期間に登録や利用があった顧客727万5328人分の情報が漏えいした可能性を発表した。"
+        },
+        {
+          "title": "1リクエストでアプリ停止の恐れ　Node.js 26脆弱性、更新後も再起動しないと残る　Microsoftが注意喚起",
+          "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news037.html",
+          "source": "ITmedia エンタープライズ",
+          "published": "2026-12-24T22:00:00",
+          "excerpt": "「Node.js 26」の脆弱性は、1回のリクエストでアプリケーションをクラッシュさせる恐れがある。Microsoftが当面の脅威をサービス拒否攻撃とみるのはなぜか。すぐに更新できない場合はどう対処すべきか。"
+        },
         {
           "title": "AWSのセキュリティは何を守りたいかから考える",
           "link": "https://zenn.dev/philosophum/articles/190882111880a0",
@@ -92,28 +106,21 @@
           "source": "DevelopersIO",
           "published": "2026-12-24T14:35:23",
           "excerpt": "今回は、GuardDuty Tester で擬似的に発生させた IAM の検出結果を、Amazon Detective を使ってトリアージからスコープの特定まで調査してみたので、その過程を紹介します。…"
-        },
-        {
-          "title": "マルチアカウント環境のAWS WAFをFirewall Managerで一元管理し、TerraformでIaC化してみた",
-          "link": "https://qiita.com/shrimpfield/items/beb517f0570d3c817591",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-24T13:14:57",
-          "excerpt": "テナントや環境ごとにAWSアカウントを分けていると、各アカウントのAWS WAFの管理が課題になるかと思います。…"
-        },
-        {
-          "title": "そのフリーWi-Fi接続大丈夫？〜ViteのCVE-2026-140097を踏まえて〜 | OPTIMINDテックブログのフィード",
-          "link": "https://zenn.dev/optimind/articles/free-wifi-dev-server-exposure",
-          "source": "企業テックブログまとめ",
-          "published": "2026-12-24T10:22:14",
-          "excerpt": "今アドベントカレンダーやってます。この記事は番外編です。この記事は多大にAIの力を借りて書いています。社用PCの場合は、フリーWi-Fiの利用やアプリのインストールについて、まず自社の規定を確認してください。…"
         }
       ]
     },
     {
       "id": "data",
       "label": "データ分析",
-      "summary": "データ分析の新着が5件。株式会社Bocek では、自社サービス「Taskhub」をマイクロサービス構成で運用しています。各サービスのログは Amazon OpenSearch Service に転送して一箇所に集約し、エラー調査などに役立てています。…",
+      "summary": "データ分析の新着が5件。はじめに Amazon MSK（Amazon Managed Streaming for Apache Kafka）は、オープンソースのApache KafkaをAWSが運用するマネージドサービスです。…",
       "articles": [
+        {
+          "title": "Amazon MSK入門：マネージドKafkaの仕組みとKinesis・SQSとの使い分け",
+          "link": "https://qiita.com/IT-love-pug/items/0744719df72f206612cf",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-24T23:20:35",
+          "excerpt": "はじめに Amazon MSK（Amazon Managed Streaming for Apache Kafka）は、オープンソースのApache KafkaをAWSが運用するマネージドサービスです。…"
+        },
         {
           "title": "OpenSearch Serverless NextGen の時系列コレクションをログ基盤として検証してみた",
           "link": "https://zenn.dev/bocek/articles/871c2790d3512e",
@@ -134,21 +141,28 @@
           "source": "Ars Technica（英語）",
           "published": "2026-12-24T12:00:10",
           "excerpt": "We're still waiting on 14 of the 20 things we thought might happen in 2026."
-        },
-        {
-          "title": "Amazon Redshift のメタデータ検出機能を発表: AWS Context で AI エージェントによるデータの検索とクエリを支援",
-          "link": "https://aws.amazon.com/jp/blogs/news/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/",
-          "source": "AWS 公式ブログ（日本語）",
-          "published": "2026-12-24T02:22:25",
-          "excerpt": "Amazon Redshift で自動検出を有効にすると、メタデータが AWS Glue Data Catalog に自動で発行されるようになりました。…"
         }
       ]
     },
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が9件。本記事は「re:Invent アップデート紹介 & やってみた祭り」の参加記事です。期間中に公開した記事は、Zenn のトピック #2026awsjpreinvent からご覧いただけます。…",
+      "summary": "開発ツールの新着が7件。GitHubがIssueの新タイムラインを既定で有効化、下書きステータスも追加",
       "articles": [
+        {
+          "title": "GitHubがIssueの新タイムラインを既定で有効化、下書きステータスも追加",
+          "link": "https://codezine.jp/article/detail/30792",
+          "source": "CodeZine",
+          "published": "2026-12-25T00:00:00",
+          "excerpt": "GitHubがIssueの新タイムラインを既定で有効化、下書きステータスも追加"
+        },
+        {
+          "title": "A full 0-click AirDrop chain from a TLS bug",
+          "link": "https://calif.io/research/airdrop",
+          "source": "Hacker News（英語）",
+          "published": "2026-12-24T21:42:31",
+          "excerpt": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?…"
+        },
         {
           "title": "エージェントファーストの新しいAWS Amplify とはなんなのか？実際にデプロイしてみた",
           "link": "https://zenn.dev/aws_japan/articles/acf886142cbc9b",
@@ -162,52 +176,38 @@
           "source": "Qiita AWSタグ",
           "published": "2026-12-24T13:14:57",
           "excerpt": "テナントや環境ごとにAWSアカウントを分けていると、各アカウントのAWS WAFの管理が課題になるかと思います。…"
-        },
-        {
-          "title": "【第21回】【AWS】5アカウントのマルチアカウント設計：何を奪われたら、何が残るか（Terraform / SCP / OIDC）",
-          "link": "https://qiita.com/LouisAndreN/items/c7b7e7ec769c32ba6cca",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-24T12:56:22",
-          "excerpt": "📋 シリーズ全体の構成と目次： 第4部 — プラットフォームとしての運用 第18回: 動いている本番機をAnsibleで採用する 第19回: 署名付きタグによるPull型GitOps（公開予定） 第20回: ディスクが死んだ前提での再構築（…"
-        },
-        {
-          "title": "AWS の推奨アラームを Terraform で入れる：公式の値の読み方と、つまずきやすい4つの点（EC2・RDS・Lambda）",
-          "link": "https://qiita.com/Tsumiki-Labs/items/3f61ec0598d49ebedc77",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-24T04:53:29",
-          "excerpt": "CloudWatch のドキュメントには、AWS が「このメトリクスには、この値でアラームを付けておくとよい」とまとめた 推奨アラーム のページがあります。…"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "source": "Ars Technica（英語）",
-      "published": "2026-12-24T18:44:38",
-      "excerpt": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs"
+      "title": "自作の駄目コード、AIに「1から作らせる」べきか「引き継がせる」べきか | 豆蔵デベロッパーサイト",
+      "link": "https://developer.mamezou-tech.com/blogs/2026/12/25/takeover-vs-rewrite-with-ai-agent/",
+      "source": "企業テックブログまとめ",
+      "published": "2026-12-25T00:00:00",
+      "excerpt": "これは豆蔵デベロッパーサイトアドベントカレンダー2026第25日目の記事です。はじめに#趣味で書いたまま放置しているコードはありませんか？私には、3年前の学生時代に作っていた強化学習用のプログラムがあります。…"
     },
     {
-      "title": "An Ode to Header Files",
-      "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-      "source": "Hacker News（英語）",
-      "published": "2026-12-24T18:33:57",
-      "excerpt": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.…"
+      "title": "開発者が見た「GodotCon Tokyo」、ゲーム機対応の無償化とAI時代のOSSエンジン",
+      "link": "https://codezine.jp/article/detail/30691",
+      "source": "CodeZine",
+      "published": "2026-12-25T00:00:00",
+      "excerpt": "2026年12月4日、ゲームエンジン「Godot Engine」の開発者やクリエイターが集う国際イベント「GodotCon Tokyo」が東京・田町で開催されました。…"
     },
     {
-      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
-      "link": "https://github.com/margelo/nitro-ui",
-      "source": "Hacker News（英語）",
-      "published": "2026-12-24T18:29:22",
-      "excerpt": "Article URL: https://github.com/margelo/nitro-ui Comments URL: https://news.ycombinator.com/item?…"
+      "title": "SQSのDLQからメッセージを戻してみた",
+      "link": "https://qiita.com/ak2ie/items/c3b308492287279aab65",
+      "source": "Qiita AWSタグ",
+      "published": "2026-12-24T23:50:52",
+      "excerpt": "この記事は個人的AWSサーバーレス入門の25日目の記事です。SQSでは、設定した受信回数の上限を超えるとメッセージは処理に失敗したとみなされ、DLQに移動されます。本記事では、DLQからメッセージを戻す方法を確認してみます。…"
     },
     {
-      "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
-      "link": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
-      "source": "The Register（英語）",
-      "published": "2026-12-24T18:28:16",
-      "excerpt": "Oh, you thought this was good news for memory pricing?Check back in three to five years…"
+      "title": "“ギガ売買”できる「メルカリモバイル」終了　わずか2年4カ月と短命に終わる",
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004395/",
+      "source": "ITmedia NEWS",
+      "published": "2026-12-24T23:46:26",
+      "excerpt": "余ったデータ容量（ギガ）を、ユーザー同士でメルカリを通じて1GB単位で売買できる機能を武器に2025年3月に始めたが、わずか2年4カ月での終了となる。"
     }
   ]
 }
