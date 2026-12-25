@@ -1,49 +1,63 @@
 {
-  "generated_at": "2026-12-25T00:27:09",
+  "generated_at": "2026-12-25T06:39:22",
   "window_hours": 24,
-  "total": 155,
+  "total": 159,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が37件。AWSのPhysical AI Production Designerに同梱されているプランナーU3とコード生成ツールを手元のMacで動かし、2台のKUKAロボットがブリキのおもちゃを溶接する計画を立てました。…",
+      "summary": "生成AIの新着が39件。こんにちは！ファンリード DXP事業部AWSグループのMartimです！2026年12月21日、Claude Sonnet 5.6 と Claude Opus 5.6 がAWSで使えるようになりました！…",
       "articles": [
         {
-          "title": "フィジカルAIでサンタのおもちゃ工場 〜Kiroの代わりにClaude Codeを置き、Production Designerのプランナーとコード生成を手元で動かした〜",
-          "link": "https://dev.classmethod.jp/articles/santa-toy-factory-physical-ai-production-designer/",
-          "source": "DevelopersIO",
-          "published": "2026-12-25T00:08:02",
-          "excerpt": "AWSのPhysical AI Production Designerに同梱されているプランナーU3とコード生成ツールを手元のMacで動かし、2台のKUKAロボットがブリキのおもちゃを溶接する計画を立てました。…"
-        },
-        {
-          "title": "Claude Codeの残り使用率、毎回確認するのがつらくて体力ゲージを作った",
-          "link": "https://qiita.com/AyaKunisawa/items/3ebd887d676d101220ff",
+          "title": "Claude Sonnet 5.6とOpus 5.6がAWSに登場！東京から使う前に確認したいこと",
+          "link": "https://qiita.com/Martim500/items/3088cc60ce100e2018d4",
           "source": "Qiita AWSタグ",
-          "published": "2026-12-25T00:03:37",
-          "excerpt": "はじめに よいClaude Codeライフを送れていますか？…"
+          "published": "2026-12-25T06:14:44",
+          "excerpt": "こんにちは！ファンリード DXP事業部AWSグループのMartimです！2026年12月21日、Claude Sonnet 5.6 と Claude Opus 5.6 がAWSで使えるようになりました！…"
         },
         {
-          "title": "Strands Box の紹介: Dogwood を活用した AI エージェント向けサンドボックス",
-          "link": "https://aws.amazon.com/jp/blogs/news/introducing-strands-box-ai-agent-sandboxes-powered-by-dogwood/",
-          "source": "AWS 公式ブログ（日本語）",
-          "published": "2026-12-24T23:09:19",
-          "excerpt": "AI エージェントの自律性を活かしながら、危険なコマンドの実行や認証情報への意図しないアクセスをどう防ぐか。本記事では、AWS がデベロッパープレビューとしてリリースしたオープンソースのサンドボックス Strands Box を紹介します。…"
+          "title": "エージェントの変更をリリース前に採点！CloudWatch Omniのexperiments・agent cost・SLOを整理",
+          "link": "https://qiita.com/Martim500/items/b9d39136960861a72dd9",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-25T06:14:43",
+          "excerpt": "こんにちは！ファンリード DXP事業部AWSグループのMartimです！今回は、Amazon CloudWatch Omniに加わったAIエージェント向けの新機能を、公開情報をもとに整理して共有していきます！…"
         },
         {
-          "title": "Dogwood Local Engine の紹介: 時系列条件に基づくエージェントアクションのガバナンス",
-          "link": "https://aws.amazon.com/jp/blogs/news/introducing-the-dogwood-local-engine-temporal-governance-for-agent-actions/",
+          "title": "AWS Contextが一般提供開始！Claude CodeやKiroから社内データの「つながり」を引く新サービス",
+          "link": "https://qiita.com/Martim500/items/90489843c8ede8d2d681",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-25T06:14:30",
+          "excerpt": "こんにちは！ファンリード DXP事業部AWSグループのMartimです！2026年12月1日、AWSはAWS Contextの一般提供（GA）開始を発表しました。…"
+        },
+        {
+          "title": "Kiro と Amazon Bedrock AgentCore で Amazon Aurora DSQL へのデータベース移行を加速する",
+          "link": "https://aws.amazon.com/jp/blogs/news/accelerate-database-migration-to-amazon-aurora-dsql-with-kiro-and-amazon-bedrock-agentcore/",
           "source": "AWS 公式ブログ（日本語）",
-          "published": "2026-12-24T23:08:05",
-          "excerpt": "Dogwood Local Engine は、AI エージェントのツール呼び出しを、過去のアクションの結果や順序、タイミングといった時系列条件に基づいて許可または拒否するオープンソースのエンジンです。…"
+          "published": "2026-12-25T04:30:58",
+          "excerpt": "Amazon Aurora DSQL は、あらゆる規模で最高レベルの可用性とパフォーマンスを実現するように設計された、サーバーレスの分散 SQL データベースです。…"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が13件。はじめに 異なるAWSアカウントにあるVPC同士を、CloudFormationでピアリング接続したい要件があった。その際、IAMまわりの権限で見落としていた部分があったため、備忘録として残しておく。…",
+      "summary": "クラウドの新着が13件。Amazon Aurora DSQL は、あらゆる規模で最高レベルの可用性とパフォーマンスを実現するように設計された、サーバーレスの分散 SQL データベースです。…",
       "articles": [
+        {
+          "title": "Kiro と Amazon Bedrock AgentCore で Amazon Aurora DSQL へのデータベース移行を加速する",
+          "link": "https://aws.amazon.com/jp/blogs/news/accelerate-database-migration-to-amazon-aurora-dsql-with-kiro-and-amazon-bedrock-agentcore/",
+          "source": "AWS 公式ブログ（日本語）",
+          "published": "2026-12-25T04:30:58",
+          "excerpt": "Amazon Aurora DSQL は、あらゆる規模で最高レベルの可用性とパフォーマンスを実現するように設計された、サーバーレスの分散 SQL データベースです。…"
+        },
+        {
+          "title": "Amazon ECS、AWSマネジメントコンソールでクイック検索を提供開始",
+          "link": "https://codezine.jp/article/detail/30780",
+          "source": "CodeZine",
+          "published": "2026-12-25T04:00:00",
+          "excerpt": "Amazon ECS、AWSマネジメントコンソールでクイック検索を提供開始"
+        },
         {
           "title": "【VPCピアリング】異なるアカウント間でVPC同士を接続する際に気を付けたいポイント",
           "link": "https://qiita.com/tadanotsubuyaki/items/11f02ae7a6487e3832e6",
@@ -52,68 +66,68 @@
           "excerpt": "はじめに 異なるAWSアカウントにあるVPC同士を、CloudFormationでピアリング接続したい要件があった。その際、IAMまわりの権限で見落としていた部分があったため、備忘録として残しておく。…"
         },
         {
-          "title": "Strands DeciderをAWS4環境（SageMaker / Lambda / EKS / AgentCore）で動かして、速度と料金を比べてみた",
-          "link": "https://qiita.com/ys-yoshida/items/0d22aa3f7af9a82ffcfb",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-24T19:12:46",
-          "excerpt": "はじめに エージェント向けの高速な判定専用モデルの１つとして、Strands Deciderがあります。AWSでGPUを使ってモデルを動かそうとすると、選択肢がいくつもあります。…"
-        },
-        {
-          "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
-          "source": "AWS What's New（英語）",
-          "published": "2026-12-24T18:09:00",
-          "excerpt": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (London) Region.…"
-        },
-        {
-          "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-          "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-          "source": "Hacker News（英語）",
-          "published": "2026-12-24T17:05:01",
-          "excerpt": "Article URL: https://nsarchive.gwu.…"
+          "title": "署名付き URL ではなく署名付き Cookie で、S3 に置いた会社ごとのファイルを他の会社から見えないようにした",
+          "link": "https://zenn.dev/hatsu/articles/cloudfront-signed-cookie-for-uploads",
+          "source": "Zenn AWSトピック",
+          "published": "2026-12-24T22:00:05",
+          "excerpt": "S3 に置いたファイルを「同じ会社の人」だけが読めるようにしたい。これを実現するために、どういう構成にして、どの技術を使うかで悩みました。この記事では、悩んだポイントと、最終的に組んだ構成を書いていきます。…"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が15件。PC専門店「ドスパラ」を運営するサードウエーブは、自社システムへの不正アクセスによって、2000年6月16日～2026年12月19日の期間に登録や利用があった顧客727万5328人分の情報が漏えいした可能性を発表した。",
+      "summary": "セキュリティの新着が13件。こんにちは！ファンリード DXP事業部AWSグループのMartimです！今回は、AWS WAF の IP レピュテーションのアップデートを共有していきます！攻撃用の AI フレームワークに関連する IP への対応です。…",
       "articles": [
         {
-          "title": "「ドスパラ」運営元に不正アクセス、2000年6月から過去26年分、727万人超の情報漏えいか",
-          "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news052.html",
-          "source": "@IT",
-          "published": "2026-12-24T22:45:00",
-          "excerpt": "PC専門店「ドスパラ」を運営するサードウエーブは、自社システムへの不正アクセスによって、2000年6月16日～2026年12月19日の期間に登録や利用があった顧客727万5328人分の情報が漏えいした可能性を発表した。"
+          "title": "AWS WAFがAI攻撃フレームワーク関連のIPをブロック対象に！IPレピュテーション更新を整理",
+          "link": "https://qiita.com/Martim500/items/d5b468cb5db0a87d8128",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-25T06:14:32",
+          "excerpt": "こんにちは！ファンリード DXP事業部AWSグループのMartimです！今回は、AWS WAF の IP レピュテーションのアップデートを共有していきます！攻撃用の AI フレームワークに関連する IP への対応です。…"
         },
         {
-          "title": "1リクエストでアプリ停止の恐れ　Node.js 26脆弱性、更新後も再起動しないと残る　Microsoftが注意喚起",
-          "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news037.html",
-          "source": "ITmedia エンタープライズ",
-          "published": "2026-12-24T22:00:00",
-          "excerpt": "「Node.js 26」の脆弱性は、1回のリクエストでアプリケーションをクラッシュさせる恐れがある。Microsoftが当面の脅威をサービス拒否攻撃とみるのはなぜか。すぐに更新できない場合はどう対処すべきか。"
+          "title": "マイナポータル 不正アクセス 約30万人分の個人情報漏えいか | NHKニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261225de97443",
+          "source": "はてなブックマーク（テクノロジー）",
+          "published": "2026-12-25T04:41:36",
+          "excerpt": "古川デジタル大臣は、オンライン上で行政手続きができる「マイナポータル」のシステムに不正なアクセスがあった影響で、マイナンバーを含むおよそ30万人分の個人情報が漏えいした可能性があると明らかにしました。…"
         },
         {
-          "title": "AWSのセキュリティは何を守りたいかから考える",
-          "link": "https://zenn.dev/philosophum/articles/190882111880a0",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-24T15:31:45",
-          "excerpt": "AWSを使うならセキュリティを考えないといけないのは分かっていても、何から手をつければいいのか迷います。私はまず「何を守りたいのか」と「守れなかったときにどうなるのか」から考えるのがいいと思っています。…"
+          "title": "セカスト通販、クレカ情報5.4万件漏えい　全ケタ＋セキュリティコードも　ログに6カ月間記録「適切でなかった」",
+          "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004406/",
+          "source": "ITmedia NEWS",
+          "published": "2026-12-25T03:49:11",
+          "excerpt": "漏えいした情報には、クレジットカード番号（全ケタ）、カード名義、有効期限、セキュリティコードが含まれている。同社はクレカ再発行費用を負担する他、見舞金も用意する予定だ。"
         },
         {
-          "title": "GuardDuty Tester で発生させた IAM の検出結果を、Amazon Detective で調査してみた",
-          "link": "https://dev.classmethod.jp/articles/myan-aws-detective-iam-guardduty-tester-20261224/",
-          "source": "DevelopersIO",
-          "published": "2026-12-24T14:35:23",
-          "excerpt": "今回は、GuardDuty Tester で擬似的に発生させた IAM の検出結果を、Amazon Detective を使ってトリアージからスコープの特定まで調査してみたので、その過程を紹介します。…"
+          "title": "ゼロ層データセキュリティインシデント",
+          "link": "https://status.zerotier.com/posts/details/PEAUZTB",
+          "source": "Hacker News（英語）",
+          "published": "2026-12-25T02:49:27",
+          "excerpt": "記事の URL: https://status.zerotier.com/posts/details/PEAUZTB コメント URL: https://news.ycombinator.com/item?…"
         }
       ]
     },
     {
       "id": "data",
       "label": "データ分析",
-      "summary": "データ分析の新着が5件。はじめに Amazon MSK（Amazon Managed Streaming for Apache Kafka）は、オープンソースのApache KafkaをAWSが運用するマネージドサービスです。…",
+      "summary": "データ分析の新着が6件。こんにちは、駅メモ！チームエンジニアの id:mp0liiu です。駅メモ！のバックエンドでは Perl を利用しており、コードの整形ため perltidy というフォーマッタを導入しています。…",
       "articles": [
+        {
+          "title": "perltidy で思うようにフォーマットできないコードをフォーマットする | Mobile Factory Tech Blog",
+          "link": "https://tech.mobilefactory.jp/entry/2026/12/25/150000",
+          "source": "企業テックブログまとめ",
+          "published": "2026-12-25T06:00:00",
+          "excerpt": "こんにちは、駅メモ！チームエンジニアの id:mp0liiu です。駅メモ！のバックエンドでは Perl を利用しており、コードの整形ため perltidy というフォーマッタを導入しています。…"
+        },
+        {
+          "title": "Ubuntu 27.04（tenacious）の開発：Snapshot 2とGCC16/glibc 2.45トランジションと『robigus』，“Ubuntu Core Manager”のコンセプトイメージ",
+          "link": "https://gihyo.jp/admin/clip/01/ubuntu-topics/202612/25?utm_source=feed",
+          "source": "gihyo.jp 開発",
+          "published": "2026-12-25T01:01:28",
+          "excerpt": "tenaciousのSnapshot 2がリリースされました。…"
+        },
         {
           "title": "Amazon MSK入門：マネージドKafkaの仕組みとKinesis・SQSとの使い分け",
           "link": "https://qiita.com/IT-love-pug/items/0744719df72f206612cf",
@@ -127,28 +141,21 @@
           "source": "Zenn AWSトピック",
           "published": "2026-12-24T16:27:21",
           "excerpt": "株式会社Bocek では、自社サービス「Taskhub」をマイクロサービス構成で運用しています。各サービスのログは Amazon OpenSearch Service に転送して一箇所に集約し、エラー調査などに役立てています。…"
-        },
-        {
-          "title": "SnowflakeのカタログをAWS Glueに連携する",
-          "link": "https://qiita.com/coco_co/items/9e750a68a4d96365836f",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-24T15:42:44",
-          "excerpt": "本記事はBeeX Advent Calendar 2026の25日目の記事です。メリークリスマス。はじめに 皆さんはSnowflakeにあるテーブルの情報を、AWS側からも見られるようにしたいと思ったことはありませんか？…"
-        },
-        {
-          "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-          "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-          "source": "Ars Technica（英語）",
-          "published": "2026-12-24T12:00:10",
-          "excerpt": "We're still waiting on 14 of the 20 things we thought might happen in 2026."
         }
       ]
     },
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が7件。GitHubがIssueの新タイムラインを既定で有効化、下書きステータスも追加",
+      "summary": "開発ツールの新着が6件。Amazonは最近、セッション、ツール、タスクに跨って複数のKiroコーディングエージェントを実行するためのオープンソースシステム、Kiro Crewを発表した。…",
       "articles": [
+        {
+          "title": "AWSがKiro Crewをオープンソース化、非同期コーディングエージェント用",
+          "link": "https://www.infoq.com/jp/news/2026/12/kiro-crew-coding-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ（日本語）",
+          "published": "2026-12-25T03:30:00",
+          "excerpt": "Amazonは最近、セッション、ツール、タスクに跨って複数のKiroコーディングエージェントを実行するためのオープンソースシステム、Kiro Crewを発表した。…"
+        },
         {
           "title": "GitHubがIssueの新タイムラインを既定で有効化、下書きステータスも追加",
           "link": "https://codezine.jp/article/detail/30792",
@@ -157,11 +164,11 @@
           "excerpt": "GitHubがIssueの新タイムラインを既定で有効化、下書きステータスも追加"
         },
         {
-          "title": "A full 0-click AirDrop chain from a TLS bug",
+          "title": "TLS バグによる完全な 0 クリック AirDrop チェーン",
           "link": "https://calif.io/research/airdrop",
           "source": "Hacker News（英語）",
           "published": "2026-12-24T21:42:31",
-          "excerpt": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?…"
+          "excerpt": "記事の URL: https://calif.io/research/airdrop コメント URL: https://news.ycombinator.com/item?id=51043148 ポイント: 84 コメント数: 17"
         },
         {
           "title": "エージェントファーストの新しいAWS Amplify とはなんなのか？実際にデプロイしてみた",
@@ -169,45 +176,38 @@
           "source": "Zenn AWSトピック",
           "published": "2026-12-24T15:00:07",
           "excerpt": "本記事は「re:Invent アップデート紹介 & やってみた祭り」の参加記事です。期間中に公開した記事は、Zenn のトピック #2026awsjpreinvent からご覧いただけます。…"
-        },
-        {
-          "title": "マルチアカウント環境のAWS WAFをFirewall Managerで一元管理し、TerraformでIaC化してみた",
-          "link": "https://qiita.com/shrimpfield/items/beb517f0570d3c817591",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-24T13:14:57",
-          "excerpt": "テナントや環境ごとにAWSアカウントを分けていると、各アカウントのAWS WAFの管理が課題になるかと思います。…"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "自作の駄目コード、AIに「1から作らせる」べきか「引き継がせる」べきか | 豆蔵デベロッパーサイト",
-      "link": "https://developer.mamezou-tech.com/blogs/2026/12/25/takeover-vs-rewrite-with-ai-agent/",
+      "title": "すべての人の AI 活用を推進する「AI for Everyone ワークショップ」を開催しました",
+      "link": "https://aws.amazon.com/jp/blogs/news/ai-for-everyone-workshop-2026-09/",
+      "source": "AWS 公式ブログ（日本語）",
+      "published": "2026-12-25T06:25:21",
+      "excerpt": "みなさん、こんにちは。AWS ソリューションアーキテクトの山澤です。今年、すべての職種の方を対象に、AI コ […]…"
+    },
+    {
+      "title": "初めての顧客案件からの学びと課題のまとめ",
+      "link": "https://dev.classmethod.jp/articles/usagi_1stjob/",
+      "source": "DevelopersIO",
+      "published": "2026-12-25T06:07:04",
+      "excerpt": "初めての社外案件で2ヶ月間、工場向けアプリのデザインに携わりました。短期プロジェクトの中で学んだ、現場での聞き取りの大切さ、チーム内コミュニケーション、既存資産の扱い方などについてふりかえります。"
+    },
+    {
+      "title": "【協賛レポート・後編】Designship 2026｜なぜ今、デザインに投資するのか。AI時代のデザイナーの役割とデザインシステムの再設計 | GMO Developers",
+      "link": "https://developers.gmo.jp/technology/90405/",
       "source": "企業テックブログまとめ",
-      "published": "2026-12-25T00:00:00",
-      "excerpt": "これは豆蔵デベロッパーサイトアドベントカレンダー2026第25日目の記事です。はじめに#趣味で書いたまま放置しているコードはありませんか？私には、3年前の学生時代に作っていた強化学習用のプログラムがあります。…"
+      "published": "2026-12-25T06:00:52",
+      "excerpt": "イベント概要 開催日時：2026年10月10日（土）・11日（日）会場：東京ミッドタウン ホール＆カンファレンス対象者：デザイナー、デザイナーを目指す方、デザインに関心のある方参加方法：チケット購入（配信付きチケットあり […]"
     },
     {
-      "title": "開発者が見た「GodotCon Tokyo」、ゲーム機対応の無償化とAI時代のOSSエンジン",
-      "link": "https://codezine.jp/article/detail/30691",
-      "source": "CodeZine",
-      "published": "2026-12-25T00:00:00",
-      "excerpt": "2026年12月4日、ゲームエンジン「Godot Engine」の開発者やクリエイターが集う国際イベント「GodotCon Tokyo」が東京・田町で開催されました。…"
-    },
-    {
-      "title": "SQSのDLQからメッセージを戻してみた",
-      "link": "https://qiita.com/ak2ie/items/c3b308492287279aab65",
-      "source": "Qiita AWSタグ",
-      "published": "2026-12-24T23:50:52",
-      "excerpt": "この記事は個人的AWSサーバーレス入門の25日目の記事です。SQSでは、設定した受信回数の上限を超えるとメッセージは処理に失敗したとみなされ、DLQに移動されます。本記事では、DLQからメッセージを戻す方法を確認してみます。…"
-    },
-    {
-      "title": "“ギガ売買”できる「メルカリモバイル」終了　わずか2年4カ月と短命に終わる",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004395/",
-      "source": "ITmedia NEWS",
-      "published": "2026-12-24T23:46:26",
-      "excerpt": "余ったデータ容量（ギガ）を、ユーザー同士でメルカリを通じて1GB単位で売買できる機能を武器に2025年3月に始めたが、わずか2年4カ月での終了となる。"
+      "title": "テックブログのこれからを考えている話 | エキサイト TechBlog.",
+      "link": "https://tech.excite.co.jp/entry/2026/12/25/145554",
+      "source": "企業テックブログまとめ",
+      "published": "2026-12-25T05:55:54",
+      "excerpt": "この記事は、Excite Holdings Advent Calendar 2026 の最終日の記事です。qiita.com こんにちは、SaaS事業部デザイナーの鍜治本です。…"
     }
   ]
 }
