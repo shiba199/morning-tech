@@ -1,14 +1,28 @@
 {
-  "generated_at": "2026-12-27T13:45:04",
+  "generated_at": "2026-12-27T18:38:17",
   "window_hours": 24,
-  "total": 86,
-  "topic_count": 4,
+  "total": 81,
+  "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が11件。はじめに 昨年に続いて、AWS re:Invent 2026に参加しました。昨年もスマートフォンを3台持っていったのですが、海外で自由に利用できる状態には程遠いものでした。今年も持参したスマートフォンは3台。台数は同じです。…",
+      "summary": "生成AIの新着が10件。AWS Cloud Questの「生成AIプラクティショナー」全10課題をプレイ！Amazon BedrockやAmazon SageMaker AI、Amazon Q Developerなどを実際に操作しました。…",
       "articles": [
+        {
+          "title": "AWS Cloud Questの生成AIプラクティショナー全10課題をやってみた! | Zenet Tech Blog",
+          "link": "https://media.zenet-web.co.jp/entry/2026/12/28/000000",
+          "source": "企業テックブログまとめ",
+          "published": "2026-12-27T15:00:00",
+          "excerpt": "AWS Cloud Questの「生成AIプラクティショナー」全10課題をプレイ！Amazon BedrockやAmazon SageMaker AI、Amazon Q Developerなどを実際に操作しました。…"
+        },
+        {
+          "title": "[新機能]Snowflake の Cortex Agents で agent router を使って質問を複数の Agent に振り分けてみた",
+          "link": "https://dev.classmethod.jp/articles/snowflake-cortex-agents-agent-router/",
+          "source": "DevelopersIO",
+          "published": "2026-12-27T14:08:05",
+          "excerpt": "Cortex Agents の新機能「agent router」がプレビューになったので、売上と問い合わせの複数の Agent を振り分けながら試してみました。"
+        },
         {
           "title": "re:Invent 2026 (2) ラスベガスでの過ごし方 with スマホ3台＆ChatGPT",
           "link": "https://qiita.com/taro-yamada/items/adf2473821211049b2eb",
@@ -22,28 +36,28 @@
           "source": "DevelopersIO",
           "published": "2026-12-27T10:35:41",
           "excerpt": "そもそもサブエージェントタスクに用途を設定できるようになっていた"
-        },
-        {
-          "title": "Anthropic、AIのAI開発を監督するため14日間の待機期間を設ける試験運用を実施",
-          "link": "https://codezine.jp/article/detail/30804",
-          "source": "CodeZine",
-          "published": "2026-12-27T08:00:00",
-          "excerpt": "Anthropic、AIのAI開発を監督するため14日間の待機期間を設ける試験運用を実施"
-        },
-        {
-          "title": "Kaggle Gemma 4 Developer Agentコンペ振り返り ー118th Place Solution | Fusic 技術ブログのフィード",
-          "link": "https://zenn.dev/fusic/articles/757690f471f311",
-          "source": "企業テックブログまとめ",
-          "published": "2026-12-27T07:25:39",
-          "excerpt": "Fusicのレオナです。今回はKaggleの「Google - The Gemma 4 Developer Agent Competition」に参加しました。最終結果は7,139チーム中118位、スコア0.18で銀メダルでした。…"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が13件。以前、CloudWatch Logs に長期でログを置いておくと高くつくので、サブスクリプションフィルターから Firehose 経由で S3 に送り、Deep Archive に落として約85%コストを削減した話を書きました。…",
+      "summary": "クラウドの新着が11件。データストリーミング系のサービスは、資格勉強で名前と役割は覚えていても、実際にどうつながるのかが曖昧でした。そこで、小さな構成をコンソール中心で作ってみました。題材にしたのは、温度を測る機器が一定間隔で測定値を送り続ける場面です。…",
       "articles": [
+        {
+          "title": "Kinesis→Firehose→S3でJSONをParquet化してみた。Glueは変換していなかった",
+          "link": "https://zenn.dev/sf_tech_1026/articles/kinesis-firehose-s3",
+          "source": "Zenn AWSトピック",
+          "published": "2026-12-27T14:40:39",
+          "excerpt": "データストリーミング系のサービスは、資格勉強で名前と役割は覚えていても、実際にどうつながるのかが曖昧でした。そこで、小さな構成をコンソール中心で作ってみました。題材にしたのは、温度を測る機器が一定間隔で測定値を送り続ける場面です。…"
+        },
+        {
+          "title": "ALB検証の準備編:Route 53でドメインを取得して、ACMで証明書を発行してみた",
+          "link": "https://zenn.dev/tackkkk/articles/efbe57b19b8c35",
+          "source": "Zenn AWSトピック",
+          "published": "2026-12-27T14:25:21",
+          "excerpt": "今回は、次の記事で行うALBの後ろにEC2を置いて検証を行うための前段として、Route 53でドメインを取得し、AWS Certificate Manager(ACM、証明書を発行するサービス)でHTTPS用の証明書を発行しました。…"
+        },
         {
           "title": "CloudWatch Logs の集約機能で全社のログを1か所にまとめて S3 にアーカイブする",
           "link": "https://qiita.com/sassssan68/items/66c8ae6cb6f907a5fb3c",
@@ -57,27 +71,13 @@
           "source": "Qiita AWSタグ",
           "published": "2026-12-27T12:51:16",
           "excerpt": "Terraformで新しいリソースを作るとき、「既存のVPCの中に作りたい」「最新のAMIを使いたい」「今のAWSアカウントIDを知りたい」といった場面があります。こうした値をコードに直接書くと、環境が変わるたびに書き換えが必要になります。…"
-        },
-        {
-          "title": "AI時代を生きる私が知識をどこまで言語化できるのか把握してみる（VPC編）",
-          "link": "https://zenn.dev/nakawack/articles/385a66be21debf",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-27T11:46:02",
-          "excerpt": "タイトルの通りです。概念はわかっているつもりでも細部があやふやだった箇所を把握し、記録していこうと思います。このブログ自体は私自身が執筆していますが、把握の方法にはAIを使用しています。把握方法は下記です。…"
-        },
-        {
-          "title": "NW_JAWSのレポート記事「せーのVPC～！！」",
-          "link": "https://qiita.com/mitsuki-swimmer/items/41b671d159635da1086f",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-27T05:56:31",
-          "excerpt": "1.はじめに 11/14にアマゾンジャパンのオフィスで開催されたNW JAWS Daysの10周年記念イベントに参加してきたレポートをようやくまとめます。「遅くなってすいません！！！｝ 2.NW JAWS Daysって？…"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が5件。AWSを触っていると、何かと登場するIAM。「え、またIAMかよ……」 正直、そう思うことがよくあります（笑）。前回の記事では、Pythonを使ってWebサイトのHTTPステータスコードを確認するLambda関数を作成しました。…",
+      "summary": "セキュリティの新着が2件。AWSを触っていると、何かと登場するIAM。「え、またIAMかよ……」 正直、そう思うことがよくあります（笑）。前回の記事では、Pythonを使ってWebサイトのHTTPステータスコードを確認するLambda関数を作成しました。…",
       "articles": [
         {
           "title": "CloudWatchの勉強をするつもりが、またIAMの勉強になった話【AWS・Terraform】",
@@ -92,28 +92,35 @@
           "source": "Zenn AWSトピック",
           "published": "2026-12-27T00:00:06",
           "excerpt": "1 本目の記事で、AWS の基準（FSBP、AWS 基礎セキュリティのベストプラクティス）の 363 項目を、Security Hub CSPM を有効にせず、Claude Code と 1 つずつ点検する計画を書きました。…"
-        },
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "データ分析",
+      "summary": "データ分析の新着が1件。データストリーミング系のサービスは、資格勉強で名前と役割は覚えていても、実際にどうつながるのかが曖昧でした。そこで、小さな構成をコンソール中心で作ってみました。題材にしたのは、温度を測る機器が一定間隔で測定値を送り続ける場面です。…",
+      "articles": [
         {
-          "title": "セキュリティインシデントによる全世界的なBlackboardサービス停止",
-          "link": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-          "source": "Hacker News（英語）",
-          "published": "2026-12-26T16:09:16",
-          "excerpt": "記事の URL: https://status.blackboard.com/incidents/c35ypdd8l8zq コメント URL: https://news.ycombinator.com/item?…"
-        },
-        {
-          "title": "Cognito ユーザープールの WAF を Count から Block に切り替えて、要求が止まる様子を見てみた",
-          "link": "https://dev.classmethod.jp/articles/cognito-waf-block-mode/",
-          "source": "DevelopersIO",
-          "published": "2026-12-26T15:14:24",
-          "excerpt": "Cognito ユーザープールに付けた AWS WAF のレートベースルールを、Count から Block に切り替えて、要求がどう止まるのかを試しました。…"
+          "title": "Kinesis→Firehose→S3でJSONをParquet化してみた。Glueは変換していなかった",
+          "link": "https://zenn.dev/sf_tech_1026/articles/kinesis-firehose-s3",
+          "source": "Zenn AWSトピック",
+          "published": "2026-12-27T14:40:39",
+          "excerpt": "データストリーミング系のサービスは、資格勉強で名前と役割は覚えていても、実際にどうつながるのかが曖昧でした。そこで、小さな構成をコンソール中心で作ってみました。題材にしたのは、温度を測る機器が一定間隔で測定値を送り続ける場面です。…"
         }
       ]
     },
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が8件。サーバーのCPUやメモリが正常でも、「利用者から見るとサイトが開けない」ということは起こります。DNSの設定ミス、証明書の期限切れ、CDNの不具合などは、サーバー側のメトリクスだけでは気づけません。…",
+      "summary": "開発ツールの新着が6件。AWS Cloud Questの「生成AIプラクティショナー」全10課題をプレイ！Amazon BedrockやAmazon SageMaker AI、Amazon Q Developerなどを実際に操作しました。…",
       "articles": [
+        {
+          "title": "AWS Cloud Questの生成AIプラクティショナー全10課題をやってみた! | Zenet Tech Blog",
+          "link": "https://media.zenet-web.co.jp/entry/2026/12/28/000000",
+          "source": "企業テックブログまとめ",
+          "published": "2026-12-27T15:00:00",
+          "excerpt": "AWS Cloud Questの「生成AIプラクティショナー」全10課題をプレイ！Amazon BedrockやAmazon SageMaker AI、Amazon Q Developerなどを実際に操作しました。…"
+        },
         {
           "title": "【Terraform×AWS】CloudWatch Syntheticsで外形監視：カナリアでURLを定期チェックする",
           "link": "https://qiita.com/ham-nao/items/4e5982106087b7bbff72",
@@ -134,45 +141,38 @@
           "source": "Zenn AWSトピック",
           "published": "2026-12-27T10:58:39",
           "excerpt": "AWSを触っていると、何かと登場するIAM。「え、またIAMかよ……」 正直、そう思うことがよくあります（笑）。前回の記事では、Pythonを使ってWebサイトのHTTPステータスコードを確認するLambda関数を作成しました。…"
-        },
-        {
-          "title": "AWS CodeDeploy入門：EC2・Lambda・ECSで違うデプロイ方式とappspec.ymlを整理する",
-          "link": "https://qiita.com/IT-love-pug/items/7a80cfed9fed29a7ffe8",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-26T23:22:41",
-          "excerpt": "AWS CodeDeployは、EC2・オンプレミス・Lambda・ECSへのデプロイを自動化するサービスです。ただし対象によって「何をどう切り替えるか」が違います。この記事では、用語、appspec.…"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "HN に質問してください: あなたのお気に入りの奥深い、エレガント、または美しい説明は何ですか?",
-      "link": "https://news.ycombinator.com/item?id=51073273",
+      "title": "ボーダフォン、サイバー攻撃により「一部の顧客に関する限られた情報」が影響を受けたと発表",
+      "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "source": "TechCrunch（英語）",
+      "published": "2026-12-27T17:18:49",
+      "excerpt": "携帯電話会社ボーダフォンは、12月22日のサイバー攻撃により「一部の顧客に関する限られた情報」が侵害されたと発表した。"
+    },
+    {
+      "title": "アジア太平洋地域は厳重なサイバー警戒で2026年を終える",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch（英語）",
+      "published": "2026-12-27T17:00:00",
+      "excerpt": "AIを利用した攻撃の疑いが中国の決済部門を襲い、一連のデータ侵害により地域全体で数百万人の個人情報が危険にさらされる中、アジアは厳重なサイバー警戒態勢で2026年を終える。"
+    },
+    {
+      "title": "Windows 3.1のソースコードが流出",
+      "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
       "source": "Hacker News（英語）",
-      "published": "2026-12-27T12:48:39",
-      "excerpt": "イントロ: 時々、物事の見方を根本的に変える説明に遭遇することがあります。一見複雑に見える現象が突然意味をなしたり、無関係ないくつかの観察結果が適切に当てはまったり、当たり前だと思っていたことが非常に興味深いものになったりします。…"
+      "published": "2026-12-27T16:58:30",
+      "excerpt": "記事の URL: https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/ コメント URL: https://news.ycombinator.…"
     },
     {
-      "title": "マネージャーの皆さん、人間のエンジニアを雇用すべき理由はここにあります",
-      "link": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+      "title": "JSON Huang: GPU で JSON を解析するためのアルゴリズム",
+      "link": "http://chunkofcoal.com/posts/gpu-json/",
       "source": "Hacker News（英語）",
-      "published": "2026-12-27T12:42:29",
-      "excerpt": "記事の URL: https://www.seangoedecke.com/managers-heres-why-you-Should-still-hire-human-engineers/ コメント URL: https://news.…"
-    },
-    {
-      "title": "HPC の専門家が数十年にわたって解決してきたのと同じ問題に AI キッズが直面するにつれて、スーパーコンピューティングが流行する",
-      "link": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
-      "source": "The Register（英語）",
-      "published": "2026-12-27T11:41:00",
-      "excerpt": "シーピー・ジーピー・ウィザードの周りに集まって、グリッドを泣かせるためのラックブレイクの取り組みの話を聞いてください。"
-    },
-    {
-      "title": "Cloudflare WorkersのgRPC対応を試す：workers.devで受けられる範囲と、双方向ストリーミングを全二重で呼ぶ条件",
-      "link": "https://dev.classmethod.jp/articles/cloudflare-workers-grpc-streaming/",
-      "source": "DevelopersIO",
-      "published": "2026-12-27T11:28:36",
-      "excerpt": "Cloudflare Workersが4種類のgRPCメソッドに対応し、双方向ストリーミングもWorkerだけで扱えます。Workers Freeのアカウントで、workers.…"
+      "published": "2026-12-27T16:51:00",
+      "excerpt": "記事の URL: http://chunkofcoal.com/posts/gpu-json/ コメント URL: https://news.ycombinator.com/item?…"
     }
   ]
 }
