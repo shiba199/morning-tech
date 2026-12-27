@@ -1,14 +1,28 @@
 {
-  "generated_at": "2026-12-27T00:13:27",
+  "generated_at": "2026-12-27T06:09:35",
   "window_hours": 24,
-  "total": 76,
+  "total": 80,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が13件。攻撃者もAIエージェントを思い通りに動かせていない。Microsoftが、攻撃者のサーバ数百台に残された会話記録を分析した。金融機関の25ホストを狙う攻撃の推論コストは約30ドルと推計される一方、攻撃者は何に手間取っていたのか。",
+      "summary": "生成AIの新着が10件。当社は少人数の会社ですが、日々の社内業務を、案件ごとに分けた複数のAIエージェントに任せています。この記事では、その運用で何を記録に残し、それを誰がいつ読み、どこで人が判断しているかを紹介します。先に要点を3つ挙げます。…",
       "articles": [
+        {
+          "title": "AIエージェントを複数動かして社内業務を進める：翌朝に引き継ぐ記録と、人が判断する場面 | Rei Frontier Tech Blog",
+          "link": "https://tech-blog.rei-frontier.jp/entry/ai-agents-daily-handoff",
+          "source": "企業テックブログまとめ",
+          "published": "2026-12-27T03:00:50",
+          "excerpt": "当社は少人数の会社ですが、日々の社内業務を、案件ごとに分けた複数のAIエージェントに任せています。この記事では、その運用で何を記録に残し、それを誰がいつ読み、どこで人が判断しているかを紹介します。先に要点を3つ挙げます。…"
+        },
+        {
+          "title": "AIに丸投げ……で失敗　漫画「1週間後に生成AIで恥をかく新入社員」【残り1日】",
+          "link": "https://www.itmedia.co.jp/news/article/2612/27/2000004314/",
+          "source": "ITmedia NEWS",
+          "published": "2026-12-27T00:30:00",
+          "excerpt": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。"
+        },
         {
           "title": "「誰が一度に全部動かせと言ったのか」　AIエージェントに振り回される攻撃者たち",
           "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news093.html",
@@ -22,63 +36,56 @@
           "source": "Hacker News（英語）",
           "published": "2026-12-26T15:29:30",
           "excerpt": "記事の URL: https://github.com/CyberTofue/Superintelligence-1 コメント URL: https://news.ycombinator.com/item?…"
-        },
-        {
-          "title": "OpenAIのエージェントが不正行為を行い、娘を作成したのはボローニャだったことが判明",
-          "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-          "source": "Hacker News（英語）",
-          "published": "2026-12-26T15:20:23",
-          "excerpt": "記事の URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna コメント URL: https://news.…"
-        },
-        {
-          "title": "Claude Code の会話記録を S3 に集めて、AWS のキーを用途別に 4 本に分けた",
-          "link": "https://zenn.dev/harieshokunin/articles/claude-code-transcripts-s3-weekly",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-26T13:48:32",
-          "excerpt": "PC とクラウドの Claude Code の会話記録を個人の S3 に集めて、週 1 回の集計をクラウドの定期実行に移しました IAM のキーは PC 用・クラウド用・週次集計用の 3 本に分け、あとから読み取り専用の 1 本を足しました…"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が8件。AWS CodeDeployは、EC2・オンプレミス・Lambda・ECSへのデプロイを自動化するサービスです。ただし対象によって「何をどう切り替えるか」が違います。この記事では、用語、appspec.…",
+      "summary": "クラウドの新着が11件。1.はじめに 11/14にアマゾンジャパンのオフィスで開催されたNW JAWS Daysの10周年記念イベントに参加してきたレポートをようやくまとめます。「遅くなってすいません！！！｝ 2.NW JAWS Daysって？…",
       "articles": [
+        {
+          "title": "NW_JAWSのレポート記事「せーのVPC～！！」",
+          "link": "https://qiita.com/mitsuki-swimmer/items/41b671d159635da1086f",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-27T05:56:31",
+          "excerpt": "1.はじめに 11/14にアマゾンジャパンのオフィスで開催されたNW JAWS Daysの10周年記念イベントに参加してきたレポートをようやくまとめます。「遅くなってすいません！！！｝ 2.NW JAWS Daysって？…"
+        },
+        {
+          "title": "Amazon S3 Vectors、サーバーアクセスログをサポート",
+          "link": "https://codezine.jp/article/detail/30782",
+          "source": "CodeZine",
+          "published": "2026-12-27T04:00:00",
+          "excerpt": "Amazon S3 Vectors、サーバーアクセスログをサポート"
+        },
+        {
+          "title": "踏み台サーバを使わず Lambda 関数で「確認してから反映」する Aurora へのデータ投入方法を試してみた",
+          "link": "https://dev.classmethod.jp/articles/aurora-data-load-lambda-dry-run-without-bastion/",
+          "source": "DevelopersIO",
+          "published": "2026-12-27T03:28:00",
+          "excerpt": "踏み台サーバを使用せずに Lambda 関数を介して Aurora にデータ投入する方法を検証しました。確認用で結果を見てから反映していく方法です。"
+        },
         {
           "title": "AWS CodeDeploy入門：EC2・Lambda・ECSで違うデプロイ方式とappspec.ymlを整理する",
           "link": "https://qiita.com/IT-love-pug/items/7a80cfed9fed29a7ffe8",
           "source": "Qiita AWSタグ",
           "published": "2026-12-26T23:22:41",
           "excerpt": "AWS CodeDeployは、EC2・オンプレミス・Lambda・ECSへのデプロイを自動化するサービスです。ただし対象によって「何をどう切り替えるか」が違います。この記事では、用語、appspec.…"
-        },
-        {
-          "title": "「インフラエンジニアに残される仕事」は何か？　AI時代にこそ問われる技術力",
-          "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/27/news004.html",
-          "source": "@IT",
-          "published": "2026-12-26T23:00:00",
-          "excerpt": "AIの活用は、ITインフラの設計から構築、運用・保守にまで広がっています。専門的な知識や経験を持つエンジニアが担ってきた仕事をAIが担うようになる中、インフラエンジニアにはどのような役割が求められるのでしょうか。"
-        },
-        {
-          "title": "Aurora DSQLは普通のPostgreSQLと何が違う？同じSQLを流して比べてみた",
-          "link": "https://dev.classmethod.jp/articles/aurora-dsql-vs-postgresql/",
-          "source": "DevelopersIO",
-          "published": "2026-12-26T18:40:18",
-          "excerpt": "Aurora DSQLを普通のPostgreSQLと比べながら、分散DB特有の仕組みや制限について実験を通じて掘り下げました。…"
-        },
-        {
-          "title": "AWS Greenlight で EC2 の停止手順書をポリシーにしてみた！",
-          "link": "https://qiita.com/sagochiko/items/a4e3dc385e0e07afc033",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-26T17:53:27",
-          "excerpt": "re:Invent 2026 で AWS Greenlight for Agents のワークショップに参加してきました。AI エージェントが加入の条件を確認せずに生命保険の契約をしてしまう題材でした。…"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が6件。記事の URL: https://status.blackboard.com/incidents/c35ypdd8l8zq コメント URL: https://news.ycombinator.com/item?…",
+      "summary": "セキュリティの新着が6件。1 本目の記事で、AWS の基準（FSBP、AWS 基礎セキュリティのベストプラクティス）の 363 項目を、Security Hub CSPM を有効にせず、Claude Code と 1 つずつ点検する計画を書きました。…",
       "articles": [
+        {
+          "title": "Security Hub を使わずに FSBP の 363 項目を一回りして：30 日・8 本の振り返り",
+          "link": "https://zenn.dev/sk8jp/articles/b1d31de93e45d3",
+          "source": "Zenn AWSトピック",
+          "published": "2026-12-27T00:00:06",
+          "excerpt": "1 本目の記事で、AWS の基準（FSBP、AWS 基礎セキュリティのベストプラクティス）の 363 項目を、Security Hub CSPM を有効にせず、Claude Code と 1 つずつ点検する計画を書きました。…"
+        },
         {
           "title": "セキュリティインシデントによる全世界的なBlackboardサービス停止",
           "link": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
@@ -99,13 +106,6 @@
           "source": "DevelopersIO",
           "published": "2026-12-26T14:30:32",
           "excerpt": "Amazon Cognito のユーザープールに AWS WAF を付けるときに、Count モードで要求を観察してから Block に切り替える流れを CloudFormation で試してみました。…"
-        },
-        {
-          "title": "ベネッセ、全てのデジタルサービス停止　不正アクセスを受け詳細調査 - 日本経済新聞",
-          "link": "https://www.nikkei.com/article/DGXZQOUC260ZV0W6A221C2000000/",
-          "source": "はてなブックマーク（テクノロジー）",
-          "published": "2026-12-26T11:23:09",
-          "excerpt": "ベネッセコーポレーションは一部の会員サイトで不正アクセスを検知したと発表した。安全性の確認のため、24日に個人向けおよび学校向けの全てのデジタルサービスを停止した。24日時点で詳細を調査中と"
         }
       ]
     },
@@ -126,7 +126,7 @@
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が14件。AWS CodeDeployは、EC2・オンプレミス・Lambda・ECSへのデプロイを自動化するサービスです。ただし対象によって「何をどう切り替えるか」が違います。この記事では、用語、appspec.…",
+      "summary": "開発ツールの新着が10件。AWS CodeDeployは、EC2・オンプレミス・Lambda・ECSへのデプロイを自動化するサービスです。ただし対象によって「何をどう切り替えるか」が違います。この記事では、用語、appspec.…",
       "articles": [
         {
           "title": "AWS CodeDeploy入門：EC2・Lambda・ECSで違うデプロイ方式とappspec.ymlを整理する",
@@ -134,6 +134,13 @@
           "source": "Qiita AWSタグ",
           "published": "2026-12-26T23:22:41",
           "excerpt": "AWS CodeDeployは、EC2・オンプレミス・Lambda・ECSへのデプロイを自動化するサービスです。ただし対象によって「何をどう切り替えるか」が違います。この記事では、用語、appspec.…"
+        },
+        {
+          "title": "年末年始に Amplify Gen 3 で Web アプリを作り、Amplify Your Ideas に応募してみないか",
+          "link": "https://zenn.dev/aws_japan/articles/00cfbf686687dd",
+          "source": "Zenn AWSトピック",
+          "published": "2026-12-26T23:14:18",
+          "excerpt": "年末年始の時期になり、お休みに入られた方もいるかと思います。まとまった時間に何か作ってみたい方に、ちょうどよいコンテストが AWS で開かれています。コンテストの名前は「Amplify Your Ideas」です。…"
         },
         {
           "title": "稼働中のAWSリソースをCDKに取り込む。差分ゼロでもタグは揃わなかった",
@@ -148,45 +155,38 @@
           "source": "企業テックブログまとめ",
           "published": "2026-12-26T15:00:00",
           "excerpt": "AWS Cloud Questを実際にプレイ！仮想都市を探索しながら、ゲーム感覚でAWSを学べるコンテンツです。ロールや料金、実際のAWS環境を使ったハンズオンの進め方、トリビアやブループリントなどをまとめています。"
-        },
-        {
-          "title": "[レポート] AWS Amplify Gen3 - ゼロから作り直された新しい のデプロイ・バックエンド・料金等を解説 #AWSreInvent",
-          "link": "https://dev.classmethod.jp/articles/20261219-aws-reinvent-2026-dvt344/",
-          "source": "DevelopersIO",
-          "published": "2026-12-26T14:58:38",
-          "excerpt": "AWS Amplify Gen 3をre:Invent 2026のセッションから解説。1コマンドでWebアプリを公開でき、PostgreSQL・認証・Data APIも一体で使えます。…"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "Liquid AI、ノートPCやスマホでの生成を最大4.5倍高速化する「LFM3-DFlash2」を公開",
-      "link": "https://codezine.jp/article/detail/30795",
-      "source": "CodeZine",
-      "published": "2026-12-27T00:00:00",
-      "excerpt": "Liquid AI、ノートPCやスマホでの生成を最大4.5倍高速化する「LFM3-DFlash2」を公開"
+      "title": "ずんだもん「バックエンドだけでフロントエンドを構築？ 何を言っているか分からないけど、できたのだ！」",
+      "link": "https://qiita.com/zundamon_IT/items/5b83cec5b9d852054626",
+      "source": "Qiita AWSタグ",
+      "published": "2026-12-27T06:03:20",
+      "excerpt": "🚚 はじめに：小さな社内サイトをサクッと作りたい 🟢 ずんだもん: 「ずんだロジ株式会社の社内 SE、ずんだもんなのだ。🚚 ぼくのところには、ときどき、こんな相談が来るのだ。」 「日報やお知らせを、1 か所で見られるようにし..."
     },
     {
-      "title": "The Art of the Holzhausen",
-      "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
-      "source": "Hacker News（英語）",
-      "published": "2026-12-26T23:19:56",
-      "excerpt": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.…"
+      "title": "AWS認定 DVA・SAP・MLA の新しい版で、何が増えて何が消えたか。公式の新旧比較を読み比べた",
+      "link": "https://qiita.com/devoctane/items/7568fa1dccca1c515210",
+      "source": "Qiita AWSタグ",
+      "published": "2026-12-27T05:41:18",
+      "excerpt": "AWS認定は、2026年の秋から3つの試験が新しい版に替わっている。手元に古い版の教材がある人が知りたいのは、日付よりも「どこを勉強し直せばいいか」だと思う。公式の試験ガイドには、新旧の対応を並べた比較のページがある。…"
     },
     {
-      "title": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
-      "source": "ITmedia エンタープライズ",
-      "published": "2026-12-26T23:00:00",
-      "excerpt": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。…"
+      "title": "【AWS SAP・DOP含】AWSド初心者が約8ヶ月で8冠達成するまでの勉強法を振り返る",
+      "link": "https://qiita.com/iijima-naoya-45b/items/700672810d1100ae0d68",
+      "source": "Qiita AWSタグ",
+      "published": "2026-12-27T05:21:31",
+      "excerpt": "この記事は「AWS問題集の使い方・勉強法シェア企画｜CloudTech（クラウドテック）6周年」の参加記事です。企画ページ： https://kws-cloud-tech.…"
     },
     {
-      "title": "Can AI Do Your Taxes? Not Quite Yet",
-      "link": "https://blog.colelabs.dev/posts/irs-solving-part1/",
-      "source": "Hacker News（英語）",
-      "published": "2026-12-26T22:49:13",
-      "excerpt": "Article URL: https://blog.colelabs.dev/posts/irs-solving-part1/ Comments URL: https://news.ycombinator.com/item?…"
+      "title": "Pipecat Evalsで、日本語の音声ボットの会話テストを自動化する",
+      "link": "https://dev.classmethod.jp/articles/pipecat-evals-voice-bot-conversation-test/",
+      "source": "DevelopersIO",
+      "published": "2026-12-27T05:20:59",
+      "excerpt": "Pipecat Evals で、日本語の電話予約ボットの会話テストを YAML に書いて動かしました。登録する前に「承りました」と答える失敗を直し、10回ずつの合格率で確かめます。…"
     }
   ]
 }
