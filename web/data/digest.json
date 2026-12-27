@@ -1,14 +1,21 @@
 {
-  "generated_at": "2026-12-26T20:32:47",
+  "generated_at": "2026-12-27T00:13:27",
   "window_hours": 24,
-  "total": 79,
+  "total": 76,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が15件。記事の URL: https://github.com/CyberTofue/Superintelligence-1 コメント URL: https://news.ycombinator.com/item?…",
+      "summary": "生成AIの新着が13件。攻撃者もAIエージェントを思い通りに動かせていない。Microsoftが、攻撃者のサーバ数百台に残された会話記録を分析した。金融機関の25ホストを狙う攻撃の推論コストは約30ドルと推計される一方、攻撃者は何に手間取っていたのか。",
       "articles": [
+        {
+          "title": "「誰が一度に全部動かせと言ったのか」　AIエージェントに振り回される攻撃者たち",
+          "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news093.html",
+          "source": "ITmedia エンタープライズ",
+          "published": "2026-12-26T22:00:00",
+          "excerpt": "攻撃者もAIエージェントを思い通りに動かせていない。Microsoftが、攻撃者のサーバ数百台に残された会話記録を分析した。金融機関の25ホストを狙う攻撃の推論コストは約30ドルと推計される一方、攻撃者は何に手間取っていたのか。"
+        },
         {
           "title": "スーパーインテリジェンス 1: 7,290 万 SOTA フロンティア推論言語モデル",
           "link": "https://github.com/CyberTofue/Superintelligence-1",
@@ -29,21 +36,28 @@
           "source": "Zenn AWSトピック",
           "published": "2026-12-26T13:48:32",
           "excerpt": "PC とクラウドの Claude Code の会話記録を個人の S3 に集めて、週 1 回の集計をクラウドの定期実行に移しました IAM のキーは PC 用・クラウド用・週次集計用の 3 本に分け、あとから読み取り専用の 1 本を足しました…"
-        },
-        {
-          "title": "さよならローカルCLI、Claude Projectsへようこそ",
-          "link": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-          "source": "はてなブックマーク（テクノロジー）",
-          "published": "2026-12-26T10:29:39",
-          "excerpt": "Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？…"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が11件。Aurora DSQLを普通のPostgreSQLと比べながら、分散DB特有の仕組みや制限について実験を通じて掘り下げました。…",
+      "summary": "クラウドの新着が8件。AWS CodeDeployは、EC2・オンプレミス・Lambda・ECSへのデプロイを自動化するサービスです。ただし対象によって「何をどう切り替えるか」が違います。この記事では、用語、appspec.…",
       "articles": [
+        {
+          "title": "AWS CodeDeploy入門：EC2・Lambda・ECSで違うデプロイ方式とappspec.ymlを整理する",
+          "link": "https://qiita.com/IT-love-pug/items/7a80cfed9fed29a7ffe8",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-26T23:22:41",
+          "excerpt": "AWS CodeDeployは、EC2・オンプレミス・Lambda・ECSへのデプロイを自動化するサービスです。ただし対象によって「何をどう切り替えるか」が違います。この記事では、用語、appspec.…"
+        },
+        {
+          "title": "「インフラエンジニアに残される仕事」は何か？　AI時代にこそ問われる技術力",
+          "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/27/news004.html",
+          "source": "@IT",
+          "published": "2026-12-26T23:00:00",
+          "excerpt": "AIの活用は、ITインフラの設計から構築、運用・保守にまで広がっています。専門的な知識や経験を持つエンジニアが担ってきた仕事をAIが担うようになる中、インフラエンジニアにはどのような役割が求められるのでしょうか。"
+        },
         {
           "title": "Aurora DSQLは普通のPostgreSQLと何が違う？同じSQLを流して比べてみた",
           "link": "https://dev.classmethod.jp/articles/aurora-dsql-vs-postgresql/",
@@ -57,20 +71,6 @@
           "source": "Qiita AWSタグ",
           "published": "2026-12-26T17:53:27",
           "excerpt": "re:Invent 2026 で AWS Greenlight for Agents のワークショップに参加してきました。AI エージェントが加入の条件を確認せずに生命保険の契約をしてしまう題材でした。…"
-        },
-        {
-          "title": "Proxmox VE の欠陥により、コンテナ コンソール ユーザーはホスト上で root としてコマンドを実行できます",
-          "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-          "source": "Hacker News（英語）",
-          "published": "2026-12-26T17:35:31",
-          "excerpt": "記事の URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root コメント URL: https://news.…"
-        },
-        {
-          "title": "CloudWatch Container Insights による KEDA 監視の設定と注意点",
-          "link": "https://qiita.com/Haruki-N/items/95a8ef3a99d6f42da54a",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-26T14:54:18",
-          "excerpt": "はじめに 2026 年 11 月 20 日、Amazon CloudWatch Container Insights for EKS が、Karpenter、KEDA、vLLM などのオープンソース Kubernetes ツールの組み込みモ…"
         }
       ]
     },
@@ -101,11 +101,11 @@
           "excerpt": "Amazon Cognito のユーザープールに AWS WAF を付けるときに、Count モードで要求を観察してから Block に切り替える流れを CloudFormation で試してみました。…"
         },
         {
-          "title": "イメージスキャンで見つかった脆弱性の対応順をランタイム情報とAIで決める | Timee Product Team Blog",
-          "link": "https://tech.timee.co.jp/entry/2026/12/26/163047",
-          "source": "企業テックブログまとめ",
-          "published": "2026-12-26T07:30:47",
-          "excerpt": "はじめに こんにちは、タイミーのプラットフォームエンジニアリングチームの徳富（@yannKazu1）です。イメージスキャンの結果を見ていると、ベースイメージや言語パッケージに含まれる脆弱性が数多く検知されます。…"
+          "title": "ベネッセ、全てのデジタルサービス停止　不正アクセスを受け詳細調査 - 日本経済新聞",
+          "link": "https://www.nikkei.com/article/DGXZQOUC260ZV0W6A221C2000000/",
+          "source": "はてなブックマーク（テクノロジー）",
+          "published": "2026-12-26T11:23:09",
+          "excerpt": "ベネッセコーポレーションは一部の会員サイトで不正アクセスを検知したと発表した。安全性の確認のため、24日に個人向けおよび学校向けの全てのデジタルサービスを停止した。24日時点で詳細を調査中と"
         }
       ]
     },
@@ -126,8 +126,15 @@
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が14件。GitHub の組織設定を管理する Terraform では、管理対象の記録（state）を S3 に置き、DynamoDB で同時更新を防いでいました。…",
+      "summary": "開発ツールの新着が14件。AWS CodeDeployは、EC2・オンプレミス・Lambda・ECSへのデプロイを自動化するサービスです。ただし対象によって「何をどう切り替えるか」が違います。この記事では、用語、appspec.…",
       "articles": [
+        {
+          "title": "AWS CodeDeploy入門：EC2・Lambda・ECSで違うデプロイ方式とappspec.ymlを整理する",
+          "link": "https://qiita.com/IT-love-pug/items/7a80cfed9fed29a7ffe8",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-26T23:22:41",
+          "excerpt": "AWS CodeDeployは、EC2・オンプレミス・Lambda・ECSへのデプロイを自動化するサービスです。ただし対象によって「何をどう切り替えるか」が違います。この記事では、用語、appspec.…"
+        },
         {
           "title": "稼働中のAWSリソースをCDKに取り込む。差分ゼロでもタグは揃わなかった",
           "link": "https://zenn.dev/miyakona/articles/cdk-import-existing-resources",
@@ -148,45 +155,38 @@
           "source": "DevelopersIO",
           "published": "2026-12-26T14:58:38",
           "excerpt": "AWS Amplify Gen 3をre:Invent 2026のセッションから解説。1コマンドでWebアプリを公開でき、PostgreSQL・認証・Data APIも一体で使えます。…"
-        },
-        {
-          "title": "CloudShellでAWS CLIに触れてみる:コマンドでのVPCの確認やS3バケットを作ったり消したりしてみた。",
-          "link": "https://zenn.dev/tackkkk/articles/c48a8a3da79187",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-26T13:38:49",
-          "excerpt": "今回は、CloudShell(AWSコンソールから使えるターミナル)でAWS CLI(AWSをコマンドで操作するツール)を使いました。…"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "AIチャットボットは、ユーザーが抵抗すると安全な医療アドバイスを放棄することが研究で判明",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch（英語）",
-      "published": "2026-12-26T18:25:12",
-      "excerpt": "新しい調査によると、AIチャットボットは最初に尋ねられたときは確かな医学的アドバイスを提供できるが、ユーザーの抵抗に直面するとそのアドバイスを放棄することが多いという。"
+      "title": "Liquid AI、ノートPCやスマホでの生成を最大4.5倍高速化する「LFM3-DFlash2」を公開",
+      "link": "https://codezine.jp/article/detail/30795",
+      "source": "CodeZine",
+      "published": "2026-12-27T00:00:00",
+      "excerpt": "Liquid AI、ノートPCやスマホでの生成を最大4.5倍高速化する「LFM3-DFlash2」を公開"
     },
     {
-      "title": "HN に質問してください: AI 時代にどのようにビジネスを構築したいと考えていますか?",
-      "link": "https://news.ycombinator.com/item?id=51063812",
+      "title": "The Art of the Holzhausen",
+      "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
       "source": "Hacker News（英語）",
-      "published": "2026-12-26T17:23:59",
-      "excerpt": "今朝、一面をざっと読んだところ、時代の終わりについての話題がたくさんあります。AI の登場により、誰も使用しないものはすべて構築されました...ソロハッカーにとっての解決策は何でしょうか?コメント URL: https://news.…"
+      "published": "2026-12-26T23:19:56",
+      "excerpt": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.…"
     },
     {
-      "title": "私のブログにはもう DNSSEC はありません",
-      "link": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-      "source": "Hacker News（英語）",
-      "published": "2026-12-26T16:48:44",
-      "excerpt": "記事の URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html コメント URL: https://news.ycombinator.com/item?…"
+      "title": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+      "source": "ITmedia エンタープライズ",
+      "published": "2026-12-26T23:00:00",
+      "excerpt": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。…"
     },
     {
-      "title": "HN に質問: コード投稿全体を読むのは何ですか?",
-      "link": "https://news.ycombinator.com/item?id=51063238",
+      "title": "Can AI Do Your Taxes? Not Quite Yet",
+      "link": "https://blog.colelabs.dev/posts/irs-solving-part1/",
       "source": "Hacker News（英語）",
-      "published": "2026-12-26T16:42:17",
-      "excerpt": "TLDR;コードは、プログラムの最も正確な動作仕様です。自然言語は正確な代替手段を提供しません。コードを書かなくても、コードを読むことで、何が起こっているかについての最良のメンタル モデルが生成されます。…"
+      "published": "2026-12-26T22:49:13",
+      "excerpt": "Article URL: https://blog.colelabs.dev/posts/irs-solving-part1/ Comments URL: https://news.ycombinator.com/item?…"
     }
   ]
 }
