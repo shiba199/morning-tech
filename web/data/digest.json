@@ -1,112 +1,140 @@
 {
-  "generated_at": "2026-12-27T22:42:13",
+  "generated_at": "2026-12-28T02:29:51",
   "window_hours": 24,
-  "total": 87,
+  "total": 115,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が10件。テクノロジー企業にとって、安全性の名のもとに AI モデルの機能を制限するのは難しい決断となる可能性があります。",
+      "summary": "生成AIの新着が13件。はじめに 前回の記事（導入編）では、AWS Ops Agent の Agent Space に FinOps スペシャリストを足して、チャットでコストを聞くところまで試しました。…",
       "articles": [
         {
-          "title": "Googleは、Geminiによる暗号化の脆弱化を防ぐためにガードレールを追加すると発表",
-          "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-          "source": "TechCrunch（英語）",
-          "published": "2026-12-27T19:32:22",
-          "excerpt": "テクノロジー企業にとって、安全性の名のもとに AI モデルの機能を制限するのは難しい決断となる可能性があります。"
-        },
-        {
-          "title": "AWS Cloud Questの生成AIプラクティショナー全10課題をやってみた! | Zenet Tech Blog",
-          "link": "https://media.zenet-web.co.jp/entry/2026/12/28/000000",
-          "source": "企業テックブログまとめ",
-          "published": "2026-12-27T15:00:00",
-          "excerpt": "AWS Cloud Questの「生成AIプラクティショナー」全10課題をプレイ！Amazon BedrockやAmazon SageMaker AI、Amazon Q Developerなどを実際に操作しました。…"
-        },
-        {
-          "title": "[新機能]Snowflake の Cortex Agents で agent router を使って質問を複数の Agent に振り分けてみた",
-          "link": "https://dev.classmethod.jp/articles/snowflake-cortex-agents-agent-router/",
-          "source": "DevelopersIO",
-          "published": "2026-12-27T14:08:05",
-          "excerpt": "Cortex Agents の新機能「agent router」がプレビューになったので、売上と問い合わせの複数の Agent を振り分けながら試してみました。"
-        },
-        {
-          "title": "re:Invent 2026 (2) ラスベガスでの過ごし方 with スマホ3台＆ChatGPT",
-          "link": "https://qiita.com/taro-yamada/items/adf2473821211049b2eb",
+          "title": "AWS Ops Agent に、ハンズオン後の EBS と Elastic IP の消し忘れをチャットで聞いてみた！！",
+          "link": "https://qiita.com/reo-iwata/items/a234d2955f34da00ae49",
           "source": "Qiita AWSタグ",
-          "published": "2026-12-27T12:43:17",
-          "excerpt": "はじめに 昨年に続いて、AWS re:Invent 2026に参加しました。昨年もスマートフォンを3台持っていったのですが、海外で自由に利用できる状態には程遠いものでした。今年も持参したスマートフォンは3台。台数は同じです。…"
+          "published": "2026-12-28T02:14:08",
+          "excerpt": "はじめに 前回の記事（導入編）では、AWS Ops Agent の Agent Space に FinOps スペシャリストを足して、チャットでコストを聞くところまで試しました。…"
+        },
+        {
+          "title": "Q&A の回答だけでは足りなくなったら: AWS Quick でチャットエージェントに移行する",
+          "link": "https://aws.amazon.com/jp/blogs/news/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
+          "source": "AWS 公式ブログ（日本語）",
+          "published": "2026-12-28T02:03:00",
+          "excerpt": "ナレッジベースの Q A から AWS Quick のチャットエージェントに移行すると、何が変わり、何が変わらないのかを説明します。…"
+        },
+        {
+          "title": "【最終話】漫画「1週間後に生成AIで恥をかく新入社員」",
+          "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004315/",
+          "source": "ITmedia NEWS",
+          "published": "2026-12-27T23:00:00",
+          "excerpt": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。"
+        },
+        {
+          "title": "Google、「Gemini」の暗号解読への利用を制限　最新モデルに専用の安全対策",
+          "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+          "source": "ITmedia NEWS",
+          "published": "2026-12-27T22:58:56",
+          "excerpt": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。…"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が10件。データストリーミング系のサービスは、資格勉強で名前と役割は覚えていても、実際にどうつながるのかが曖昧でした。そこで、小さな構成をコンソール中心で作ってみました。題材にしたのは、温度を測る機器が一定間隔で測定値を送り続ける場面です。…",
+      "summary": "クラウドの新着が12件。セキュリティグループ(SG)のルール数は、これまでアカウント全体で同じ上限(既定60)でした。2026年12月21日、SGごとに上限を変えられる MaxRules が使えるようになりました。…",
       "articles": [
         {
-          "title": "Kinesis→Firehose→S3でJSONをParquet化してみた。Glueは変換していなかった",
-          "link": "https://zenn.dev/sf_tech_1026/articles/kinesis-firehose-s3",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-27T14:40:39",
-          "excerpt": "データストリーミング系のサービスは、資格勉強で名前と役割は覚えていても、実際にどうつながるのかが曖昧でした。そこで、小さな構成をコンソール中心で作ってみました。題材にしたのは、温度を測る機器が一定間隔で測定値を送り続ける場面です。…"
-        },
-        {
-          "title": "ALB検証の準備編:Route 53でドメインを取得して、ACMで証明書を発行してみた",
-          "link": "https://zenn.dev/tackkkk/articles/efbe57b19b8c35",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-27T14:25:21",
-          "excerpt": "今回は、次の記事で行うALBの後ろにEC2を置いて検証を行うための前段として、Route 53でドメインを取得し、AWS Certificate Manager(ACM、証明書を発行するサービス)でHTTPS用の証明書を発行しました。…"
-        },
-        {
-          "title": "CloudWatch Logs の集約機能で全社のログを1か所にまとめて S3 にアーカイブする",
-          "link": "https://qiita.com/sassssan68/items/66c8ae6cb6f907a5fb3c",
+          "title": "【VPC】SGのMaxRulesはENIあたり合計300まで。混在中は上限60のまま",
+          "link": "https://qiita.com/RyugaMisono/items/9b226ea7a81aa8b2551d",
           "source": "Qiita AWSタグ",
-          "published": "2026-12-27T13:42:33",
-          "excerpt": "以前、CloudWatch Logs に長期でログを置いておくと高くつくので、サブスクリプションフィルターから Firehose 経由で S3 に送り、Deep Archive に落として約85%コストを削減した話を書きました。…"
+          "published": "2026-12-28T02:14:18",
+          "excerpt": "セキュリティグループ(SG)のルール数は、これまでアカウント全体で同じ上限(既定60)でした。2026年12月21日、SGごとに上限を変えられる MaxRules が使えるようになりました。…"
         },
         {
-          "title": "【Terraform】dataソースの使い方：既存のVPCや最新のAMIを参照する",
-          "link": "https://qiita.com/ham-nao/items/971ea60e88f25533fe1f",
+          "title": "Q&A の回答だけでは足りなくなったら: AWS Quick でチャットエージェントに移行する",
+          "link": "https://aws.amazon.com/jp/blogs/news/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
+          "source": "AWS 公式ブログ（日本語）",
+          "published": "2026-12-28T02:03:00",
+          "excerpt": "ナレッジベースの Q A から AWS Quick のチャットエージェントに移行すると、何が変わり、何が変わらないのかを説明します。…"
+        },
+        {
+          "title": "AWS の請求を「使用タイプ」で分けて見たら、CloudTrail の三重記録と終わらない ECS タスクが見つかった",
+          "link": "https://qiita.com/hasegawa--2025/items/61512044fc93d5cfad20",
           "source": "Qiita AWSタグ",
-          "published": "2026-12-27T12:51:16",
-          "excerpt": "Terraformで新しいリソースを作るとき、「既存のVPCの中に作りたい」「最新のAMIを使いたい」「今のAWSアカウントIDを知りたい」といった場面があります。こうした値をコードに直接書くと、環境が変わるたびに書き換えが必要になります。…"
+          "published": "2026-12-28T00:24:16",
+          "excerpt": "副業先の Web サービスは、ECS Fargate・Aurora・ElastiCache などで動いています。請求を見直したところ、毎月払っていた無駄が見つかりました。この記事では、直し終えたものを 3 つと、見つけ方を書きます。…"
+        },
+        {
+          "title": "マルチクラウドでも回避できない「AIインフラ不足」　IT部門が取るべき対策は？",
+          "link": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news020.html",
+          "source": "ITmedia エンタープライズ",
+          "published": "2026-12-27T23:00:00",
+          "excerpt": "AI推論アプリケーションを運用する企業の最大50％が、2027年末までに導入の延期や縮小、移転を少なくとも1件で経験する――。Gartnerはクラウドのキャパシティー不足が続くとみる。…"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が3件。テクノロジー企業にとって、安全性の名のもとに AI モデルの機能を制限するのは難しい決断となる可能性があります。",
+      "summary": "セキュリティの新着が8件。システムの組み込みIDの無効化が完全ではなかったため、第三者がこのIDを利用し、初期アクセスを得たものと推定している。",
       "articles": [
         {
-          "title": "Googleは、Geminiによる暗号化の脆弱化を防ぐためにガードレールを追加すると発表",
-          "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-          "source": "TechCrunch（英語）",
-          "published": "2026-12-27T19:32:22",
-          "excerpt": "テクノロジー企業にとって、安全性の名のもとに AI モデルの機能を制限するのは難しい決断となる可能性があります。"
+          "title": "クレディセゾン、不正アクセスで顧客情報が一部漏えいか　「組み込みIDの無効化が完全ではなかった」",
+          "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004453/",
+          "source": "ITmedia NEWS",
+          "published": "2026-12-28T02:22:32",
+          "excerpt": "システムの組み込みIDの無効化が完全ではなかったため、第三者がこのIDを利用し、初期アクセスを得たものと推定している。"
         },
         {
-          "title": "CloudWatchの勉強をするつもりが、またIAMの勉強になった話【AWS・Terraform】",
-          "link": "https://zenn.dev/nictechcloud/articles/962e602d6a0c1e",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-27T10:58:39",
-          "excerpt": "AWSを触っていると、何かと登場するIAM。「え、またIAMかよ……」 正直、そう思うことがよくあります（笑）。前回の記事では、Pythonを使ってWebサイトのHTTPステータスコードを確認するLambda関数を作成しました。…"
+          "title": "イケア、約288万人の会員情報漏えいの可能性　委託先に不正アクセス",
+          "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004451/",
+          "source": "ITmedia NEWS",
+          "published": "2026-12-28T00:35:10",
+          "excerpt": "「IKEA Family」の会員で、レビューの依頼をメールを受け取った顧客の一部が対象。"
         },
         {
-          "title": "Security Hub を使わずに FSBP の 363 項目を一回りして：30 日・8 本の振り返り",
-          "link": "https://zenn.dev/sk8jp/articles/b1d31de93e45d3",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-27T00:00:06",
-          "excerpt": "1 本目の記事で、AWS の基準（FSBP、AWS 基礎セキュリティのベストプラクティス）の 363 項目を、Security Hub CSPM を有効にせず、Claude Code と 1 つずつ点検する計画を書きました。…"
+          "title": "クラウド・GitHub セキュリティインシデント・脆弱性速報 (2026-12-28)",
+          "link": "https://qiita.com/iestudy/items/e5d0134a8fe7594caa3c",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-28T00:00:41",
+          "excerpt": "クラウド・GitHub セキュリティインシデント・脆弱性速報 (2026-12-28) クラウド／GitHubセキュリティ情報まとめ（2026年12月版） 本記事では、GitHub Security BlogおよびGoogle Cloud（…"
+        },
+        {
+          "title": "「冬休みの宿題ができない」――ベネッセ、不正アクセス検知で全デジタルサービス停止　小学校の宿題も「メンテ中」",
+          "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004450/",
+          "source": "ITmedia NEWS",
+          "published": "2026-12-27T23:29:47",
+          "excerpt": "冬休みに入ったタイミングでの停止となり、「子どもが勉強できない」と保護者を中心に困惑や不満の声が上がっている。"
         }
       ]
     },
     {
       "id": "data",
       "label": "データ分析",
-      "summary": "データ分析の新着が1件。データストリーミング系のサービスは、資格勉強で名前と役割は覚えていても、実際にどうつながるのかが曖昧でした。そこで、小さな構成をコンソール中心で作ってみました。題材にしたのは、温度を測る機器が一定間隔で測定値を送り続ける場面です。…",
+      "summary": "データ分析の新着が4件。こんにちは。コーポレートエンジニアリング室 プラットフォームグループの aoshow（Shoya Aomatsu）です。もうすぐ 2026 年も終わりますね。みなさんの今年のベストバイは何でしたか？私はウルトラワイドモニターです。…",
       "articles": [
+        {
+          "title": "LayerX のコーポレートデータ基盤の 2026 年を振り返る | LayerX エンジニアブログ",
+          "link": "https://tech.layerx.co.jp/entry/2026/12/28/110019",
+          "source": "企業テックブログまとめ",
+          "published": "2026-12-28T02:00:19",
+          "excerpt": "こんにちは。コーポレートエンジニアリング室 プラットフォームグループの aoshow（Shoya Aomatsu）です。もうすぐ 2026 年も終わりますね。みなさんの今年のベストバイは何でしたか？私はウルトラワイドモニターです。…"
+        },
+        {
+          "title": "在庫管理を“呼吸”のように。薬局の現場に通う『Musubi AI在庫管理』チームの総力戦 | KAKEHASHI Tech Blog",
+          "link": "https://kakehashi-dev.hatenablog.com/entry/2026/12/28/110000",
+          "source": "企業テックブログまとめ",
+          "published": "2026-12-28T02:00:00",
+          "excerpt": "左から、エンジニアの清水翔太、プロダクトリードの渡部桂太、エンジニアの江藤優汰 お薬を切らせば患者さまがその日にお薬を受け取れず、余らせれば期限切れで廃棄になる。…"
+        },
+        {
+          "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+          "link": "https://echo.ls/smb1-ace/",
+          "source": "Hacker News（英語）",
+          "published": "2026-12-28T00:21:13",
+          "excerpt": "Article URL: https://echo.ls/smb1-ace/ Comments URL: https://news.ycombinator.com/item?…"
+        },
         {
           "title": "Kinesis→Firehose→S3でJSONをParquet化してみた。Glueは変換していなかった",
           "link": "https://zenn.dev/sf_tech_1026/articles/kinesis-firehose-s3",
@@ -119,8 +147,22 @@
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が6件。AWS Cloud Questの「生成AIプラクティショナー」全10課題をプレイ！Amazon BedrockやAmazon SageMaker AI、Amazon Q Developerなどを実際に操作しました。…",
+      "summary": "開発ツールの新着が6件。Microsoft Researchは公式ブログで、「Proof-Driven Development」（PDD：証明駆動開発）を実践するためのツールキット「PDD Kit」の特徴と仕組みを解説し、フルスタックWebアプリケーションに適用し…",
       "articles": [
+        {
+          "title": "「形式手法を知らない」エンジニアでもAI生成コードに数学的証明――証明駆動開発ツールキット「PDD Kit」公開",
+          "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news033.html",
+          "source": "@IT",
+          "published": "2026-12-28T00:45:00",
+          "excerpt": "Microsoft Researchは公式ブログで、「Proof-Driven Development」（PDD：証明駆動開発）を実践するためのツールキット「PDD Kit」の特徴と仕組みを解説し、フルスタックWebアプリケーションに適用し…"
+        },
+        {
+          "title": "クラウド・GitHub セキュリティインシデント・脆弱性速報 (2026-12-28)",
+          "link": "https://qiita.com/iestudy/items/e5d0134a8fe7594caa3c",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-28T00:00:41",
+          "excerpt": "クラウド・GitHub セキュリティインシデント・脆弱性速報 (2026-12-28) クラウド／GitHubセキュリティ情報まとめ（2026年12月版） 本記事では、GitHub Security BlogおよびGoogle Cloud（…"
+        },
         {
           "title": "AWS Cloud Questの生成AIプラクティショナー全10課題をやってみた! | Zenet Tech Blog",
           "link": "https://media.zenet-web.co.jp/entry/2026/12/28/000000",
@@ -134,52 +176,38 @@
           "source": "Qiita AWSタグ",
           "published": "2026-12-27T12:52:47",
           "excerpt": "サーバーのCPUやメモリが正常でも、「利用者から見るとサイトが開けない」ということは起こります。DNSの設定ミス、証明書の期限切れ、CDNの不具合などは、サーバー側のメトリクスだけでは気づけません。…"
-        },
-        {
-          "title": "【Terraform】dataソースの使い方：既存のVPCや最新のAMIを参照する",
-          "link": "https://qiita.com/ham-nao/items/971ea60e88f25533fe1f",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-27T12:51:16",
-          "excerpt": "Terraformで新しいリソースを作るとき、「既存のVPCの中に作りたい」「最新のAMIを使いたい」「今のAWSアカウントIDを知りたい」といった場面があります。こうした値をコードに直接書くと、環境が変わるたびに書き換えが必要になります。…"
-        },
-        {
-          "title": "CloudWatchの勉強をするつもりが、またIAMの勉強になった話【AWS・Terraform】",
-          "link": "https://zenn.dev/nictechcloud/articles/962e602d6a0c1e",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-27T10:58:39",
-          "excerpt": "AWSを触っていると、何かと登場するIAM。「え、またIAMかよ……」 正直、そう思うことがよくあります（笑）。前回の記事では、Pythonを使ってWebサイトのHTTPステータスコードを確認するLambda関数を作成しました。…"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "しつこく営業→AI顧客「警察呼びますよ」　609人の銀行員が挑んだロープレ大会の結果は　裏側を聞いた",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004412/",
-      "source": "ITmedia NEWS",
-      "published": "2026-12-27T22:20:00",
-      "excerpt": "全国の第二地方銀行24行から609人の行員がエントリーしたAI営業ロープレ大会。テストでは、しつこい営業にAIが「警察呼びますよ」と怒る一幕もあったという。大会の様子や顧客AIの開発の裏側を取材した。"
+      "title": "AWS Quick for industries でエネルギー運用の意思決定をレビューする",
+      "link": "https://aws.amazon.com/jp/blogs/news/reviewing-energy-operation-decisions-with-aws-quick-for-industries/",
+      "source": "AWS 公式ブログ（日本語）",
+      "published": "2026-12-28T02:06:00",
+      "excerpt": "AWS Quick for industries のエネルギー向けプラグインを使い、合成データの例で、坑井の生産履歴のレビュー、原油カーゴのスクリーニング、繰り返し発生するタービン故障の優先順位付けを行う手順を紹介します。…"
     },
     {
-      "title": "トランプ大統領、共和党にチップ輸出法案で台湾攻撃が「不可避」になると警告",
-      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch（英語）",
-      "published": "2026-12-27T22:15:00",
-      "excerpt": "伝えられるところによると、ドナルド・トランプ大統領に代わって送られたメッセージは、新たな半導体輸出規制は「文字通り第三次世界大戦につながる可能性がある」と議会共和党に警告していた。"
+      "title": "AWS Quick for Industries で金融サービスのワークフローを加速する",
+      "link": "https://aws.amazon.com/jp/blogs/news/accelerating-financial-services-workflows-with-aws-quick-for-industries/",
+      "source": "AWS 公式ブログ（日本語）",
+      "published": "2026-12-28T02:05:00",
+      "excerpt": "AWS Quick for industries の金融サービス向けスターターパッケージを紹介します。…"
     },
     {
-      "title": "ドゥームスクロールに飽きましたか？代わりにこれらのアプリを試してください",
-      "link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-      "source": "TechCrunch（英語）",
-      "published": "2026-12-27T22:00:00",
-      "excerpt": "運命スクロールのサイクルを断ち切るのは難しいですが、魅力的で生産的なコンテンツにより多くの時間を費やすのに役立つアプリはたくさんあります。"
+      "title": "AWS Quick の Automotive Customer Intelligence で、メディア投資の精度を高める",
+      "link": "https://aws.amazon.com/jp/blogs/news/make-smarter-media-investments-with-automotive-customer-intelligence-in-aws-quick/",
+      "source": "AWS 公式ブログ（日本語）",
+      "published": "2026-12-28T02:04:00",
+      "excerpt": "AWS Quick の自動車業界向けユースケース Automotive Customer Intelligence を使うと、AWS Clean Rooms を通じて、OEM、ディーラー、金融会社、メディアパートナーがファーストパーティデー…"
     },
     {
-      "title": "ITエンジニア注目トレンドを総まとめ！週間ニュースランキングTOP10【12/18～12/24】",
-      "link": "https://codezine.jp/article/detail/30840",
-      "source": "CodeZine",
-      "published": "2026-12-27T22:00:00",
-      "excerpt": "毎日更新される、CodeZine、DeveloperZine、ProductZineの最新ニュースから、注目を集めたトピックスを紹介する本ランキング。今回は2026年12月18日～12月24日までの人気ランキングを発表します。"
+      "title": "EchoStar が AWS Quick で全従業員の AI 活用を実現した方法",
+      "link": "https://aws.amazon.com/jp/blogs/news/how-echostar-put-ai-in-every-employees-hands-with-aws-quick/",
+      "source": "AWS 公式ブログ（日本語）",
+      "published": "2026-12-28T02:03:00",
+      "excerpt": "Boost Mobile、DISH、Sling、Hughes を擁する EchoStar は、すべての従業員が AI を利用できるようにする目標を掲げ、538 の基準での評価を経て AWS Quick を選定しました。…"
     }
   ]
 }
