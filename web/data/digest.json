@@ -1,49 +1,63 @@
 {
-  "generated_at": "2026-12-30T20:58:38",
+  "generated_at": "2026-12-31T01:28:48",
   "window_hours": 24,
-  "total": 99,
+  "total": 100,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が14件。AIエージェントに返金や発注を任せるなら、「1回の対応で3件まで」のような上限を付けたくなります。AWS Greenlightは、文章の手順書から、そうしたルールを作ってくれる試用版のサービスです。気になったのは、次の点です。…",
+      "summary": "生成AIの新着が15件。やったこと 対象: 検証用の小さな Web 環境 (CDN、ロードバランサー、コンテナ、データベース、ファイルストレージ) 範囲: Well-Architected Framework の「セキュリティ」と「信頼性」の 2 つの柱 方法:…",
       "articles": [
         {
-          "title": "AIエージェントに「返金は3件まで」と上限を付けるときの注意点。AWS Greenlightで試すと、同時に実行したとき上限を超えた",
-          "link": "https://qiita.com/Haradasn/items/6e66e8268a4ecb0dc060",
+          "title": "生成AIを使用して、構成図作成、AI エージェントと AWS Well-Architected レビューをやってみた",
+          "link": "https://qiita.com/itouhi/items/e39c29576abe280591b4",
           "source": "Qiita AWSタグ",
-          "published": "2026-12-30T15:54:12",
-          "excerpt": "AIエージェントに返金や発注を任せるなら、「1回の対応で3件まで」のような上限を付けたくなります。AWS Greenlightは、文章の手順書から、そうしたルールを作ってくれる試用版のサービスです。気になったのは、次の点です。…"
+          "published": "2026-12-31T00:25:14",
+          "excerpt": "やったこと 対象: 検証用の小さな Web 環境 (CDN、ロードバランサー、コンテナ、データベース、ファイルストレージ) 範囲: Well-Architected Framework の「セキュリティ」と「信頼性」の 2 つの柱 方法:…"
         },
         {
-          "title": "Claude Codeのコネクタで書き込み先を事前に宣言させるフックを作ってみた",
-          "link": "https://dev.classmethod.jp/articles/claude-code-write-intent-hook/",
+          "title": "ホワイトジグソーパズルを、ピースの形だけを手がかりに、四隅から順にプログラムで解いてみました（Claude Opus 4.8 で実況）",
+          "link": "https://dev.classmethod.jp/articles/white-jigsaw-puzzle-shape-only-solver/",
           "source": "DevelopersIO",
-          "published": "2026-12-30T15:18:55",
-          "excerpt": "コネクタの書き込みを承認が必要な設定にしても、Claude Codeの確認画面では書き込み先が分かりません。…"
+          "published": "2026-12-31T00:08:52",
+          "excerpt": "色情報が一切ないピースの形だけで白いパズルを解くプログラムを作てみました。輪郭の細かさとピースサイズがいかに重要かを実験を通じて検証しています。"
         },
         {
-          "title": "2026 年の Qiita 記事振り返り ― ガバメントクラウドでの生成 AI 活用・さくらのクラウド連携・コスト最適化",
-          "link": "https://qiita.com/takeda_h/items/68f8ae1bfeac26fabded",
+          "title": "AgentCore Evaluationsのオンデマンド評価で自作エージェントの誤答を評価してみた",
+          "link": "https://dev.classmethod.jp/articles/agentcore-evaluations-on-demand-evaluation/",
+          "source": "DevelopersIO",
+          "published": "2026-12-31T00:00:14",
+          "excerpt": "Amazon Bedrock AgentCore Evaluationsのオンデマンド評価で、社内規程に答えるAIエージェントの正しい回答と誤答を採点しました。…"
+        },
+        {
+          "title": "Amazon Bedrockクロスリージョン推論入門：jp.とglobal.推論プロファイルの選び方",
+          "link": "https://qiita.com/IT-love-pug/items/a2873360f790b7ec44b8",
           "source": "Qiita AWSタグ",
-          "published": "2026-12-30T14:11:50",
-          "excerpt": "2026 年 1 月に基幹業務システムのガバメントクラウド AWS 環境への移行が完了し、今年は本格的に運用に携わる 1 年となりました。おかげさまで大きなトラブルもなく、無事に 1 年を過ごせたと思います。…"
-        },
-        {
-          "title": "Alibaba Cloud、ブログで100万トークン入力とRAGのコスト比較と使い分けを解説",
-          "link": "https://codezine.jp/article/detail/30799",
-          "source": "CodeZine",
-          "published": "2026-12-30T08:00:00",
-          "excerpt": "Alibaba Cloud、ブログで100万トークン入力とRAGのコスト比較と使い分けを解説"
+          "published": "2026-12-30T23:17:13",
+          "excerpt": "Amazon BedrockでモデルIDの先頭に jp.や global.が付いているのを見たことはありませんか。これは**クロスリージョン推論（CRIS）**の推論プロファイルIDです。…"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が13件。以前、Aurora PostgreSQLの監査ログをCloudWatch Logsへ出力する方法を調べた内容を公開しています。この設定では、実行したSQLの本文がそのままCloudWatch Logsに保存されることを確認しました。…",
+      "summary": "クラウドの新着が15件。背景・目的 Spark のジョブを Kubernetes の上で動かすとき、AWS には EMR on EKS というサービスがあります。…",
       "articles": [
+        {
+          "title": "EMR on EKS と自前の Spark on EKS を1つのクラスタで流し比べてみた",
+          "link": "https://qiita.com/zumax/items/cc8ffd71357ef4dee649",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-31T01:04:35",
+          "excerpt": "背景・目的 Spark のジョブを Kubernetes の上で動かすとき、AWS には EMR on EKS というサービスがあります。…"
+        },
+        {
+          "title": "NIST – 暗号アルゴリズムの移行",
+          "link": "https://csrc.nist.gov/projects/crypto-transitions",
+          "source": "Hacker News（英語）",
+          "published": "2026-12-30T22:47:32",
+          "excerpt": "記事の URL: https://csrc.nist.gov/projects/crypto-transitions コメント URL: https://news.ycombinator.com/item?…"
+        },
         {
           "title": "Aurora PostgreSQLの監査ログに顧客データを残さないために試したこと",
           "link": "https://qiita.com/masno_soy/items/053f37ddb277a3be7ea8",
@@ -57,63 +71,63 @@
           "source": "Qiita AWSタグ",
           "published": "2026-12-30T15:54:36",
           "excerpt": "AWS Lambda MicroVMsは、メモリの中身を残したまま止めて、次のリクエストで再開できるVMです。AIエージェントの作業場所に使うなら、気になるのは次の3つでした。…"
-        },
-        {
-          "title": "【AWS SAM】でサーバーレスなToDoアプリを構築する",
-          "link": "https://qiita.com/jyas-protein/items/9812c70808be5a1b97ef",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-30T14:39:42",
-          "excerpt": "はじめに 今回は、前々回の記事でSSTを使って構築したサーバーレスなToDoアプリを、AWS SAMで全く同じ構成で構築してみました。…"
-        },
-        {
-          "title": "AWS DMSでAurora PostgreSQLからElastiCache Valkeyへ同期できるか検証した",
-          "link": "https://zenn.dev/s_t_taka/articles/f819bf6551d9bb",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-30T14:24:22",
-          "excerpt": "DMSのターゲットにEngineName=redisを指定することで、Aurora PostgreSQLからElastiCache Valkey 9.2への初期コピーと、INSERT・UPDATE・DELETEの反映を確認できました。…"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が4件。組織レベルのIAM Access Analyzerの検出結果は、Security Hub CSPMでリソースのあるアカウントのIDを指定しても表示されません。その理由と、リソースIDなどで絞り込む方法をまとめました。",
+      "summary": "セキュリティの新着が7件。静的認証情報の完全撤廃とゼロトラストアーキテクチャの推進において、避けて通れないのが「シークレット管理プレーンをどこに置くか」という設計トレードオフです。…",
       "articles": [
         {
-          "title": "Security Hub CSPMでIAM Access Analyzerの検出結果を絞るならリソースIDを使おう",
-          "link": "https://dev.classmethod.jp/articles/iam-access-analyzer-security-hub-cspm-filter-resource-account/",
-          "source": "DevelopersIO",
-          "published": "2026-12-30T11:51:18",
-          "excerpt": "組織レベルのIAM Access Analyzerの検出結果は、Security Hub CSPMでリソースのあるアカウントのIDを指定しても表示されません。その理由と、リソースIDなどで絞り込む方法をまとめました。"
-        },
-        {
-          "title": "HN を表示: セキュリティ上の理由から休日に閉鎖された Web サイト",
-          "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-          "source": "Hacker News（英語）",
-          "published": "2026-12-30T10:37:45",
-          "excerpt": "記事の URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ コメント URL: https://news.ycombinator.com/item?…"
-        },
-        {
-          "title": "Krebsonsecurity.com の 17 歳の誕生日おめでとう",
-          "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-          "source": "Hacker News（英語）",
-          "published": "2026-12-29T23:33:38",
-          "excerpt": "記事の URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ コメント URL: https://news.…"
-        },
-        {
-          "title": "AWS IAMのユーザー・ロール・ポリシーの違いが曖昧だったので整理してみた",
-          "link": "https://qiita.com/19Cyndaquil99/items/01e7892fd403ec89c107",
+          "title": "IAMとVaultで実現するゼロトラスト機密情報管理の実践パターン",
+          "link": "https://qiita.com/Maku-Inc/items/33bb6a4b8bfe5ab84a65",
           "source": "Qiita AWSタグ",
-          "published": "2026-12-29T22:44:59",
-          "excerpt": "この記事は 「Solve」を体現する！Works Human Intelligence の Qiita Advent Calendar 2026 の12月20日の記事です。(遅くなり申し訳ないです！…"
+          "published": "2026-12-31T00:44:58",
+          "excerpt": "静的認証情報の完全撤廃とゼロトラストアーキテクチャの推進において、避けて通れないのが「シークレット管理プレーンをどこに置くか」という設計トレードオフです。…"
+        },
+        {
+          "title": "USG ポスト量子暗号に関するフォローアップ共同声明",
+          "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+          "source": "はてなブックマーク（テクノロジー）",
+          "published": "2026-12-30T23:27:25",
+          "excerpt": "国家情報長官室 国家サイバー長官室 国家安全保障局 サイバーセキュリティおよびインフラ安全保障局 国立標準技術研究所 USG ポスト量子暗号に関するフォローアップ共同声明 最近の共同声明で述べたように、..."
+        },
+        {
+          "title": "NIST – 暗号アルゴリズムの移行",
+          "link": "https://csrc.nist.gov/projects/crypto-transitions",
+          "source": "Hacker News（英語）",
+          "published": "2026-12-30T22:47:32",
+          "excerpt": "記事の URL: https://csrc.nist.gov/projects/crypto-transitions コメント URL: https://news.ycombinator.com/item?…"
+        },
+        {
+          "title": "「Windows+R」は押さないで！　2026年によく読まれた10本に見るセキュリティの新常識【年間ランキング】",
+          "link": "https://www.itmedia.co.jp/enterprise/articles/2612/31/news006.html",
+          "source": "ITmedia エンタープライズ",
+          "published": "2026-12-30T22:00:00",
+          "excerpt": "「ITmedia エンタープライズ」で2026年によく読まれたセキュリティ記事トップ10を振り返ります。被害の公表が続いた1年に、読者の関心はどこに集まったのでしょうか。"
         }
       ]
     },
     {
       "id": "data",
       "label": "データ分析",
-      "summary": "データ分析の新着が2件。QuickSightは、資格勉強で名前と役割は覚えていても、実際にダッシュボードを作ったことはないし、サービスに触れたこともありませんでした。…",
+      "summary": "データ分析の新着が4件。背景・目的 Spark のジョブを Kubernetes の上で動かすとき、AWS には EMR on EKS というサービスがあります。…",
       "articles": [
+        {
+          "title": "EMR on EKS と自前の Spark on EKS を1つのクラスタで流し比べてみた",
+          "link": "https://qiita.com/zumax/items/cc8ffd71357ef4dee649",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-31T01:04:35",
+          "excerpt": "背景・目的 Spark のジョブを Kubernetes の上で動かすとき、AWS には EMR on EKS というサービスがあります。…"
+        },
+        {
+          "title": "SteamOSにAnubisをインストールする方法",
+          "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+          "source": "Hacker News（英語）",
+          "published": "2026-12-30T23:00:52",
+          "excerpt": "記事の URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ コメント URL: https://news.ycombinator.com/item?…"
+        },
         {
           "title": "QuickSightでAthenaのデータを可視化してみた。権限設定でつまずいた話",
           "link": "https://zenn.dev/sf_tech_1026/articles/quicksight-data-visualization",
@@ -133,46 +147,67 @@
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が1件。GitHub、パブリックモニタリングで汎用パターンのシークレットのアラートに対応",
+      "summary": "開発ツールの新着が4件。やったこと 対象: 検証用の小さな Web 環境 (CDN、ロードバランサー、コンテナ、データベース、ファイルストレージ) 範囲: Well-Architected Framework の「セキュリティ」と「信頼性」の 2 つの柱 方法:…",
       "articles": [
         {
-          "title": "GitHub、パブリックモニタリングで汎用パターンのシークレットのアラートに対応",
-          "link": "https://codezine.jp/article/detail/30807",
+          "title": "生成AIを使用して、構成図作成、AI エージェントと AWS Well-Architected レビューをやってみた",
+          "link": "https://qiita.com/itouhi/items/e39c29576abe280591b4",
+          "source": "Qiita AWSタグ",
+          "published": "2026-12-31T00:25:14",
+          "excerpt": "やったこと 対象: 検証用の小さな Web 環境 (CDN、ロードバランサー、コンテナ、データベース、ファイルストレージ) 範囲: Well-Architected Framework の「セキュリティ」と「信頼性」の 2 つの柱 方法:…"
+        },
+        {
+          "title": "GitHub、シークレットスキャンでConfluent CloudのAPIシークレット検出に対応",
+          "link": "https://codezine.jp/article/detail/30808",
           "source": "CodeZine",
-          "published": "2026-12-30T00:00:00",
-          "excerpt": "GitHub、パブリックモニタリングで汎用パターンのシークレットのアラートに対応"
+          "published": "2026-12-31T00:00:00",
+          "excerpt": "GitHub、シークレットスキャンでConfluent CloudのAPIシークレット検出に対応"
+        },
+        {
+          "title": "2026 年の AWS CDK 活動まとめ",
+          "link": "https://zenn.dev/go_to_k/articles/cdk-ecosystem-2026-summary",
+          "source": "Zenn AWSトピック",
+          "published": "2026-12-30T23:26:46",
+          "excerpt": "2026 年は、AWS CDK に関する様々な活動ができました。…"
+        },
+        {
+          "title": "コスト削減のために Terraform destroy で検証環境を削除する：AI と組むときの落とし穴と分担",
+          "link": "https://zenn.dev/harieshokunin/articles/terraform-destroy-staging-teardown",
+          "source": "Zenn AWSトピック",
+          "published": "2026-12-30T18:14:03",
+          "excerpt": "使われなくなった stg 環境（ECS / Aurora / CloudFront / Lambda@Edge / Auth0 / S3 など）を terraform destroy で削除しました。…"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "トランプ政権には科学政策はない。それは4つあります",
-      "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
-      "source": "Ars Technica（英語）",
-      "published": "2026-12-30T20:12:33",
-      "excerpt": "政府の科学に対するアプローチは必要以上に混乱している。"
+      "title": "AWS SAA対策 #17｜Multi-AZ・Multi-Region・バックアップの違い｜障害対策とRTO・RPOを図解",
+      "link": "https://zenn.dev/yasashii_pc/articles/aws-saa-17-multi-az-region-backup-dr",
+      "source": "Zenn AWSトピック",
+      "published": "2026-12-31T01:07:25",
+      "excerpt": "ある朝、架空SNS「LinkUp」にこんなトラブルが発生しました。…"
     },
     {
-      "title": "RSS は最高のソーシャル メディア ネットワーク/プラットフォーム/プロトコルです",
-      "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "source": "Hacker News（英語）",
-      "published": "2026-12-30T20:12:23",
-      "excerpt": "記事の URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.…"
+      "title": "[アップデート] Amazon Cognito の AdminResetUserPassword に MessageAction が追加され、リセットのメッセージを送らない指定ができるようになりました",
+      "link": "https://dev.classmethod.jp/articles/cognito-adminresetuserpassword-messageaction/",
+      "source": "DevelopersIO",
+      "published": "2026-12-31T00:13:09",
+      "excerpt": "システムの仕様でサイレントリセットみたいなことをしたい要件に対応できるように"
     },
     {
-      "title": "ターミナルグラフィックスキット",
-      "link": "https://www.tgk.dev/",
-      "source": "Hacker News（英語）",
-      "published": "2026-12-30T19:51:05",
-      "excerpt": "記事の URL: https://www.tgk.dev/ コメント URL: https://news.ycombinator.com/item?id=51123381 ポイント: 11 コメント数: 5"
+      "title": "人による改ざん・捏造・隠蔽はAIで検知できるのか：現在地と展望 | ヘッドウォータースのフィード",
+      "link": "https://zenn.dev/headwaters/articles/4c51a24fcead21",
+      "source": "企業テックブログまとめ",
+      "published": "2026-12-31T00:00:06",
+      "excerpt": "製造業では、検査成績書や試験データの書き換えが繰り返し公表されています。…"
     },
     {
-      "title": "constantterm/gln での 2 つの素なリーマン仮説の証明、Challenge.lean なし",
-      "link": "https://massr.net/maths/two-synthetic-rh/",
-      "source": "Hacker News（英語）",
-      "published": "2026-12-30T19:38:51",
-      "excerpt": "記事の URL: https://massr.net/maths/two-synthetic-rh/ コメント URL: https://news.ycombinator.com/item?…"
+      "title": "【2026年 年間ランキング】エンジニアが最も注目したニュースは？ ──CodeZine人気ニュースTOP20",
+      "link": "https://codezine.jp/article/detail/30811",
+      "source": "CodeZine",
+      "published": "2026-12-31T00:00:00",
+      "excerpt": "2026年1月1日～2026年12月24日の間に掲載したニュースを、CodeZine編集部が独自に点数付けし、ランキング化しました。本記事ではその中からトップ20を発表します。2026年は、どのようなトピックに注目が集まったのでしょうか？"
     }
   ]
 }
