@@ -1,14 +1,21 @@
 {
-  "generated_at": "2027-01-01T02:58:28",
+  "generated_at": "2027-01-01T10:35:41",
   "window_hours": 24,
-  "total": 102,
+  "total": 93,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が22件。2027年1月1日 今日のQiitaトレンド記事をポッドキャストで聴こう！AIエージェント AWS 生成AI ClaudeCode AI 前日夜の最新トレンド記事のAIポッドキャストを毎日朝7時に更新しています。…",
+      "summary": "生成AIの新着が17件。Databricks の Genie Agents に 2026 年 12 月に追加された subagent 機能を検証しました。…",
       "articles": [
+        {
+          "title": "[新機能]Databricks の Genie Agents で subagent を使って質問を複数の Agent に振り分けてみた",
+          "link": "https://dev.classmethod.jp/articles/databricks-genie-agents-subagent-routing/",
+          "source": "DevelopersIO",
+          "published": "2027-01-01T05:36:12",
+          "excerpt": "Databricks の Genie Agents に 2026 年 12 月に追加された subagent 機能を検証しました。…"
+        },
         {
           "title": "AGENTS.mdでAIに「調査だけ」と伝えるには？｜本日のQiitaトレンド 27.01.01｜1/1のQiitaトレンド20本をポッドキャストで",
           "link": "https://qiita.com/ennagara128/items/8ba47554089459584022",
@@ -24,61 +31,68 @@
           "excerpt": "記事の URL: https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling コメント URL: https://news.ycombinator.com/item?…"
         },
         {
-          "title": "APIキーを保存せずにGitHub ActionsからClaude APIを呼び出せる？Workload Identity Federationで検証してみた",
-          "link": "https://dev.classmethod.jp/articles/github-actions-claude-api-workload-identity-federation/",
-          "source": "DevelopersIO",
-          "published": "2027-01-01T00:30:22",
-          "excerpt": "Workload Identity Federation（WIF）を使い、APIキーを保存せずにGitHub ActionsからClaude APIを呼び出せるかを検証しました。…"
-        },
-        {
-          "title": "OpenCode デスクトップ版で AI エージェントが内蔵ブラウザーを操作できるようになったので試してみた",
-          "link": "https://dev.classmethod.jp/articles/opencode-desktop-browser/",
-          "source": "DevelopersIO",
-          "published": "2026-12-31T22:00:26",
-          "excerpt": "OpenCode デスクトップ版の内蔵ブラウザーを AI エージェントに操作させてみました。"
+          "title": "Claude Codeと組み合わせるおすすめツール6選 | Docker",
+          "link": "https://www.docker.com/ja-jp/blog/best-tools-claude-code/",
+          "source": "はてなブックマーク（テクノロジー）",
+          "published": "2027-01-01T01:10:06",
+          "excerpt": "Claude Codeと組み合わせるのに最適なツールは、分離環境としてのDocker Sandboxes、最新のライブラリドキュメントを取得するContext7、編集のたびに型エラーを検出する公式言語サーバープラグイン、ブラウザーでの確認に…"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が4件。あけまして、おめでとう",
+      "summary": "クラウドの新着が7件。はじめに AWS でサーバーレス開発を始めるとき、API Gateway と並んで主役になるのが AWS Lambda（ラムダ） です。名前はよく聞くけれど、 「EC2 や ECS と何が違うの？」 「よく聞く『コールドスタート』って何？…",
       "articles": [
         {
-          "title": "[アップデート] Amazon RDS のブルー/グリーンデプロイメントでグリーン環境を別の AWS KMS キーで暗号化できるようになりました",
-          "link": "https://dev.classmethod.jp/articles/amazon-rds-blue-green-encryption-changes/",
-          "source": "DevelopersIO",
-          "published": "2027-01-01T00:56:13",
-          "excerpt": "あけまして、おめでとう"
-        },
-        {
-          "title": "【動画つき】S3で403。権限は付けたのに、どこを見る？【ずんだもんで学ぶAWS #8】",
-          "link": "https://qiita.com/NaokinTV/items/043a4d4bb118f7ec8aee",
+          "title": "【図解】AWS Lambdaとは？仕組み・コールドスタート・定番アーキテクチャまで入門者が押さえるべきポイントを徹底解説",
+          "link": "https://qiita.com/T3pp31/items/4664d3f3d623045ea3e1",
           "source": "Qiita AWSタグ",
-          "published": "2026-12-31T15:19:23",
-          "excerpt": "「ずんだもんで学ぶAWS」シリーズの8回目です。わかったつもりでいたのに、ふとした時に「あれ、どっちだっけ？」って迷う。そんなシーンを取り上げて、2分の動画と記事にしています。今回は S3 の 403。ファイルはあるし、権限も付けたはず。…"
+          "published": "2027-01-01T09:57:01",
+          "excerpt": "はじめに AWS でサーバーレス開発を始めるとき、API Gateway と並んで主役になるのが AWS Lambda（ラムダ） です。名前はよく聞くけれど、 「EC2 や ECS と何が違うの？」 「よく聞く『コールドスタート』って何？…"
         },
         {
-          "title": "CloudFront FunctionsでWordPress REST APIの読み取りだけをフェイルオーバーする",
-          "link": "https://zenn.dev/hideokamoto/books/wp-read-failover-cloudfront",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-31T15:05:19",
-          "excerpt": "EC2 1 台で動かしている WordPress の REST API を対象に、EC2 が止まっているあいだだけ、読み取りを読み取り専用のフォールバック先（Lambda 関数 URL）へ切り替える構成を CloudFront の上に作りま…"
+          "title": "身に覚えのないS3の料金増加の原因はDatabricks Free Editionに残した1分ごとの更新だった話",
+          "link": "https://dev.classmethod.jp/articles/databricks-free-edition-s3-cost-increase/",
+          "source": "DevelopersIO",
+          "published": "2027-01-01T09:08:08",
+          "excerpt": "検証用AWSアカウントのS3料金が急増した原因を調査しました。放置していたDatabricksのストリーミングテーブルが1分ごとに更新され、リージョン間でのアクセスが増加していたことが判明。…"
         },
         {
-          "title": "米NSAなど5機関、AIで弱体化した現行暗号を名指し公表。あと4年許容から直ちに非推奨など、耐量子暗号移行が3年～8年前倒し | テクノエッジ TechnoEdge",
-          "link": "https://www.techno-edge.net/article/2026/12/31/6200.html",
-          "source": "はてなブックマーク（テクノロジー）",
-          "published": "2026-12-31T09:29:55",
-          "excerpt": "AnthropicとOpenAIの未公開AIモデルが、現行の公開鍵暗号方式に弱点を発見した件に続報がありました。"
+          "title": "Amazon Aurora DSQLがセーブポイントをサポート、トランザクションの部分的な取り消しが可能に",
+          "link": "https://codezine.jp/article/detail/30809",
+          "source": "CodeZine",
+          "published": "2027-01-01T08:00:00",
+          "excerpt": "Amazon Aurora DSQLがセーブポイントをサポート、トランザクションの部分的な取り消しが可能に"
+        },
+        {
+          "title": "EC2からS3へのファイル連携に必要なIAMロール",
+          "link": "https://qiita.com/shungimo/items/8b196748c112e8f30c50",
+          "source": "Qiita AWSタグ",
+          "published": "2027-01-01T07:44:27",
+          "excerpt": "はじめに AWS利用する際に、EC2インスタンスとS3間のファイル連携処理がよく利用されたですが、実際にファイル連携接続する際に必要最小限のアクセス権限を付与する必要があります。…"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が12件。あけまして、おめでとう",
+      "summary": "セキュリティの新着が8件。はじめに AWS利用する際に、EC2インスタンスとS3間のファイル連携処理がよく利用されたですが、実際にファイル連携接続する際に必要最小限のアクセス権限を付与する必要があります。…",
       "articles": [
+        {
+          "title": "EC2からS3へのファイル連携に必要なIAMロール",
+          "link": "https://qiita.com/shungimo/items/8b196748c112e8f30c50",
+          "source": "Qiita AWSタグ",
+          "published": "2027-01-01T07:44:27",
+          "excerpt": "はじめに AWS利用する際に、EC2インスタンスとS3間のファイル連携処理がよく利用されたですが、実際にファイル連携接続する際に必要最小限のアクセス権限を付与する必要があります。…"
+        },
+        {
+          "title": "AWS アシスタント、IAMアクセス許可なしでも一般的なガイダンスを利用可能に",
+          "link": "https://codezine.jp/article/detail/30787",
+          "source": "CodeZine",
+          "published": "2027-01-01T04:00:00",
+          "excerpt": "AWS アシスタント、IAMアクセス許可なしでも一般的なガイダンスを利用可能に"
+        },
         {
           "title": "[アップデート] Amazon RDS のブルー/グリーンデプロイメントでグリーン環境を別の AWS KMS キーで暗号化できるようになりました",
           "link": "https://dev.classmethod.jp/articles/amazon-rds-blue-green-encryption-changes/",
@@ -92,28 +106,21 @@
           "source": "The Register（英語）",
           "published": "2026-12-31T17:17:01",
           "excerpt": "セキュリティチームの皆さん、申し訳ありません: やるべきことがたくさんあります"
-        },
-        {
-          "title": "IAM Access Analyzerで最小権限のポリシーを作る ― CloudTrailの履歴から生成する手順と注意点",
-          "link": "https://zenn.dev/banana/articles/a3feb3b1e4b793",
-          "source": "Zenn AWSトピック",
-          "published": "2026-12-31T17:14:16",
-          "excerpt": "IAMポリシーを作るとき、「とりあえず * で動かして、あとで絞ろう」と考えたことはないでしょうか。でも「あとで」はなかなか来ませんし、どの権限が本当に必要なのかを、手で調べるのは大変です。…"
-        },
-        {
-          "title": "【動画つき】つながらない。セキュリティグループとネットワークACL、どっちを見る？【ずんだもんで学ぶAWS #7】",
-          "link": "https://qiita.com/NaokinTV/items/2604d7eb7aa1aa2a0c4c",
-          "source": "Qiita AWSタグ",
-          "published": "2026-12-31T15:19:01",
-          "excerpt": "「ずんだもんで学ぶAWS」シリーズの7回目です。わかったつもりでいたのに、ふとした時に「あれ、どっちだっけ？」って迷う。そんなシーンを取り上げて、2分の動画と記事にしています。今回はセキュリティグループとネットワーク ACL。…"
         }
       ]
     },
     {
       "id": "data",
       "label": "データ分析",
-      "summary": "データ分析の新着が4件。Ductusで、DynamoDB に記録した電力量データを、日本時間の日付で日別・月別に集計し、Grafana で可視化する方法です。タイムゾーン指定の重要性や、実装時の注意点を、ダミーデータを使った検証結果とともにまとめました。",
+      "summary": "データ分析の新着が4件。2026年12月のAWSデータ分析アップデートを紹介します。Amazon AthenaはDuckDBベースの新エンジン（プレビュー）で最大2倍高速、最大50%低コストに。…",
       "articles": [
+        {
+          "title": "クラスメソッド データアナリティクス通信(AWSデータ分析編) – 2027年1月号 #AWSreInvent",
+          "link": "https://dev.classmethod.jp/articles/cm-news-analytics-202701/",
+          "source": "DevelopersIO",
+          "published": "2027-01-01T03:42:06",
+          "excerpt": "2026年12月のAWSデータ分析アップデートを紹介します。Amazon AthenaはDuckDBベースの新エンジン（プレビュー）で最大2倍高速、最大50%低コストに。…"
+        },
         {
           "title": "[Grafana] Ductus で、DynamoDB の電力データを日別・月別に集計してみました",
           "link": "https://dev.classmethod.jp/articles/grafana-ductus-dynamodb-daily-monthly-energy-timezone/",
@@ -134,21 +141,28 @@
           "source": "The Register（英語）",
           "published": "2026-12-31T14:09:47",
           "excerpt": "インディーズ ブラウザがアルファ版に達し、現状の代替となる"
-        },
-        {
-          "title": "[Grafana] Ductus で、DynamoDB の最新値を部屋ごとにアラートで監視し、Slack に通知してみました",
-          "link": "https://dev.classmethod.jp/articles/grafana-ductus-dynamodb-multi-dimensional-alert-slack/",
-          "source": "DevelopersIO",
-          "published": "2026-12-31T07:50:10",
-          "excerpt": "DynamoDB のセンサーデータを Grafana のアラート機能で監視し、Slack に通知する仕組みを Ductus を使って構築しました。部屋ごとに温度を評価する多次元アラートの実装方法と、設定ファイルでの運用について紹介します。"
         }
       ]
     },
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が4件。あけまして、おめでとう",
+      "summary": "開発ツールの新着が4件。AWS Client VPN に接続できたのに、社内アプリだけタイムアウトする。そんなとき、まず端末がどの経路を選んだかを調べると、AWS 側で確認する範囲を絞れます。…",
       "articles": [
+        {
+          "title": "AWS Client VPN 接続後も一部の宛先に届かないときの切り分け方｜Linux の ip route get",
+          "link": "https://qiita.com/azizfaridf/items/4362b9669b1ff5e495ab",
+          "source": "Qiita AWSタグ",
+          "published": "2027-01-01T09:56:53",
+          "excerpt": "AWS Client VPN に接続できたのに、社内アプリだけタイムアウトする。そんなとき、まず端末がどの経路を選んだかを調べると、AWS 側で確認する範囲を絞れます。…"
+        },
+        {
+          "title": "Codex Desktop は、分析を無効にして生の Git 差分を分析に送信します",
+          "link": "https://github.com/openai/codex/issues/71902",
+          "source": "Hacker News（英語）",
+          "published": "2027-01-01T07:21:10",
+          "excerpt": "記事の URL: https://github.com/openai/codex/issues/71902 コメント URL: https://news.ycombinator.com/item?…"
+        },
         {
           "title": "[アップデート] Amazon RDS のブルー/グリーンデプロイメントでグリーン環境を別の AWS KMS キーで暗号化できるようになりました",
           "link": "https://dev.classmethod.jp/articles/amazon-rds-blue-green-encryption-changes/",
@@ -162,52 +176,38 @@
           "source": "DevelopersIO",
           "published": "2027-01-01T00:30:22",
           "excerpt": "Workload Identity Federation（WIF）を使い、APIキーを保存せずにGitHub ActionsからClaude APIを呼び出せるかを検証しました。…"
-        },
-        {
-          "title": "Docker、コーディングエージェント「Cline」をSandbox内で実行する方法を公開",
-          "link": "https://codezine.jp/article/detail/30801",
-          "source": "CodeZine",
-          "published": "2026-12-31T08:00:00",
-          "excerpt": "Docker、コーディングエージェント「Cline」をSandbox内で実行する方法を公開"
-        },
-        {
-          "title": "git worktreeを作った順に並べる | 株式会社マインディア テックブログのフィード",
-          "link": "https://zenn.dev/minedia/articles/4a966960b6de1b",
-          "source": "企業テックブログまとめ",
-          "published": "2026-12-31T04:01:11",
-          "excerpt": "git worktree list は、作った順には並びません。…"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "【AWSアカウント】閉じて90日以内なら自分で再開できる。SCPで止める前に見る5点",
-      "link": "https://qiita.com/RyugaMisono/items/42154f544e40de55874f",
-      "source": "Qiita AWSタグ",
-      "published": "2027-01-01T02:53:34",
-      "excerpt": "2026年12月23日、閉じたAWSアカウントを、AWSサポートに連絡せず自分で再開できるようになりました。ただし再開できる条件は、誰がどのアカウントを閉じたかで分かれます。…"
-    },
-    {
-      "title": "リザーブドインスタンス(RI)とSavings Plansの違い",
-      "link": "https://qiita.com/landomizer/items/82c53d5a96c9d381b3d5",
-      "source": "Qiita AWSタグ",
-      "published": "2027-01-01T02:20:07",
-      "excerpt": "はじめに AWS SAA(C-03)を勉強しているときに、インスタンスを割安で使えるリザーブドインスタンス(RI)とSaving Plansを知りましたが、この2つの違いが分からなかったのでまとめました。…"
-    },
-    {
-      "title": "【AWS認定】CloudOps Engineer – Associate（SOA-C03）チートシート",
-      "link": "https://qiita.com/kawbow/items/3fb26966806bc0c80feb",
-      "source": "Qiita AWSタグ",
-      "published": "2027-01-01T02:07:51",
-      "excerpt": "👋はじめに AWS認定資格の学習で整理したチートシートを、資格ごとに記事としてまとめています。…"
-    },
-    {
-      "title": "1926 年の興味深い研究",
-      "link": "https://bcmullins.github.io/research-from-1926/",
+      "title": "そうですね、私の論文の問題はおそらくもう解決されました",
+      "link": "https://juliptic.github.io/posts/2026/12/welp/",
       "source": "Hacker News（英語）",
-      "published": "2027-01-01T01:27:11",
-      "excerpt": "記事の URL: https://bcmullins.github.io/research-from-1926/ コメント URL: https://news.ycombinator.com/item?…"
+      "published": "2027-01-01T09:35:36",
+      "excerpt": "記事の URL: https://juliptic.github.io/posts/2026/12/welp/ コメント URL: https://news.ycombinator.com/item?…"
+    },
+    {
+      "title": "オルタナティブ AI アクセラレーターの台頭",
+      "link": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+      "source": "The Register（英語）",
+      "published": "2027-01-01T09:14:00",
+      "excerpt": "集中力を高めて資金を増やすには、GPU 不足ほど重要なものはありません"
+    },
+    {
+      "title": "Amazonで販売されているおもちゃの電話には、チェックインしてテキストを送信するための隠しプログラムが組み込まれていました",
+      "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "source": "Hacker News（英語）",
+      "published": "2027-01-01T08:13:18",
+      "excerpt": "記事の URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home コメント URL: https://news.ycombinator.com/item?…"
+    },
+    {
+      "title": "[AWS] IPアドレスの管理を楽にするためにマネージドプレフィックスリストを使ってみた",
+      "link": "https://qiita.com/aki_artisan/items/7f9db5b2856fb88e48d6",
+      "source": "Qiita AWSタグ",
+      "published": "2027-01-01T07:54:39",
+      "excerpt": "固定IPアドレスを契約していない回線では、接続元のグローバルIPアドレスが変わることがあります。複数のセキュリティグループに個別のIPアドレスが記載されている場合、IPアドレスが変わった時に全ての箇所を変更しにいかなければならず大変です。…"
     }
   ]
 }
