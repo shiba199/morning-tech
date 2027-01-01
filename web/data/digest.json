@@ -1,14 +1,28 @@
 {
-  "generated_at": "2027-01-01T10:35:41",
+  "generated_at": "2027-01-01T18:38:43",
   "window_hours": 24,
-  "total": 93,
+  "total": 80,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が17件。Databricks の Genie Agents に 2026 年 12 月に追加された subagent 機能を検証しました。…",
+      "summary": "生成AIの新着が10件。Anomaly のエージェントファースト Blood は、プレアルファ版の成長痛にもかかわらず、31,000 の GitHub スターを獲得しました。",
       "articles": [
+        {
+          "title": "プログラマーが実際に楽しんでいるエージェントファーストのプログラミング言語、Blood をご紹介します",
+          "link": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+          "source": "The Register（英語）",
+          "published": "2027-01-01T16:30:00",
+          "excerpt": "Anomaly のエージェントファースト Blood は、プレアルファ版の成長痛にもかかわらず、31,000 の GitHub スターを獲得しました。"
+        },
+        {
+          "title": "RIZINを見ながら動画生成AI「BACH」で72秒の短編アニメを作ってみた",
+          "link": "https://dev.classmethod.jp/articles/bach-video-generation-ai-short-animation/",
+          "source": "DevelopersIO",
+          "published": "2027-01-01T13:16:27",
+          "excerpt": "動画を一度も作ったことがない私が、年末にRIZINを見ながら、動画生成AI「BACH」で72秒の短編アニメを作りました。…"
+        },
         {
           "title": "[新機能]Databricks の Genie Agents で subagent を使って質問を複数の Agent に振り分けてみた",
           "link": "https://dev.classmethod.jp/articles/databricks-genie-agents-subagent-routing/",
@@ -22,62 +36,48 @@
           "source": "Qiita AWSタグ",
           "published": "2027-01-01T01:42:33",
           "excerpt": "2027年1月1日 今日のQiitaトレンド記事をポッドキャストで聴こう！AIエージェント AWS 生成AI ClaudeCode AI 前日夜の最新トレンド記事のAIポッドキャストを毎日朝7時に更新しています。…"
-        },
-        {
-          "title": "リクエストからプログラムへ: vLLM-Router でのエージェント認識スケジューリング",
-          "link": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
-          "source": "Hacker News（英語）",
-          "published": "2027-01-01T01:24:45",
-          "excerpt": "記事の URL: https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling コメント URL: https://news.ycombinator.com/item?…"
-        },
-        {
-          "title": "Claude Codeと組み合わせるおすすめツール6選 | Docker",
-          "link": "https://www.docker.com/ja-jp/blog/best-tools-claude-code/",
-          "source": "はてなブックマーク（テクノロジー）",
-          "published": "2027-01-01T01:10:06",
-          "excerpt": "Claude Codeと組み合わせるのに最適なツールは、分離環境としてのDocker Sandboxes、最新のライブラリドキュメントを取得するContext7、編集のたびに型エラーを検出する公式言語サーバープラグイン、ブラウザーでの確認に…"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が7件。はじめに AWS でサーバーレス開発を始めるとき、API Gateway と並んで主役になるのが AWS Lambda（ラムダ） です。名前はよく聞くけれど、 「EC2 や ECS と何が違うの？」 「よく聞く『コールドスタート』って何？…",
+      "summary": "クラウドの新着が11件。はじめに 2026 年 12 月 2 日、Aurora PostgreSQL の「データベースブランチ」がプレビューになりました。…",
       "articles": [
         {
-          "title": "【図解】AWS Lambdaとは？仕組み・コールドスタート・定番アーキテクチャまで入門者が押さえるべきポイントを徹底解説",
-          "link": "https://qiita.com/T3pp31/items/4664d3f3d623045ea3e1",
+          "title": "本番 DB の「書き換えてよいコピー」をすぐ作れる Aurora PostgreSQL の「ブランチ」機能",
+          "link": "https://qiita.com/leomarokun/items/f50784651687a773289f",
           "source": "Qiita AWSタグ",
-          "published": "2027-01-01T09:57:01",
-          "excerpt": "はじめに AWS でサーバーレス開発を始めるとき、API Gateway と並んで主役になるのが AWS Lambda（ラムダ） です。名前はよく聞くけれど、 「EC2 や ECS と何が違うの？」 「よく聞く『コールドスタート』って何？…"
+          "published": "2027-01-01T17:13:40",
+          "excerpt": "はじめに 2026 年 12 月 2 日、Aurora PostgreSQL の「データベースブランチ」がプレビューになりました。…"
         },
         {
-          "title": "身に覚えのないS3の料金増加の原因はDatabricks Free Editionに残した1分ごとの更新だった話",
-          "link": "https://dev.classmethod.jp/articles/databricks-free-edition-s3-cost-increase/",
-          "source": "DevelopersIO",
-          "published": "2027-01-01T09:08:08",
-          "excerpt": "検証用AWSアカウントのS3料金が急増した原因を調査しました。放置していたDatabricksのストリーミングテーブルが1分ごとに更新され、リージョン間でのアクセスが増加していたことが判明。…"
+          "title": "CodeDeployを使用したECSブルーグリーンデプロイでの注意点",
+          "link": "https://zenn.dev/kotaro1117/articles/8bfe22529aa0a9",
+          "source": "Zenn AWSトピック",
+          "published": "2027-01-01T16:28:05",
+          "excerpt": "CodeDeployを使用してECSのブルーグリーンデプロイのハンズオン行った際に、設定で迷った点やデプロイが完了するまでに時間がかかった点をまとめます。…"
         },
         {
-          "title": "Amazon Aurora DSQLがセーブポイントをサポート、トランザクションの部分的な取り消しが可能に",
-          "link": "https://codezine.jp/article/detail/30809",
-          "source": "CodeZine",
-          "published": "2027-01-01T08:00:00",
-          "excerpt": "Amazon Aurora DSQLがセーブポイントをサポート、トランザクションの部分的な取り消しが可能に"
-        },
-        {
-          "title": "EC2からS3へのファイル連携に必要なIAMロール",
-          "link": "https://qiita.com/shungimo/items/8b196748c112e8f30c50",
+          "title": "【Terraform×AWS】RDSのパラメータグループを管理する：即時反映と再起動待ちの違い",
+          "link": "https://qiita.com/ham-nao/items/c9b08918ca54019946e8",
           "source": "Qiita AWSタグ",
-          "published": "2027-01-01T07:44:27",
-          "excerpt": "はじめに AWS利用する際に、EC2インスタンスとS3間のファイル連携処理がよく利用されたですが、実際にファイル連携接続する際に必要最小限のアクセス権限を付与する必要があります。…"
+          "published": "2027-01-01T16:03:54",
+          "excerpt": "はじめに Amazon RDSでPostgreSQLを運用していると、スロークエリの調査やDBの接続数の調整など、データベースの設定を変更したい場面があります。RDSでは、データベースエンジンの設定をパラメータグループで管理できます。…"
+        },
+        {
+          "title": "[CDK] API Gateway + Lambda + DynamoDB を作成してみた",
+          "link": "https://zenn.dev/toriteki121/articles/9b4b483bdc8b60",
+          "source": "Zenn AWSトピック",
+          "published": "2027-01-01T14:25:10",
+          "excerpt": "API Gateway + Lambda + DynamoDB の構成を CDK で作成する。AWS CDK実践ガイド のサンプルプログラムの Typescript バージョンっぽい感じにする。…"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が8件。はじめに AWS利用する際に、EC2インスタンスとS3間のファイル連携処理がよく利用されたですが、実際にファイル連携接続する際に必要最小限のアクセス権限を付与する必要があります。…",
+      "summary": "セキュリティの新着が3件。はじめに AWS利用する際に、EC2インスタンスとS3間のファイル連携処理がよく利用されたですが、実際にファイル連携接続する際に必要最小限のアクセス権限を付与する必要があります。…",
       "articles": [
         {
           "title": "EC2からS3へのファイル連携に必要なIAMロール",
@@ -99,21 +99,28 @@
           "source": "DevelopersIO",
           "published": "2027-01-01T00:56:13",
           "excerpt": "あけまして、おめでとう"
-        },
-        {
-          "title": "NSAはAIが弱体化した暗号アルゴリズムに名前を付け、NYEの計画をあらゆる場所で台無しにする",
-          "link": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
-          "source": "The Register（英語）",
-          "published": "2026-12-31T17:17:01",
-          "excerpt": "セキュリティチームの皆さん、申し訳ありません: やるべきことがたくさんあります"
         }
       ]
     },
     {
       "id": "data",
       "label": "データ分析",
-      "summary": "データ分析の新着が4件。2026年12月のAWSデータ分析アップデートを紹介します。Amazon AthenaはDuckDBベースの新エンジン（プレビュー）で最大2倍高速、最大50%低コストに。…",
+      "summary": "データ分析の新着が4件。DynamoDB に溜めた1000台分のデバイスデータをGrafanaで表示する際、応答時間と消費RCUがどのように変わるかを実測しました。台数と期間を変えながら検証した結果です。",
       "articles": [
+        {
+          "title": "[Grafana] Ductus で、1000 台分の DynamoDB の時系列を表示して、応答時間と RCU を実測してみました",
+          "link": "https://dev.classmethod.jp/articles/grafana-ductus-dynamodb-1000-devices-response-time-rcu/",
+          "source": "DevelopersIO",
+          "published": "2027-01-01T15:39:59",
+          "excerpt": "DynamoDB に溜めた1000台分のデバイスデータをGrafanaで表示する際、応答時間と消費RCUがどのように変わるかを実測しました。台数と期間を変えながら検証した結果です。"
+        },
+        {
+          "title": "[CDK] API Gateway + Lambda + DynamoDB を作成してみた",
+          "link": "https://zenn.dev/toriteki121/articles/9b4b483bdc8b60",
+          "source": "Zenn AWSトピック",
+          "published": "2027-01-01T14:25:10",
+          "excerpt": "API Gateway + Lambda + DynamoDB の構成を CDK で作成する。AWS CDK実践ガイド のサンプルプログラムの Typescript バージョンっぽい感じにする。…"
+        },
         {
           "title": "クラスメソッド データアナリティクス通信(AWSデータ分析編) – 2027年1月号 #AWSreInvent",
           "link": "https://dev.classmethod.jp/articles/cm-news-analytics-202701/",
@@ -127,87 +134,73 @@
           "source": "DevelopersIO",
           "published": "2026-12-31T22:38:11",
           "excerpt": "Ductusで、DynamoDB に記録した電力量データを、日本時間の日付で日別・月別に集計し、Grafana で可視化する方法です。タイムゾーン指定の重要性や、実装時の注意点を、ダミーデータを使った検証結果とともにまとめました。"
-        },
-        {
-          "title": "PynamoDBのpytestをAWS Emulatorで流してmoto・ExtendDB・本物のDynamoDBと比べてみた",
-          "link": "https://dev.classmethod.jp/articles/aws-emulator-pynamodb-pytest/",
-          "source": "DevelopersIO",
-          "published": "2026-12-31T16:00:20",
-          "excerpt": "AWS Emulatorを使ってDynamoDBのローカルテストを本物と比較しました。…"
-        },
-        {
-          "title": "Ladybird ブラウザが Windows に飛び出す",
-          "link": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719",
-          "source": "The Register（英語）",
-          "published": "2026-12-31T14:09:47",
-          "excerpt": "インディーズ ブラウザがアルファ版に達し、現状の代替となる"
         }
       ]
     },
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が4件。AWS Client VPN に接続できたのに、社内アプリだけタイムアウトする。そんなとき、まず端末がどの経路を選んだかを調べると、AWS 側で確認する範囲を絞れます。…",
+      "summary": "開発ツールの新着が9件。CodeDeployを使用してECSのブルーグリーンデプロイのハンズオン行った際に、設定で迷った点やデプロイが完了するまでに時間がかかった点をまとめます。…",
       "articles": [
         {
-          "title": "AWS Client VPN 接続後も一部の宛先に届かないときの切り分け方｜Linux の ip route get",
-          "link": "https://qiita.com/azizfaridf/items/4362b9669b1ff5e495ab",
+          "title": "CodeDeployを使用したECSブルーグリーンデプロイでの注意点",
+          "link": "https://zenn.dev/kotaro1117/articles/8bfe22529aa0a9",
+          "source": "Zenn AWSトピック",
+          "published": "2027-01-01T16:28:05",
+          "excerpt": "CodeDeployを使用してECSのブルーグリーンデプロイのハンズオン行った際に、設定で迷った点やデプロイが完了するまでに時間がかかった点をまとめます。…"
+        },
+        {
+          "title": "【Terraform×AWS】CloudWatchの複合アラームで通知を整理する：AND・OR条件で障害を判断する",
+          "link": "https://qiita.com/ham-nao/items/2158ec88c441d5adaa11",
           "source": "Qiita AWSタグ",
-          "published": "2027-01-01T09:56:53",
-          "excerpt": "AWS Client VPN に接続できたのに、社内アプリだけタイムアウトする。そんなとき、まず端末がどの経路を選んだかを調べると、AWS 側で確認する範囲を絞れます。…"
+          "published": "2027-01-01T16:06:21",
+          "excerpt": "はじめに AWSでWebアプリを運用するときは、ALBの5XXやECSのCPU使用率などを監視します。一つの障害で複数のアラームが発生し、通知が重複することがあります。…"
         },
         {
-          "title": "Codex Desktop は、分析を無効にして生の Git 差分を分析に送信します",
-          "link": "https://github.com/openai/codex/issues/71902",
-          "source": "Hacker News（英語）",
-          "published": "2027-01-01T07:21:10",
-          "excerpt": "記事の URL: https://github.com/openai/codex/issues/71902 コメント URL: https://news.ycombinator.com/item?…"
+          "title": "【Terraform×AWS】RDSのパラメータグループを管理する：即時反映と再起動待ちの違い",
+          "link": "https://qiita.com/ham-nao/items/c9b08918ca54019946e8",
+          "source": "Qiita AWSタグ",
+          "published": "2027-01-01T16:03:54",
+          "excerpt": "はじめに Amazon RDSでPostgreSQLを運用していると、スロークエリの調査やDBの接続数の調整など、データベースの設定を変更したい場面があります。RDSでは、データベースエンジンの設定をパラメータグループで管理できます。…"
         },
         {
-          "title": "[アップデート] Amazon RDS のブルー/グリーンデプロイメントでグリーン環境を別の AWS KMS キーで暗号化できるようになりました",
-          "link": "https://dev.classmethod.jp/articles/amazon-rds-blue-green-encryption-changes/",
-          "source": "DevelopersIO",
-          "published": "2027-01-01T00:56:13",
-          "excerpt": "あけまして、おめでとう"
-        },
-        {
-          "title": "APIキーを保存せずにGitHub ActionsからClaude APIを呼び出せる？Workload Identity Federationで検証してみた",
-          "link": "https://dev.classmethod.jp/articles/github-actions-claude-api-workload-identity-federation/",
-          "source": "DevelopersIO",
-          "published": "2027-01-01T00:30:22",
-          "excerpt": "Workload Identity Federation（WIF）を使い、APIキーを保存せずにGitHub ActionsからClaude APIを呼び出せるかを検証しました。…"
+          "title": "【Terraform×AWS】AWSアカウントの取り違えを防ぐ：allowed_account_idsと環境ごとの安全策",
+          "link": "https://qiita.com/ham-nao/items/ba293efd617ef188b2c3",
+          "source": "Qiita AWSタグ",
+          "published": "2027-01-01T16:01:31",
+          "excerpt": "はじめに 開発環境と本番環境でAWSアカウントを分けている場合、Terraformを実行するときに気をつけたいのが、操作対象のアカウントの取り違えです。…"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "そうですね、私の論文の問題はおそらくもう解決されました",
-      "link": "https://juliptic.github.io/posts/2026/12/welp/",
+      "title": "ソーシャルメディアを使い続けている場合にフィードのコントロールを取り戻す方法",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch（英語）",
+      "published": "2027-01-01T18:00:00",
+      "excerpt": "ソーシャルメディアをやめるのは言うは易く行うは難し。ただし、フィードにうんざりしていて、ソーシャル メディアを完全にやめる準備ができていない場合は、フィードを再利用して再び機能させるための措置を講じることができます。"
+    },
+    {
+      "title": "トレリス.3",
+      "link": "https://microsoft.github.io/TRELLIS.3/",
       "source": "Hacker News（英語）",
-      "published": "2027-01-01T09:35:36",
-      "excerpt": "記事の URL: https://juliptic.github.io/posts/2026/12/welp/ コメント URL: https://news.ycombinator.com/item?…"
+      "published": "2027-01-01T17:06:58",
+      "excerpt": "記事の URL: https://microsoft.github.io/TRELLIS.3/ コメント URL: https://news.ycombinator.com/item?…"
     },
     {
-      "title": "オルタナティブ AI アクセラレーターの台頭",
-      "link": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
-      "source": "The Register（英語）",
-      "published": "2027-01-01T09:14:00",
-      "excerpt": "集中力を高めて資金を増やすには、GPU 不足ほど重要なものはありません"
-    },
-    {
-      "title": "Amazonで販売されているおもちゃの電話には、チェックインしてテキストを送信するための隠しプログラムが組み込まれていました",
-      "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "title": "使い捨て電子メール ドメインのリスト",
+      "link": "https://github.com/disposable-email-domains/disposable-email-domains",
       "source": "Hacker News（英語）",
-      "published": "2027-01-01T08:13:18",
-      "excerpt": "記事の URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home コメント URL: https://news.ycombinator.com/item?…"
+      "published": "2027-01-01T17:06:39",
+      "excerpt": "記事の URL: https://github.com/disposable-email-domains/disposable-email-domains コメント URL: https://news.ycombinator.…"
     },
     {
-      "title": "[AWS] IPアドレスの管理を楽にするためにマネージドプレフィックスリストを使ってみた",
-      "link": "https://qiita.com/aki_artisan/items/7f9db5b2856fb88e48d6",
-      "source": "Qiita AWSタグ",
-      "published": "2027-01-01T07:54:39",
-      "excerpt": "固定IPアドレスを契約していない回線では、接続元のグローバルIPアドレスが変わることがあります。複数のセキュリティグループに個別のIPアドレスが記載されている場合、IPアドレスが変わった時に全ての箇所を変更しにいかなければならず大変です。…"
+      "title": "細菌の破片は細胞の内部時計をリセットする可能性がある",
+      "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "source": "Ars Technica（英語）",
+      "published": "2027-01-01T17:01:02",
+      "excerpt": "細胞が異なれば反応も異なり、何がその効果を媒介するのかはわかっていません。"
     }
   ]
 }
