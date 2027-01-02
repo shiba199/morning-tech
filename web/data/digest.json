@@ -1,14 +1,21 @@
 {
-  "generated_at": "2027-01-02T06:53:02",
+  "generated_at": "2027-01-02T14:09:39",
   "window_hours": 24,
-  "total": 76,
+  "total": 77,
   "topic_count": 5,
   "groups": [
     {
       "id": "ai",
       "label": "生成AI",
-      "summary": "生成AIの新着が10件。cron_add と異なり、元のセッションで再開できる",
+      "summary": "生成AIの新着が10件。GitHub Copilot cloud agentで選択できる2つの実行環境「Cloud」と「Actions」。それぞれの機能や開発環境の構成、管理者向けの設定、利用料金の違いを整理し、どのように使い分けるとよいのかを解説します。",
       "articles": [
+        {
+          "title": "GitHub Copilot cloud agentの実行環境「Cloud」と「Actions」は何が違うのか？ | Alternative Architecture DOJO",
+          "link": "https://aadojo.alterbooth.com/entry/2027/01/02/184305",
+          "source": "企業テックブログまとめ",
+          "published": "2027-01-02T09:43:05",
+          "excerpt": "GitHub Copilot cloud agentで選択できる2つの実行環境「Cloud」と「Actions」。それぞれの機能や開発環境の構成、管理者向けの設定、利用料金の違いを整理し、どのように使い分けるとよいのかを解説します。"
+        },
         {
           "title": "[アップデート] Kiro Crew v0.18.0 で schedule ツールが追加され、指定した時間にエージェントが同じチャットで作業を再開させれるようになりました",
           "link": "https://dev.classmethod.jp/articles/kirocrew-v0180-sheduletool/",
@@ -29,21 +36,21 @@
           "source": "Zenn AWSトピック",
           "published": "2027-01-02T01:30:00",
           "excerpt": "AIエージェントのトークン費用は、請求データに反映されるまでに時間差があります。その間に、ループに入ったエージェントや一部のヘビーユーザーが想定外の量を消費すると、気付いたときには予算を超えている可能性があります。…"
-        },
-        {
-          "title": "Agent Tokenomics Framework実践検証（前編）— 4つの最適化パターンの費用削減効果を比較",
-          "link": "https://zenn.dev/kashiwabaray/articles/d9115cddfbad4f",
-          "source": "Zenn AWSトピック",
-          "published": "2027-01-02T01:29:08",
-          "excerpt": "AIエージェントの本番運用を検討するとき、多くの場合に課題になるのがトークン費用の見積もりと管理です。…"
         }
       ]
     },
     {
       "id": "cloud",
       "label": "クラウド",
-      "summary": "クラウドの新着が14件。Amazon EKS、クラスターのライフサイクルイベントをEventBridgeに発行可能に",
+      "summary": "クラウドの新着が9件。組織で AWS を使っていると、こんなジレンマにぶつかります。開発チームに自由に作らせると、暗号化に使うキー、バージョニングの有無、HTTPS の強制といった設定が、チームごとにばらばらになります。…",
       "articles": [
+        {
+          "title": "「安全な S3 バケット」を組織に配る、Service Catalog でゴールデンパスを作ってみた",
+          "link": "https://qiita.com/sassssan68/items/476da283854774c1a046",
+          "source": "Qiita AWSタグ",
+          "published": "2027-01-02T14:02:07",
+          "excerpt": "組織で AWS を使っていると、こんなジレンマにぶつかります。開発チームに自由に作らせると、暗号化に使うキー、バージョニングの有無、HTTPS の強制といった設定が、チームごとにばらばらになります。…"
+        },
         {
           "title": "Amazon EKS、クラスターのライフサイクルイベントをEventBridgeに発行可能に",
           "link": "https://codezine.jp/article/detail/30788",
@@ -64,34 +71,41 @@
           "source": "Qiita AWSタグ",
           "published": "2027-01-01T21:50:12",
           "excerpt": "「ずんだもんで学ぶAWS」シリーズの20回目です。わかったつもりでいたのに、ふとした時に「あれ、どっちだっけ？」って迷う。そんなシーンを取り上げて、2分の動画と記事にしています。今回は VPC ピアリングと Transit Gateway。…"
-        },
-        {
-          "title": "【動画つき】LambdaとFargate、どっちで動かす？【ずんだもんで学ぶAWS #19】",
-          "link": "https://qiita.com/NaokinTV/items/5c779d7d600b3936c5e6",
-          "source": "Qiita AWSタグ",
-          "published": "2027-01-01T21:49:16",
-          "excerpt": "「ずんだもんで学ぶAWS」シリーズの19回目です。わかったつもりでいたのに、ふとした時に「あれ、どっちだっけ？」って迷う。そんなシーンを取り上げて、2分の動画と記事にしています。今回は Lambda と Fargate。…"
         }
       ]
     },
     {
       "id": "sec",
       "label": "セキュリティ",
-      "summary": "セキュリティの新着が2件。AWS資格を7つ取得しました。SAA、DVA、SOA、SAP、DOP、MLS、SCSです。資格勉強で得た知識は実務でも役立ちます。…",
+      "summary": "セキュリティの新着が4件。AWS IAM Identity Centerを有効にした際の、AWS Organizations でのアカウント作成からサービスコントロールポリシーでの権限設定までの流れを試す中で、ユーザーとアカウントの違いや、各サービスの使い方がこんが…",
       "articles": [
+        {
+          "title": "【AWS】OUとIAM Identity CenterでAWS環境を作成するまでの流れを整理！",
+          "link": "https://qiita.com/usanchuu/items/d98357a8862ae116c69b",
+          "source": "Qiita AWSタグ",
+          "published": "2027-01-02T13:39:20",
+          "excerpt": "AWS IAM Identity Centerを有効にした際の、AWS Organizations でのアカウント作成からサービスコントロールポリシーでの権限設定までの流れを試す中で、ユーザーとアカウントの違いや、各サービスの使い方がこんが…"
+        },
+        {
+          "title": "Amazon Connect Customer、データリクエストのOAuth 2.0認証が容易に",
+          "link": "https://codezine.jp/article/detail/30810",
+          "source": "CodeZine",
+          "published": "2027-01-02T08:00:00",
+          "excerpt": "Amazon Connect Customer、データリクエストのOAuth 2.0認証が容易に"
+        },
+        {
+          "title": "FastAPIとAmazon Cognitoでステップアップ認証を試してみる",
+          "link": "https://dev.classmethod.jp/articles/cognito-stepup-fastapi/",
+          "source": "DevelopersIO",
+          "published": "2027-01-02T07:30:49",
+          "excerpt": "Amazon Cognitoの認証レベル機能を使って、パスワードだけで一覧表示、TOTPで送金という段階的な認証をFastAPIで実装する方法を紹介します。実装のポイントから実際のテストまで、すぐに活用できる内容をお届けします。"
+        },
         {
           "title": "AWS資格7冠を取って分かった、資格と実務セキュリティの差",
           "link": "https://zenn.dev/a_tashiro/articles/050f86fc78111a",
           "source": "Zenn AWSトピック",
           "published": "2027-01-02T06:43:33",
           "excerpt": "AWS資格を7つ取得しました。SAA、DVA、SOA、SAP、DOP、MLS、SCSです。資格勉強で得た知識は実務でも役立ちます。…"
-        },
-        {
-          "title": "EC2からS3へのファイル連携に必要なIAMロール",
-          "link": "https://qiita.com/shungimo/items/8b196748c112e8f30c50",
-          "source": "Qiita AWSタグ",
-          "published": "2027-01-01T07:44:27",
-          "excerpt": "はじめに AWS利用する際に、EC2インスタンスとS3間のファイル連携処理がよく利用されたですが、実際にファイル連携接続する際に必要最小限のアクセス権限を付与する必要があります。…"
         }
       ]
     },
@@ -133,8 +147,22 @@
     {
       "id": "dev",
       "label": "開発ツール",
-      "summary": "開発ツールの新着が8件。はじめに こんにちは！ITスクールRareTECHにてCS（Customer Support）を担当している池村です。今回の記事は①で省いてきた内容の説明になります。続きの記事ですので、まずは①を見てから閲覧お願いします。CDKって何なの？…",
+      "summary": "開発ツールの新着が8件。こんにちは！ハンズオンラボ運営のえむです。aws s3 ls を打ったら、Unable to locate credentials と出て止まった。そんな経験はありませんか？英語ですが、意味はシンプルです。…",
       "articles": [
+        {
+          "title": "AWS CLIで「Unable to locate credentials」が出る原因と対処法【環境変数・credentials・プロファイル】",
+          "link": "https://qiita.com/handson-lab/items/7eb6aeb9e424a137737f",
+          "source": "Qiita AWSタグ",
+          "published": "2027-01-02T14:07:19",
+          "excerpt": "こんにちは！ハンズオンラボ運営のえむです。aws s3 ls を打ったら、Unable to locate credentials と出て止まった。そんな経験はありませんか？英語ですが、意味はシンプルです。…"
+        },
+        {
+          "title": "GitHub Copilot cloud agentの実行環境「Cloud」と「Actions」は何が違うのか？ | Alternative Architecture DOJO",
+          "link": "https://aadojo.alterbooth.com/entry/2027/01/02/184305",
+          "source": "企業テックブログまとめ",
+          "published": "2027-01-02T09:43:05",
+          "excerpt": "GitHub Copilot cloud agentで選択できる2つの実行環境「Cloud」と「Actions」。それぞれの機能や開発環境の構成、管理者向けの設定、利用料金の違いを整理し、どのように使い分けるとよいのかを解説します。"
+        },
         {
           "title": "【初心者向け🔰】AWS CDK入門 Python編②",
           "link": "https://qiita.com/ikemura-ren/items/ee1298bf43530151bcac",
@@ -148,52 +176,38 @@
           "source": "Zenn AWSトピック",
           "published": "2027-01-01T16:28:05",
           "excerpt": "CodeDeployを使用してECSのブルーグリーンデプロイのハンズオン行った際に、設定で迷った点やデプロイが完了するまでに時間がかかった点をまとめます。…"
-        },
-        {
-          "title": "【Terraform×AWS】CloudWatchの複合アラームで通知を整理する：AND・OR条件で障害を判断する",
-          "link": "https://qiita.com/ham-nao/items/2158ec88c441d5adaa11",
-          "source": "Qiita AWSタグ",
-          "published": "2027-01-01T16:06:21",
-          "excerpt": "はじめに AWSでWebアプリを運用するときは、ALBの5XXやECSのCPU使用率などを監視します。一つの障害で複数のアラームが発生し、通知が重複することがあります。…"
-        },
-        {
-          "title": "【Terraform×AWS】RDSのパラメータグループを管理する：即時反映と再起動待ちの違い",
-          "link": "https://qiita.com/ham-nao/items/c9b08918ca54019946e8",
-          "source": "Qiita AWSタグ",
-          "published": "2027-01-01T16:03:54",
-          "excerpt": "はじめに Amazon RDSでPostgreSQLを運用していると、スロークエリの調査やDBの接続数の調整など、データベースの設定を変更したい場面があります。RDSでは、データベースエンジンの設定をパラメータグループで管理できます。…"
         }
       ]
     }
   ],
   "uncategorized": [
     {
-      "title": "スタートアップのAWSで最初に確認すべき10項目",
-      "link": "https://zenn.dev/a_tashiro/articles/4f51157dc55a2d",
-      "source": "Zenn AWSトピック",
-      "published": "2027-01-02T06:41:48",
-      "excerpt": "専任のインフラ／セキュリティ担当がいない会社では、AWSの全項目を一度に整えるのは現実的ではありません。大切なのは、危険度の高いものから優先順位を付け、継続して見られる形にすることです。…"
+      "title": "CoMaps リリース 2026.12.27 – 屋内マップ",
+      "link": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+      "source": "Hacker News（英語）",
+      "published": "2027-01-02T13:29:44",
+      "excerpt": "記事の URL: https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/ コメント URL: https://news.ycombinator.…"
     },
     {
-      "title": "AWSのGPUスポットインスタンスは初期の利用枠が0：Service Quotasの引き上げ申請から承認まで",
-      "link": "https://qiita.com/Ki2neudon/items/f594c5be502237d0046f",
+      "title": "はい、簡単にフォロワーを購入できます",
+      "link": "https://smmsky.com/",
+      "source": "Hacker News（英語）",
+      "published": "2027-01-02T13:14:20",
+      "excerpt": "記事の URL: https://smmsky.com/ コメント URL: https://news.ycombinator.com/item?id=51159726 ポイント: 6 コメント数: 1"
+    },
+    {
+      "title": "セマグルチドは5kgの体重減少に関連したが、毎日の歩数は増加しなかった",
+      "link": "https://doi.org/10.1001/jamanetworkopen.2026.50838",
+      "source": "Hacker News（英語）",
+      "published": "2027-01-02T13:12:43",
+      "excerpt": "記事の URL: https://doi.org/10.1001/jamanetworkopen.2026.50838 コメント URL: https://news.ycombinator.com/item?…"
+    },
+    {
+      "title": "【AWS × AI】ソフトボールチームのLINEにAIマネージャーを導入してみた",
+      "link": "https://qiita.com/kuracchi_enj/items/59c6b399e50ecfa894bf",
       "source": "Qiita AWSタグ",
-      "published": "2027-01-02T06:12:00",
-      "excerpt": "14B～のローカルLLMの性能検証をするにあたり、AWSのリソースを利用することに決めました。…"
-    },
-    {
-      "title": "血の言葉: 適切なベンチマークよりも多くの汗と涙",
-      "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
-      "source": "Hacker News（英語）",
-      "published": "2027-01-02T05:49:21",
-      "excerpt": "記事の URL: https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1 コメント URL: https://news.ycombinator.com/item?…"
-    },
-    {
-      "title": "ジボダン センス カラーにおける致命的な暴走反応と爆発 [pdf]",
-      "link": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
-      "source": "Hacker News（英語）",
-      "published": "2027-01-02T04:43:15",
-      "excerpt": "記事の URL: https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf コメント URL: https://news.…"
+      "published": "2027-01-02T13:07:30",
+      "excerpt": "どうもこんにちは。あけましておめでとうございます。今年もね、元気にやっていきたいなということで、初詣にも行かず、記事を書いております。…"
     }
   ]
 }
